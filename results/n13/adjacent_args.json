@@ -1,0 +1,27 @@
+{
+ "n_sites": 13,
+ "Delta": 0.5,
+ "theta": 1.0,
+ "T": 2000,
+ "seeds": 5,
+ "n_trajectories": 4,
+ "taus": "1",
+ "lams": "0,0.3,1,2,10",
+ "encoded_sites": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  11
+ ],
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "workers": 8,
+ "config": "reset",
+ "exact": true,
+ "defect_site": null,
+ "out": "results/n13/adjacent",
+ "defect_site_used": 6,
+ "seconds": 3401.946202278137
+}
