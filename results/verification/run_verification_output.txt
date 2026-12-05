@@ -1,0 +1,35 @@
+lp5: 164 samples, 15 steps x 6 channels; value range [-3617, 1016]
+max encoding angle theta*|u| = 126.3 rad  (theta = pi/90)
+
+[1] legacy feature map: structure
+    max|state-vector features - closed form| = 1.67e-16
+    time-shuffled input gives row-permuted features (no memory): True
+    std of features on unencoded (odd) sites over all samples/time: [0. 0. 0. 0. 0.]
+
+[2] feature amplitude sqrt(<X>^2+<Y>^2) of U(tau)|+i>^N (mean over encoded sites)
+     tau | lam= 0.0 lam= 0.5 lam= 1.0 lam= 2.0 lam= 5.0 lam=10.0
+     0.0 |    1.000    1.000    1.000    1.000    1.000    1.000
+     1.0 |    0.953    0.950    0.943    0.924    0.942    0.947
+     2.0 |    0.847    0.825    0.772    0.778    0.822    0.845
+     3.0 |    0.721    0.685    0.627    0.706    0.699    0.694
+     4.0 |    0.596    0.564    0.546    0.541    0.562    0.556
+     5.0 |    0.480    0.447    0.438    0.386    0.417    0.413
+     6.0 |    0.370    0.341    0.331    0.301    0.282    0.284
+     7.0 |    0.276    0.254    0.222    0.200    0.179    0.179
+     8.0 |    0.202    0.181    0.125    0.124    0.119    0.117
+    10.0 |    0.095    0.082    0.060    0.057    0.052    0.050
+
+[3] accuracy, 5x repeated stratified 5-fold CV (mean ± std over repeats)
+    majority class                                  : 0.287 ± 0.000
+    logreg on raw flattened inputs (scaled)         : 0.507 ± 0.041
+    logreg on raw flattened inputs (unscaled)       : 0.578 ± 0.014
+    logreg on per-channel mean/std/min/max          : 0.665 ± 0.019
+    legacy map lam= 7.37 tau= 2.63  unscaled 0.607 ± 0.016 | scaled 0.624 ± 0.017  (max feature 6.14e-01)
+    legacy map lam= 0.00 tau= 2.00  unscaled 0.622 ± 0.013 | scaled 0.605 ± 0.028  (max feature 7.61e-01)
+    legacy map lam= 0.53 tau= 1.00  unscaled 0.629 ± 0.010 | scaled 0.644 ± 0.020  (max feature 9.38e-01)
+    legacy map lam= 5.00 tau= 7.37  unscaled 0.315 ± 0.014 | scaled 0.570 ± 0.022  (max feature 7.28e-02)
+    sequential QRC (Rz, readout x,y,z) lam= 0.0 tau= 1.0: 0.589 ± 0.014
+    sequential QRC (Rz, readout x,y,z) lam= 0.5 tau= 1.0: 0.602 ± 0.016
+    sequential QRC (Rz, readout x,y,z) lam= 2.0 tau= 1.0: 0.589 ± 0.013
+    sequential QRC (Rz, readout x,y,z) lam= 0.5 tau= 3.0: 0.602 ± 0.017
+    (sequential: 171.8s for 4 settings x 164 samples)

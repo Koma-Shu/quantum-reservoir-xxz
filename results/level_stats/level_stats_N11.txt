@@ -1,0 +1,18 @@
+N=11 Nup=5 Delta=0.5  (Poisson <r>=0.3863, GOE <r>=0.5307)
+   lam  r_even_centre  r_full_centre  r_full_legacy     KL_P   KL_GOE
+  0.00         0.3969         0.4035         0.4035    0.170    0.822   (exact degeneracies dropped: 16)
+  0.05         0.3962         0.4482         0.4466    0.192    0.726   (exact degeneracies dropped: 0)
+  0.10         0.4437         0.4799         0.4752    0.209    0.579   (exact degeneracies dropped: 0)
+  0.20         0.4745         0.4235         0.4764    0.211    0.389   (exact degeneracies dropped: 0)
+  0.30         0.4663         0.4641         0.5093    0.204    0.283   (exact degeneracies dropped: 0)
+  0.50         0.5215         0.4392         0.5004    0.258    0.202   (exact degeneracies dropped: 0)
+  0.70         0.4940         0.4161         0.5256    0.253    0.205   (exact degeneracies dropped: 0)
+  1.00         0.4451         0.4094         0.5194    0.243    0.191   (exact degeneracies dropped: 0)
+  1.50         0.4896         0.4064         0.4881    0.208    0.277   (exact degeneracies dropped: 0)
+  2.00         0.4654         0.3165         0.4727    0.197    0.491   (exact degeneracies dropped: 0)
+  3.00         0.4298         0.2739         0.4323    0.175    0.451   (exact degeneracies dropped: 0)
+  5.00         0.3937         0.1692         0.4213    0.197    0.717   (exact degeneracies dropped: 0)
+  7.50         0.3665         0.1456         0.3882    0.195    0.831   (exact degeneracies dropped: 0)
+ 10.00         0.3598         0.1116         0.3958    0.204    0.734   (exact degeneracies dropped: 0)
+done in 0.7s
+wrote results/level_stats/level_stats_N11.csv

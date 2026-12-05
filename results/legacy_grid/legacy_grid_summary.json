@@ -1,0 +1,15 @@
+{
+ "corr(acc_unscaled, tau)": -0.9183609185690715,
+ "corr(acc_unscaled, lam)": -0.017944504770771516,
+ "corr(acc_unscaled, amplitude)": 0.8896710110708977,
+ "corr(acc_scaled, tau)": -0.15991801276516093,
+ "corr(acc_scaled, lam)": -0.018659000401161738,
+ "acc_unscaled range": [
+  0.28655303030303025,
+  0.6443181818181818
+ ],
+ "acc_scaled range": [
+  0.5427398989898989,
+  0.6584595959595959
+ ]
+}

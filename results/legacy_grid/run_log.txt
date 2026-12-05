@@ -1,0 +1,36 @@
+lam= 0.00 done  (  28.2s)  mean acc unscaled=0.516 scaled=0.606
+lam= 0.53 done  (  53.5s)  mean acc unscaled=0.492 scaled=0.633
+lam= 1.05 done  (  80.1s)  mean acc unscaled=0.481 scaled=0.605
+lam= 1.58 done  ( 105.5s)  mean acc unscaled=0.484 scaled=0.606
+lam= 2.11 done  ( 130.1s)  mean acc unscaled=0.481 scaled=0.609
+lam= 2.63 done  ( 156.6s)  mean acc unscaled=0.484 scaled=0.600
+lam= 3.16 done  ( 184.0s)  mean acc unscaled=0.487 scaled=0.606
+lam= 3.68 done  ( 210.3s)  mean acc unscaled=0.484 scaled=0.600
+lam= 4.21 done  ( 238.0s)  mean acc unscaled=0.485 scaled=0.602
+lam= 4.74 done  ( 265.8s)  mean acc unscaled=0.483 scaled=0.603
+lam= 5.26 done  ( 291.8s)  mean acc unscaled=0.485 scaled=0.601
+lam= 5.79 done  ( 317.2s)  mean acc unscaled=0.477 scaled=0.597
+lam= 6.32 done  ( 343.2s)  mean acc unscaled=0.487 scaled=0.609
+lam= 6.84 done  ( 368.8s)  mean acc unscaled=0.484 scaled=0.608
+lam= 7.37 done  ( 394.3s)  mean acc unscaled=0.483 scaled=0.607
+lam= 7.89 done  ( 419.8s)  mean acc unscaled=0.484 scaled=0.610
+lam= 8.42 done  ( 445.8s)  mean acc unscaled=0.484 scaled=0.604
+lam= 8.95 done  ( 472.6s)  mean acc unscaled=0.494 scaled=0.617
+lam= 9.47 done  ( 499.6s)  mean acc unscaled=0.482 scaled=0.612
+lam=10.00 done  ( 527.6s)  mean acc unscaled=0.485 scaled=0.605
+{
+ "corr(acc_unscaled, tau)": -0.9183609185690715,
+ "corr(acc_unscaled, lam)": -0.017944504770771516,
+ "corr(acc_unscaled, amplitude)": 0.8896710110708977,
+ "corr(acc_scaled, tau)": -0.15991801276516093,
+ "corr(acc_scaled, lam)": -0.018659000401161738,
+ "acc_unscaled range": [
+  0.28655303030303025,
+  0.6443181818181818
+ ],
+ "acc_scaled range": [
+  0.5427398989898989,
+  0.6584595959595959
+ ]
+}
+wrote results/legacy_grid/legacy_grid.png
