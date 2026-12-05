@@ -588,6 +588,8 @@ class ExactResetQRC:
                 phi = np.kron(phi, _input_state(self.encode_axis, self.theta * u))
             w, v = np.linalg.eigh(sigma)
             keep = w > self.eig_cutoff
+            if not keep.any():                                   # never drop every component
+                keep = w == w.max()
             w, v = w[keep], v[:, keep]
             cols = []
             for k in range(len(w)):
