@@ -1,0 +1,28 @@
+# data (download with scripts/download_data.sh)
+data/*
+!data/README.md
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# large result dumps (keep small csv/md/png under results/)
+results/**/*.npy
+results/**/*.npz
+
+# resumable-run checkpoints
+results/**/*_raw.jsonl
+
+# local drafts
+private/

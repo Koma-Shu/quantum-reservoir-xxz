@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qrc-xxz"
+version = "0.1.0"
+description = "Quantum reservoir computing with a Heisenberg XXZ chain and a tunable integrability-breaking defect"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Shu Komatsugawa" }]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7", "pandas>=2.0"]
+dev = ["pytest>=7", "matplotlib>=3.7", "pandas>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
