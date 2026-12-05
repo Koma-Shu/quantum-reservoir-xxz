@@ -1,0 +1,17 @@
+lam=  0.00 <r>=0.401 reset   feats= 35 MC=  4.71 IPC1= 4.19 IPC2= 2.30  (   94s)
+lam=  0.02 <r>=0.349 reset   feats= 35 MC=  4.73 IPC1= 4.20 IPC2= 2.28  (  191s)
+lam=  0.05 <r>=0.376 reset   feats= 35 MC=  4.76 IPC1= 4.20 IPC2= 2.25  (  279s)
+lam=  0.10 <r>=0.414 reset   feats= 35 MC=  4.85 IPC1= 4.22 IPC2= 2.18  (  368s)
+lam=  0.20 <r>=0.512 reset   feats= 35 MC=  5.07 IPC1= 4.28 IPC2= 2.00  (  455s)
+lam=  0.30 <r>=0.528 reset   feats= 35 MC=  5.26 IPC1= 4.32 IPC2= 1.82  (  544s)
+lam=  0.50 <r>=0.513 reset   feats= 35 MC=  5.46 IPC1= 4.38 IPC2= 1.55  (  639s)
+lam=  0.70 <r>=0.494 reset   feats= 35 MC=  5.51 IPC1= 4.36 IPC2= 1.49  (  728s)
+lam=  1.00 <r>=0.481 reset   feats= 35 MC=  5.32 IPC1= 4.12 IPC2= 1.57  (  816s)
+lam=  1.50 <r>=0.452 reset   feats= 35 MC=  4.95 IPC1= 3.98 IPC2= 1.59  (  904s)
+lam=  2.00 <r>=0.405 reset   feats= 35 MC=  4.79 IPC1= 3.83 IPC2= 1.52  ( 1003s)
+lam=  3.00 <r>=0.412 reset   feats= 35 MC=  4.56 IPC1= 3.64 IPC2= 1.48  ( 1093s)
+lam=  5.00 <r>=0.419 reset   feats= 35 MC=  4.01 IPC1= 3.06 IPC2= 1.86  ( 1180s)
+lam= 10.00 <r>=0.357 reset   feats= 35 MC=  4.23 IPC1= 3.25 IPC2= 1.76  ( 1269s)
+lam= 20.00 <r>=0.340 reset   feats= 35 MC=  4.05 IPC1= 3.09 IPC2= 1.71  ( 1366s)
+wrote results/phase_a/phase_a_N9_exact_nocentre.csv
+wrote results/phase_a/phase_a_N9_exact_nocentre.png

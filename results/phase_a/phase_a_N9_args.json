@@ -1,0 +1,12 @@
+{
+ "n_sites": 9,
+ "Delta": 0.5,
+ "tau": 1.0,
+ "theta": 1.0,
+ "T": 1500,
+ "lams": "0,0.02,0.05,0.1,0.2,0.3,0.5,0.7,1,1.5,2,3,5,10,20",
+ "configs": "thesis,rz_xyz,rx_xyz,reset",
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "out": "results/phase_a/phase_a_N9"
+}

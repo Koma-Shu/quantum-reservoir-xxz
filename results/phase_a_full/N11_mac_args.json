@@ -1,0 +1,24 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "theta": 1.0,
+ "T": 3000,
+ "seeds": 10,
+ "n_trajectories": 4,
+ "taus": "0.5,1,2,4",
+ "lams": "0,0.05,0.1,0.2,0.3,0.5,0.7,1,1.5,2,3,5,10,20",
+ "encoded_sites": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "workers": 8,
+ "config": "reset",
+ "out": "results/phase_a_full/N11_mac",
+ "seconds": 2288.485433101654
+}

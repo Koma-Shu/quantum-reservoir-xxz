@@ -1,0 +1,17 @@
+lam=  0.00 <r>=0.397 reset   feats= 43 MC=  1.66 IPC1= 1.65 IPC2= 0.57  (  100s)
+lam=  0.02 <r>=0.382 reset   feats= 43 MC=  1.69 IPC1= 1.68 IPC2= 0.61  (  248s)
+lam=  0.05 <r>=0.396 reset   feats= 43 MC=  1.64 IPC1= 1.64 IPC2= 0.59  (  301s)
+lam=  0.10 <r>=0.444 reset   feats= 43 MC=  1.63 IPC1= 1.63 IPC2= 0.60  (  354s)
+lam=  0.20 <r>=0.474 reset   feats= 43 MC=  1.70 IPC1= 1.70 IPC2= 0.69  (  406s)
+lam=  0.30 <r>=0.466 reset   feats= 43 MC=  1.82 IPC1= 1.81 IPC2= 0.72  (  457s)
+lam=  0.50 <r>=0.521 reset   feats= 43 MC=  1.95 IPC1= 1.92 IPC2= 0.89  (  512s)
+lam=  0.70 <r>=0.494 reset   feats= 43 MC=  2.20 IPC1= 2.19 IPC2= 0.94  (  564s)
+lam=  1.00 <r>=0.445 reset   feats= 43 MC=  2.25 IPC1= 2.25 IPC2= 0.91  (  617s)
+lam=  1.50 <r>=0.490 reset   feats= 43 MC=  2.32 IPC1= 2.31 IPC2= 0.91  (  668s)
+lam=  2.00 <r>=0.465 reset   feats= 43 MC=  2.36 IPC1= 2.36 IPC2= 0.77  (  719s)
+lam=  3.00 <r>=0.430 reset   feats= 43 MC=  2.16 IPC1= 2.13 IPC2= 0.69  (  773s)
+lam=  5.00 <r>=0.394 reset   feats= 43 MC=  1.54 IPC1= 1.54 IPC2= 0.63  (  829s)
+lam= 10.00 <r>=0.360 reset   feats= 43 MC=  1.51 IPC1= 1.51 IPC2= 0.64  (  883s)
+lam= 20.00 <r>=0.343 reset   feats= 43 MC=  1.40 IPC1= 1.40 IPC2= 0.67  (  935s)
+wrote results/phase_a/phase_a_N11_traj6.csv
+wrote results/phase_a/phase_a_N11_traj6.png

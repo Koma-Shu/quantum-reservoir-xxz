@@ -1,0 +1,17 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "tau": 1.0,
+ "theta": 1.0,
+ "T": 3000,
+ "lams": "0,0.02,0.05,0.1,0.2,0.3,0.5,0.7,1,1.5,2,3,5,10,20",
+ "configs": "reset",
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "out": "results/phase_a/phase_a_N11_traj6",
+ "replot": false,
+ "n_trajectories": 6,
+ "exact": false,
+ "encoded_sites": null,
+ "seed": 0
+}

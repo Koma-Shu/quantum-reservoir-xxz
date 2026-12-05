@@ -1,0 +1,18 @@
+NOTE: the defect site 4 is among the encoded sites (0, 2, 4, 6, 8) (it is reset every step in the 'reset' config)
+lam=  0.00 <r>=0.401 reset   feats= 35 MC=  2.92 IPC1= 2.68 IPC2= 2.07  (   99s)
+lam=  0.02 <r>=0.349 reset   feats= 35 MC=  2.92 IPC1= 2.67 IPC2= 2.06  (  201s)
+lam=  0.05 <r>=0.376 reset   feats= 35 MC=  2.92 IPC1= 2.67 IPC2= 2.05  (  293s)
+lam=  0.10 <r>=0.414 reset   feats= 35 MC=  2.93 IPC1= 2.69 IPC2= 2.03  (  382s)
+lam=  0.20 <r>=0.512 reset   feats= 35 MC=  2.98 IPC1= 2.73 IPC2= 1.97  (  471s)
+lam=  0.30 <r>=0.528 reset   feats= 35 MC=  3.03 IPC1= 2.79 IPC2= 1.94  (  560s)
+lam=  0.50 <r>=0.513 reset   feats= 35 MC=  3.10 IPC1= 2.86 IPC2= 1.94  (  650s)
+lam=  0.70 <r>=0.494 reset   feats= 35 MC=  3.14 IPC1= 2.89 IPC2= 1.94  (  737s)
+lam=  1.00 <r>=0.481 reset   feats= 35 MC=  3.13 IPC1= 2.88 IPC2= 1.96  (  831s)
+lam=  1.50 <r>=0.452 reset   feats= 35 MC=  3.09 IPC1= 2.85 IPC2= 2.04  (  920s)
+lam=  2.00 <r>=0.405 reset   feats= 35 MC=  3.10 IPC1= 2.88 IPC2= 2.11  ( 1007s)
+lam=  3.00 <r>=0.412 reset   feats= 35 MC=  3.23 IPC1= 3.04 IPC2= 2.01  ( 1092s)
+lam=  5.00 <r>=0.419 reset   feats= 35 MC=  3.36 IPC1= 3.03 IPC2= 1.72  ( 1180s)
+lam= 10.00 <r>=0.357 reset   feats= 35 MC=  3.24 IPC1= 2.96 IPC2= 1.68  ( 1269s)
+lam= 20.00 <r>=0.340 reset   feats= 35 MC=  3.09 IPC1= 2.86 IPC2= 1.66  ( 1362s)
+wrote results/phase_a/phase_a_N9_exact.csv
+wrote results/phase_a/phase_a_N9_exact.png
