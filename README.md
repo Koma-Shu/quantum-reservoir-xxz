@@ -101,3 +101,7 @@ print(gap_ratio(eigh(H_even, eigvals_only=True)))    # 約 0.53 (GOE)。Poisson 
 小松川 修, 「Heisenberg XXZ スピン鎖による量子カオス系を活用した量子リザバーコンピューティング」,
 北海道大学大学院 情報科学院 情報科学専攻 修士論文, 2024.
 ```
+
+## ライセンス
+
+コードは [MIT License](LICENSE) で公開しています。引用する場合は [CITATION.cff](CITATION.cff) を参照してください。

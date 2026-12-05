@@ -4,6 +4,7 @@ title: "Quantum reservoir computing with a Heisenberg XXZ chain and a single int
 authors:
   - family-names: Komatsugawa
     given-names: Shu
+license: MIT
 repository-code: "https://github.com/Koma-Shu/quantum-reservoir-xxz"
 keywords:
   - quantum reservoir computing

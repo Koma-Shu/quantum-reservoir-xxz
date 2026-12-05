@@ -7,6 +7,7 @@ name = "qrc-xxz"
 version = "0.1.0"
 description = "Quantum reservoir computing with a Heisenberg XXZ chain and a tunable integrability-breaking defect"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [{ name = "Shu Komatsugawa" }]
 dependencies = [
