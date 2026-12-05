@@ -4,7 +4,7 @@
   results/thesis_revision/fig_level_stats.png  gap ratio <r>(lambda) for N = 11, 13, 15
   results/thesis_revision/fig_axis.png         memory capacity vs lambda for Rx / Rz / Ry reset injection
   results/thesis_revision/fig_mc.png           memory capacity and quadratic IPC vs lambda for four tau (N = 11)
-  results/thesis_revision/fig_control.png      centre defect (chaotic) vs edge defect (integrable) control
+  results/thesis_revision/fig_control.png      2x2 control: centre/edge defect x input adjacent/not (paired differences)
 
 Usage: python scripts/make_thesis_figures.py
 """
@@ -141,24 +141,37 @@ def mc_figure():
     fig.tight_layout(); fig.savefig(OUT / "fig_mc.png", dpi=160); plt.close(fig)
 
 
+def _paired_diff(path, key, max_seed=3):
+    rows = [r for r in csv.DictReader(open(path)) if float(r["tau"]) == 1.0 and int(float(r["seed"])) < max_seed]
+    base = {r["seed"]: float(r[key]) for r in rows if float(r["lam"]) == 0.0}
+    lams = sorted({float(r["lam"]) for r in rows if float(r["lam"]) > 0})
+    m, e = [], []
+    for lam in lams:
+        d = np.array([float(r[key]) - base[r["seed"]] for r in rows if float(r["lam"]) == lam and r["seed"] in base])
+        m.append(d.mean()); e.append(d.std(ddof=1) / np.sqrt(len(d)) if len(d) > 1 else 0.0)
+    return lams, m, e
+
+
 def control_figure():
-    pc, pe = OUT / "exact_control_centre_enc5_summary.csv", OUT / "exact_control_edge_summary.csv"
-    if not (pc.exists() and pe.exists()):
-        pc, pe = OUT / "control_centre_summary.csv", OUT / "control_edge_summary.csv"
-    if not (pc.exists() and pe.exists()):
+    """2x2 control: defect at the centre (non-integrable) or edge (integrable) x input site adjacent or not."""
+    runs = (("exact_control_centre_enc5", "centre, adjacent (inputs 0,2,4,6,8)", "o", "C0", "-"),
+            ("exact_control_centre_far5", "centre, not adjacent (inputs 1,3,7,9)", "o", "C0", "--"),
+            ("exact_control_edge_adj", "edge, adjacent (inputs 1,3,5,7,9)", "s", "C3", "-"),
+            ("exact_control_edge", "edge, not adjacent (inputs 0,2,4,6,8)", "s", "C3", "--"))
+    if not all((OUT / f"{r[0]}_raw.csv").exists() for r in runs):
         return
     fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0))
-    for p, lab, m in ((pc, "defect at the centre (site 5): non-integrable", "o"), (pe, "defect at the edge (site 10): integrable", "s")):
-        rows = list(csv.DictReader(open(p)))
-        xs = [float(r["lam"]) if float(r["lam"]) > 0 else 0.02 for r in rows]
+    for name, lab, mk, col, ls in runs:
         for ax, key in zip(axes, ("MC", "IPC_deg2")):
-            ax.errorbar(xs, [float(r[f"{key}_mean"]) for r in rows], yerr=[float(r[f"{key}_sem"]) for r in rows],
-                        marker=m, capsize=2, lw=1.4, label=lab)
-    for ax, ttl in zip(axes, ("linear memory capacity MC", "quadratic IPC (degree 2)")):
+            lams, m, e = _paired_diff(OUT / f"{name}_raw.csv", key)
+            ax.errorbar(lams, m, yerr=e, marker=mk, color=col, ls=ls, capsize=2, lw=1.4,
+                        mfc=col if ls == "-" else "white", label=lab)
+    for ax, ttl in zip(axes, ("change in linear memory capacity ΔMC", "change in quadratic IPC ΔIPC$_2$")):
+        ax.axhline(0, color="0.5", lw=0.8)
         ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
-        ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]   (λ = 0 plotted at 0.02)", fontsize=10)
+        ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]", fontsize=10)
         ax.set_title(ttl, fontsize=11)
-    axes[0].legend(fontsize=8)
+    axes[0].legend(fontsize=8, loc="lower left")
     fig.tight_layout(); fig.savefig(OUT / "fig_control.png", dpi=160); plt.close(fig)
 
 
