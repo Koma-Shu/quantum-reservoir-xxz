@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the master's thesis below."
+title: "Quantum reservoir computing with a Heisenberg XXZ chain and a single integrability-breaking defect"
+authors:
+  - family-names: Komatsugawa
+    given-names: Shu
+repository-code: "https://github.com/Koma-Shu/quantum-reservoir-xxz"
+keywords:
+  - quantum reservoir computing
+  - quantum chaos
+  - Heisenberg XXZ chain
+  - memory capacity
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Heisenberg XXZ スピン鎖による量子カオス系を活用した量子リザバーコンピューティング (Quantum Reservoir Computing Utilizing Quantum Chaotic Systems with Heisenberg XXZ Spin Chains)"
+  authors:
+    - family-names: Komatsugawa
+      given-names: Shu
+  institution:
+    name: "Graduate School of Information Science and Technology, Hokkaido University"
+  year: 2024

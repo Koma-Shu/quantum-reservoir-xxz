@@ -27,11 +27,12 @@ from scipy.linalg import eigh
 
 from qrc_xxz.hamiltonian import centre_site, parity_blocks, xxz_defect_sector_hamiltonian
 from qrc_xxz.level_stats import gap_ratio
-from qrc_xxz.reservoir import SequentialQRC
+from qrc_xxz.reservoir import ExactResetQRC, SequentialQRC
 from qrc_xxz.tasks import iid_uniform_input, ipc, memory_capacity
 
 CONFIGS = {
     "reset": dict(encode_axis="x", readout=("x", "y", "z", "zz"), reset_encoded=True),
+    "reset_rz": dict(encode_axis="z", readout=("x", "y", "z", "zz"), reset_encoded=True),
     "thesis": dict(encode_axis="z", readout=("x",), reset_encoded=False),
     "rz_xyz": dict(encode_axis="z", readout=("x", "y", "z"), reset_encoded=False),
     "rx_xyz": dict(encode_axis="x", readout=("x", "y", "z"), reset_encoded=False),
@@ -39,18 +40,28 @@ CONFIGS = {
 }
 
 
-def gap_ratio_for(n, Delta, lam):
-    H, st = xxz_defect_sector_hamiltonian(n, 1.0, Delta, lam, n // 2, defect_site=centre_site(n))
-    He, _, _ = parity_blocks(H, st, n)
-    return gap_ratio(eigh(He, eigvals_only=True))
+def gap_ratio_for(n, Delta, lam, defect_site=None):
+    """<r> in the S^z sector; reflection-even block for the central defect, whole sector otherwise
+    (an off-centre defect breaks reflection symmetry, so the sector is not further reducible)."""
+    c = centre_site(n)
+    d = c if defect_site is None else defect_site
+    H, st = xxz_defect_sector_hamiltonian(n, 1.0, Delta, lam, n // 2, defect_site=d)
+    if d == c:
+        H, _, _ = parity_blocks(H, st, n)
+    return gap_ratio(eigh(H, eigvals_only=True))
 
 
 def work(job):
-    n, Delta, lam, tau, theta, seed, T, n_traj, encoded, max_delay, ipc_degree, config = job
+    n, Delta, lam, tau, theta, seed, T, n_traj, encoded, max_delay, ipc_degree, config, defect, exact = job
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     u = iid_uniform_input(T, seed=seed)
-    q = SequentialQRC(n_sites=n, Delta=Delta, lam=lam, tau=tau, theta=theta, encoded_sites=encoded,
-                      defect_site=centre_site(n), seed=seed, n_trajectories=n_traj, **CONFIGS[config])
+    cfg = CONFIGS[config]
+    if exact and cfg["reset_encoded"]:
+        q = ExactResetQRC(n_sites=n, Delta=Delta, lam=lam, tau=tau, theta=theta, encoded_sites=encoded,
+                          defect_site=defect, encode_axis=cfg["encode_axis"], readout=cfg["readout"])
+    else:
+        q = SequentialQRC(n_sites=n, Delta=Delta, lam=lam, tau=tau, theta=theta, encoded_sites=encoded,
+                          defect_site=defect, seed=seed, n_trajectories=n_traj, **cfg)
     seq = np.repeat(u[:, None], len(encoded), axis=1)
     F = q.transform_sequence(seq)
     mc, caps = memory_capacity(F, u, max_delay=max_delay)
@@ -77,6 +88,9 @@ def main():
     ap.add_argument("--ipc-degree", type=int, default=2)
     ap.add_argument("--workers", type=int, default=max(1, os.cpu_count() or 1))
     ap.add_argument("--config", type=str, default="reset", choices=list(CONFIGS), help="encode/readout/reset configuration")
+    ap.add_argument("--exact", action="store_true", help="exact reset channel (ExactResetQRC) instead of trajectories")
+    ap.add_argument("--defect-site", type=int, default=None, help="site of the field defect (default: centre). "
+                    "An edge site (0 or N-1) keeps the chain integrable: the control experiment")
     ap.add_argument("--out", type=str, default="results/phase_a_full/N11")
     args = ap.parse_args()
 
@@ -84,15 +98,18 @@ def main():
     if n % 2 == 0:
         raise SystemExit("--n-sites must be odd")
     c = centre_site(n)
+    defect = c if args.defect_site is None else args.defect_site
     encoded = tuple(int(x) for x in args.encoded_sites.split(",")) if args.encoded_sites else tuple(s for s in range(0, n, 2) if s != c)
+    if defect in encoded:
+        raise SystemExit(f"defect site {defect} is an encoded site {encoded}; choose --encoded-sites without it")
     lams = [float(x) for x in args.lams.split(",")]
     taus = [float(x) for x in args.taus.split(",")]
     out = Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)
 
-    print(f"N={n} encoded={encoded} centre={c} lams={lams} taus={taus} seeds={args.seeds} traj={args.n_trajectories} T={args.T}")
-    r_of = {lam: gap_ratio_for(n, args.Delta, lam) for lam in lams}
+    print(f"N={n} encoded={encoded} defect={defect} lams={lams} taus={taus} seeds={args.seeds} traj={args.n_trajectories} T={args.T}")
+    r_of = {lam: gap_ratio_for(n, args.Delta, lam, defect) for lam in lams}
     n_traj = args.n_trajectories if CONFIGS[args.config]["reset_encoded"] else 1  # unitary configs are deterministic
-    jobs = [(n, args.Delta, lam, tau, args.theta, seed, args.T, n_traj, encoded, args.max_delay, args.ipc_degree, args.config)
+    jobs = [(n, args.Delta, lam, tau, args.theta, seed, args.T, n_traj, encoded, args.max_delay, args.ipc_degree, args.config, defect, args.exact)
             for lam in lams for tau in taus for seed in range(args.seeds)]
     t0 = time.time()
     # resumable: every finished job is appended to <out>_raw.jsonl and skipped on restart
@@ -131,7 +148,7 @@ def main():
             summary.append(rec)
     with open(f"{out}_summary.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(summary[0].keys())); w.writeheader(); w.writerows(summary)
-    json.dump({**vars(args), "encoded_sites": encoded, "seconds": time.time() - t0}, open(f"{out}_args.json", "w"), indent=1)
+    json.dump({**vars(args), "encoded_sites": encoded, "defect_site_used": defect, "seconds": time.time() - t0}, open(f"{out}_args.json", "w"), indent=1)
     print("wrote", f"{out}_raw.csv", f"{out}_summary.csv")
 
     try:

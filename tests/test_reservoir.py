@@ -142,3 +142,14 @@ def test_block_propagator_matches_dense():
         assert np.allclose(B @ psi, U @ psi)
         rho = np.outer(psi, psi.conj())
         assert np.allclose(B.apply_rho(rho), U @ rho @ U.conj().T)
+
+
+def test_exact_reset_matches_density_matrix():
+    from qrc_xxz.reservoir import ExactResetQRC
+    n = 7
+    seq = np.random.default_rng(11).uniform(-1, 1, size=(6, 3))
+    kw = dict(n_sites=n, lam=0.8, tau=1.0, theta=1.0, encoded_sites=(0, 2, 6), defect_site=3,
+              encode_axis="x", readout=("x", "y", "z", "zz"))
+    exact = DensityMatrixQRC(reset_encoded=True, **kw).transform_sequence(seq)
+    fast = ExactResetQRC(**kw).transform_sequence(seq)
+    assert np.allclose(fast, exact, atol=1e-10)

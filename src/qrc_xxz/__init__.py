@@ -24,7 +24,7 @@ Conventions
 
 from .operators import SX, SY, SZ, PAULI_X, PAULI_Y, PAULI_Z, kron_all, op_on_site, sector_states
 from .hamiltonian import xxz_defect_hamiltonian, xxz_defect_sector_hamiltonian, parity_blocks
-from .reservoir import LegacyFeatureMap, SequentialQRC, DensityMatrixQRC, plus_i_product_state
+from .reservoir import LegacyFeatureMap, SequentialQRC, DensityMatrixQRC, ExactResetQRC, plus_i_product_state
 from .level_stats import gap_ratio, spacing_distribution, kl_to_references, R_POISSON, R_GOE, R_GOE_SURMISE
 from .data import load_robot_failures
 from .evaluation import repeated_cv_accuracy, baseline_table
@@ -32,7 +32,7 @@ from .evaluation import repeated_cv_accuracy, baseline_table
 __all__ = [
     "SX", "SY", "SZ", "PAULI_X", "PAULI_Y", "PAULI_Z", "kron_all", "op_on_site", "sector_states",
     "xxz_defect_hamiltonian", "xxz_defect_sector_hamiltonian", "parity_blocks",
-    "LegacyFeatureMap", "SequentialQRC", "DensityMatrixQRC", "plus_i_product_state",
+    "LegacyFeatureMap", "SequentialQRC", "DensityMatrixQRC", "ExactResetQRC", "plus_i_product_state",
     "gap_ratio", "spacing_distribution", "kl_to_references", "R_POISSON", "R_GOE", "R_GOE_SURMISE",
     "load_robot_failures", "repeated_cv_accuracy", "baseline_table",
 ]

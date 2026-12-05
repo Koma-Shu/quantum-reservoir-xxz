@@ -1,0 +1,8 @@
+N=11 encoded=(0, 2, 4, 6, 8) defect=10 lams=[0.0, 0.3, 0.7, 1.0, 1.5, 2.0, 3.0, 5.0, 10.0] taus=[1.0] seeds=5 traj=4 T=3000
+  10/45 done (146s)
+  20/45 done (248s)
+  30/45 done (401s)
+  40/45 done (514s)
+  45/45 done (608s)
+wrote results/thesis_revision/control_edge_raw.csv results/thesis_revision/control_edge_summary.csv
+wrote results/thesis_revision/control_edge.png

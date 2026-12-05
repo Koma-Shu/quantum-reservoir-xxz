@@ -101,9 +101,11 @@ class BlockPropagator:
             self.blocks.append((idx, V, phase))
 
     def __matmul__(self, psi: np.ndarray) -> np.ndarray:
+        """Apply U to a state vector, or to each column of a (2^N, k) matrix of states."""
         out = np.empty_like(psi, dtype=complex)
         for idx, V, phase in self.blocks:
-            out[idx] = V @ (phase * (V.conj().T @ psi[idx]))
+            ph = phase if psi.ndim == 1 else phase[:, None]
+            out[idx] = V @ (ph * (V.conj().T @ psi[idx]))
         return out
 
     def apply_rho(self, rho: np.ndarray) -> np.ndarray:
@@ -515,6 +517,90 @@ class DensityMatrixQRC:
                     feats.append(np.array([float(np.real((O @ rho).diagonal().sum())) for O in self._ops[r]]))
                 out[t, v * nf:(v + 1) * nf] = np.concatenate(feats)
             rho = self._dephase(rho)
+        return out
+
+    def transform(self, sequences: np.ndarray) -> np.ndarray:
+        return np.stack([self.transform_sequence(s, sequence_index=i).ravel() for i, s in enumerate(sequences)])
+
+
+@dataclass
+class ExactResetQRC:
+    """Exact channel-level simulation of full reset injection, without density matrices.
+
+    When every input qubit is reset at every step (``reset_encoded=True`` with
+    ``reset_probability=1``), the state right after injection is a product
+    ``sigma_rest ⊗ |Phi(u)><Phi(u)|`` of the non-input sites (``2^{N-n_in}``-dimensional mixed state)
+    and the pure input state.  Diagonalising ``sigma_rest`` turns the channel into the unitary
+    evolution of at most ``2^{N-n_in}`` pure states, so one step costs that many state-vector
+    evolutions instead of an O(8^N) density-matrix update.  Results equal ``DensityMatrixQRC``
+    (no dephasing, exact expectation values).
+    """
+
+    n_sites: int = 11
+    J: float = 1.0
+    Delta: float = 0.5
+    lam: float = 0.0
+    tau: float = 1.0
+    theta: float = np.pi / 90
+    encoded_sites: Sequence[int] | None = None
+    defect_site: int | None = None
+    encode_axis: Axis = "x"
+    readout: Sequence[str] = ("x", "y", "z", "zz")
+    perturbation: str = "defect"
+    eig_cutoff: float = 1e-12
+
+    # fields expected by _validate_common
+    shots: None = None
+    dephasing: float = 0.0
+
+    def __post_init__(self):
+        _validate_common(self)
+        self.rest = tuple(s for s in range(self.n_sites) if s not in self.encoded_sites)
+        self.order = self.rest + tuple(self.encoded_sites)      # axis order used to build states
+        self.inverse = tuple(np.argsort(self.order))           # back to site order 0..N-1
+        n_rest = len(self.rest)
+        q = PLUS_I
+        sigma = np.ones((1, 1), dtype=complex)
+        for _ in range(n_rest):
+            sigma = np.kron(sigma, np.outer(q, q.conj()))
+        self.sigma0 = sigma
+
+    @property
+    def n_features_per_step(self) -> int:
+        return _n_features(self)
+
+    def _measure(self, states, probs) -> np.ndarray:
+        feats = 0.0
+        for p, psi in zip(probs, states):
+            feats = feats + p * _sample_readout(psi, self.n_sites, self.readout, self._pairs, None, None)
+        return feats
+
+    def transform_sequence(self, seq: np.ndarray, sequence_index: int = 0) -> np.ndarray:
+        seq = np.atleast_2d(np.asarray(seq, dtype=float))
+        n = self.n_sites
+        n_rest, n_in = len(self.rest), len(self.encoded_sites)
+        sigma = self.sigma0
+        out = np.zeros((seq.shape[0], self.n_features_per_step))
+        for t, u_t in enumerate(seq):
+            u_t = _check_inputs(u_t, n_in)
+            phi = np.ones(1, dtype=complex)
+            for u in u_t:
+                phi = np.kron(phi, _input_state(self.encode_axis, self.theta * u))
+            w, v = np.linalg.eigh(sigma)
+            keep = w > self.eig_cutoff
+            w, v = w[keep], v[:, keep]
+            cols = []
+            for k in range(len(w)):
+                full = np.kron(v[:, k], phi).reshape([2] * n)           # axes in self.order
+                cols.append(np.transpose(full, self.inverse).reshape(-1))  # axes in site order
+            evolved = self.U @ np.stack(cols, axis=1)                  # all states at once
+            states = [evolved[:, k] for k in range(evolved.shape[1])]
+            out[t] = self._measure(states, w)
+            sigma = np.zeros((2 ** n_rest, 2 ** n_rest), dtype=complex)
+            for p, psi in zip(w, states):
+                m = np.transpose(psi.reshape([2] * n), self.order).reshape(2 ** n_rest, 2 ** n_in)
+                sigma += p * (m @ m.conj().T)
+            sigma = (sigma + sigma.conj().T) / 2
         return out
 
     def transform(self, sequences: np.ndarray) -> np.ndarray:

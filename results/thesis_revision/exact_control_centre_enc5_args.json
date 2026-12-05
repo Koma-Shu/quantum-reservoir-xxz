@@ -1,0 +1,26 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "theta": 1.0,
+ "T": 2000,
+ "seeds": 3,
+ "n_trajectories": 4,
+ "taus": "1",
+ "lams": "0,0.3,1,2,3,10",
+ "encoded_sites": [
+  0,
+  2,
+  4,
+  6,
+  8
+ ],
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "workers": 4,
+ "config": "reset",
+ "exact": true,
+ "defect_site": null,
+ "out": "results/thesis_revision/exact_control_centre_enc5",
+ "defect_site_used": 5,
+ "seconds": 1359.2900023460388
+}

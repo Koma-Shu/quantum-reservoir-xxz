@@ -3,12 +3,15 @@
   results/thesis_revision/fig_model.png        model schematic (chain, defect, input sites, read-out)
   results/thesis_revision/fig_level_stats.png  gap ratio <r>(lambda) for N = 11, 13, 15
   results/thesis_revision/fig_axis.png         memory capacity vs lambda for Rx / Rz / Ry reset injection
+  results/thesis_revision/fig_mc.png           memory capacity and quadratic IPC vs lambda for four tau (N = 11)
+  results/thesis_revision/fig_control.png      centre defect (chaotic) vs edge defect (integrable) control
 
 Usage: python scripts/make_thesis_figures.py
 """
 from __future__ import annotations
 
 import csv
+import numpy as np
 from pathlib import Path
 
 import matplotlib
@@ -69,24 +72,94 @@ def level_stats():
 
 
 def axis_comparison():
-    p = OUT / "axis_summary.csv"
-    if not p.exists():
+    ex_x, ex_z = OUT / "exact_N11_tau1_summary.csv", OUT / "exact_rz_reset_summary.csv"
+    if ex_x.exists() and ex_z.exists():
+        rows = [dict(r, variant="axis:x") for r in _rows(ex_x)] + [dict(r, variant="axis:z") for r in _rows(ex_z)]
+        rows += [r for r in _rows(OUT / "axis_summary.csv") if r["variant"] == "axis:y"]  # Ry: input not written
+    else:
+        rows = _rows(OUT / "axis_summary.csv")
+    if not rows:
         return
-    rows = list(csv.DictReader(open(p)))
-    fig, ax = plt.subplots(figsize=(6.2, 3.9))
+    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0))
     labels = {"axis:x": "reset + Rx(θu)|+i⟩  (corrected)", "axis:z": "reset + Rz(θu)|+i⟩  (thesis encoding)",
               "axis:y": "reset + Ry(θu)|+i⟩  (= |+i⟩, input not written)"}
     for v, m in (("axis:x", "o"), ("axis:z", "s"), ("axis:y", "^")):
         sub = [r for r in rows if r["variant"] == v]
         xs = [float(r["lam"]) if float(r["lam"]) > 0 else 0.02 for r in sub]
-        ax.errorbar(xs, [float(r["MC_mean"]) for r in sub], yerr=[float(r["MC_sem"]) for r in sub],
-                    marker=m, capsize=2, lw=1.4, label=labels[v])
-    ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
-    ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]   (λ = 0 plotted at 0.02)")
-    ax.set_ylabel("memory capacity MC")
-    ax.set_title("Encoding axis with reset injection (N = 11, τ = 1, 5 input sequences)", fontsize=10)
-    ax.legend(fontsize=8, loc="center left")
+        for ax, key in zip(axes, ("MC", "IPC_deg2")):
+            if f"{key}_mean" in sub[0]:
+                ax.errorbar(xs, [float(r[f"{key}_mean"]) for r in sub], yerr=[float(r[f"{key}_sem"]) for r in sub],
+                            marker=m, capsize=2, lw=1.4, label=labels[v])
+    for ax, ttl in zip(axes, ("linear memory capacity MC", "quadratic IPC (degree 2)")):
+        ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
+        ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]   (λ = 0 plotted at 0.02)", fontsize=10)
+        ax.set_title(ttl, fontsize=11)
+    axes[0].legend(fontsize=8, loc="center left")
     fig.tight_layout(); fig.savefig(OUT / "fig_axis.png", dpi=160); plt.close(fig)
+
+
+def _rows(*paths):
+    out = []
+    for p in paths:
+        if p.exists():
+            out += list(csv.DictReader(open(p)))
+    return out
+
+
+def _exact_grid():
+    """Exact-channel rows of the main N = 11 grid: tau = 1 (5 input sequences), tau = 2, 4 (3 sequences)."""
+    import json
+    out = {}
+    for name in ("exact_N11_tau1_raw.jsonl", "exact_N11_taus_raw.jsonl"):
+        p = OUT / name
+        if not p.exists():
+            continue
+        for line in open(p):
+            r = json.loads(line)
+            if (r["tau"] == 1.0 and r["seed"] < 5) or (r["tau"] in (2.0, 4.0) and r["seed"] < 3):
+                out.setdefault((r["tau"], r["lam"]), []).append(r)
+    return out
+
+
+def mc_figure():
+    grid = _exact_grid()
+    if not grid:
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0))
+    for tau, m in ((1.0, "o"), (2.0, "s"), (4.0, "^")):
+        lams = sorted(l for t, l in grid if t == tau)
+        xs = [l if l > 0 else 0.02 for l in lams]
+        for ax, key in zip(axes, ("MC", "IPC_deg2")):
+            v = [np.array([r[key] for r in grid[(tau, l)]]) for l in lams]
+            ax.errorbar(xs, [x.mean() for x in v], yerr=[x.std(ddof=1) / np.sqrt(len(x)) for x in v],
+                        marker=m, capsize=2, lw=1.3, ms=4, label=f"τ = {tau:g}")
+    for ax, ttl in zip(axes, ("linear memory capacity MC", "quadratic IPC (degree 2)")):
+        ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
+        ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]   (λ = 0 plotted at 0.02)", fontsize=10)
+        ax.set_title(ttl, fontsize=11); ax.tick_params(labelsize=9)
+    axes[0].legend(fontsize=9)
+    fig.tight_layout(); fig.savefig(OUT / "fig_mc.png", dpi=160); plt.close(fig)
+
+
+def control_figure():
+    pc, pe = OUT / "exact_control_centre_enc5_summary.csv", OUT / "exact_control_edge_summary.csv"
+    if not (pc.exists() and pe.exists()):
+        pc, pe = OUT / "control_centre_summary.csv", OUT / "control_edge_summary.csv"
+    if not (pc.exists() and pe.exists()):
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0))
+    for p, lab, m in ((pc, "defect at the centre (site 5): non-integrable", "o"), (pe, "defect at the edge (site 10): integrable", "s")):
+        rows = list(csv.DictReader(open(p)))
+        xs = [float(r["lam"]) if float(r["lam"]) > 0 else 0.02 for r in rows]
+        for ax, key in zip(axes, ("MC", "IPC_deg2")):
+            ax.errorbar(xs, [float(r[f"{key}_mean"]) for r in rows], yerr=[float(r[f"{key}_sem"]) for r in rows],
+                        marker=m, capsize=2, lw=1.4, label=lab)
+    for ax, ttl in zip(axes, ("linear memory capacity MC", "quadratic IPC (degree 2)")):
+        ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
+        ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]   (λ = 0 plotted at 0.02)", fontsize=10)
+        ax.set_title(ttl, fontsize=11)
+    axes[0].legend(fontsize=8)
+    fig.tight_layout(); fig.savefig(OUT / "fig_control.png", dpi=160); plt.close(fig)
 
 
 if __name__ == "__main__":
@@ -94,4 +167,6 @@ if __name__ == "__main__":
     model_schematic()
     level_stats()
     axis_comparison()
+    mc_figure()
+    control_figure()
     print("wrote", OUT / "fig_model.png", OUT / "fig_level_stats.png", OUT / "fig_axis.png")

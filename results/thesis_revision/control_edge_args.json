@@ -1,0 +1,25 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "theta": 1.0,
+ "T": 3000,
+ "seeds": 5,
+ "n_trajectories": 4,
+ "taus": "1",
+ "lams": "0,0.3,0.7,1,1.5,2,3,5,10",
+ "encoded_sites": [
+  0,
+  2,
+  4,
+  6,
+  8
+ ],
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "workers": 4,
+ "config": "reset",
+ "defect_site": 10,
+ "out": "results/thesis_revision/control_edge",
+ "defect_site_used": 10,
+ "seconds": 608.3587427139282
+}
