@@ -1,0 +1,14 @@
+N=11 encoded=(0, 2, 4, 6, 8, 10) variants=['axis:x', 'axis:y', 'axis:z'] lams=[0.0, 0.1, 0.3, 0.7, 1.5, 3.0, 10.0] seeds=5 jobs=105
+  10/105 done (259s)
+  20/105 done (501s)
+  30/105 done (830s)
+  40/105 done (1053s)
+  50/105 done (1284s)
+  60/105 done (1397s)
+  70/105 done (1554s)
+  80/105 done (1659s)
+  90/105 done (1809s)
+  100/105 done (1912s)
+  105/105 done (2012s)
+wrote results/thesis_revision/axis_summary.csv
+wrote results/thesis_revision/axis.png

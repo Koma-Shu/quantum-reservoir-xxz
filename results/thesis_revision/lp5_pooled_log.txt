@@ -1,0 +1,99 @@
+  1/80 proposed   tau=1 lam=  0.1 acc=0.539±0.040 (41s)
+  2/80 proposed   tau=1 lam=    0 acc=0.566±0.035 (41s)
+  3/80 proposed   tau=1 lam=  0.3 acc=0.540±0.036 (82s)
+  4/80 proposed   tau=1 lam=  0.5 acc=0.571±0.012 (82s)
+  5/80 proposed   tau=1 lam=  1.5 acc=0.607±0.016 (123s)
+  6/80 proposed   tau=1 lam=    1 acc=0.614±0.012 (124s)
+  7/80 proposed   tau=1 lam=    2 acc=0.605±0.015 (164s)
+  8/80 proposed   tau=1 lam=    3 acc=0.575±0.046 (165s)
+  9/80 proposed   tau=1 lam=   10 acc=0.584±0.029 (206s)
+  10/80 proposed   tau=1 lam=    5 acc=0.590±0.030 (208s)
+  11/80 proposed   tau=2 lam=    0 acc=0.613±0.016 (251s)
+  12/80 proposed   tau=2 lam=  0.1 acc=0.629±0.011 (253s)
+  13/80 proposed   tau=2 lam=  0.3 acc=0.581±0.011 (293s)
+  14/80 proposed   tau=2 lam=  0.5 acc=0.590±0.021 (294s)
+  15/80 proposed   tau=2 lam=    1 acc=0.576±0.029 (334s)
+  16/80 proposed   tau=2 lam=  1.5 acc=0.573±0.008 (334s)
+  17/80 proposed   tau=2 lam=    2 acc=0.532±0.016 (377s)
+  18/80 proposed   tau=2 lam=    3 acc=0.580±0.028 (378s)
+  19/80 proposed   tau=2 lam=    5 acc=0.585±0.021 (419s)
+  20/80 proposed   tau=2 lam=   10 acc=0.553±0.016 (419s)
+  21/80 rz_reset   tau=1 lam=    0 acc=0.575±0.033 (460s)
+  22/80 rz_reset   tau=1 lam=  0.1 acc=0.569±0.038 (461s)
+  23/80 rz_reset   tau=1 lam=  0.3 acc=0.565±0.017 (503s)
+  24/80 rz_reset   tau=1 lam=  0.5 acc=0.547±0.040 (506s)
+  25/80 rz_reset   tau=1 lam=    1 acc=0.576±0.016 (546s)
+  26/80 rz_reset   tau=1 lam=  1.5 acc=0.564±0.030 (551s)
+  27/80 rz_reset   tau=1 lam=    2 acc=0.609±0.031 (590s)
+  28/80 rz_reset   tau=1 lam=    3 acc=0.518±0.010 (594s)
+  29/80 rz_reset   tau=1 lam=    5 acc=0.576±0.019 (633s)
+  30/80 rz_reset   tau=1 lam=   10 acc=0.589±0.011 (637s)
+  31/80 rz_reset   tau=2 lam=    0 acc=0.545±0.022 (676s)
+  32/80 rz_reset   tau=2 lam=  0.1 acc=0.568±0.019 (682s)
+  33/80 rz_reset   tau=2 lam=  0.3 acc=0.526±0.015 (718s)
+  34/80 rz_reset   tau=2 lam=  0.5 acc=0.555±0.024 (724s)
+  35/80 rz_reset   tau=2 lam=    1 acc=0.540±0.017 (760s)
+  36/80 rz_reset   tau=2 lam=  1.5 acc=0.518±0.045 (768s)
+  37/80 rz_reset   tau=2 lam=    2 acc=0.493±0.039 (807s)
+  38/80 rz_reset   tau=2 lam=    3 acc=0.495±0.024 (813s)
+  39/80 rz_reset   tau=2 lam=    5 acc=0.546±0.012 (850s)
+  40/80 rz_reset   tau=2 lam=   10 acc=0.537±0.015 (855s)
+  41/80 unitary_rz tau=1 lam=    0 acc=0.612±0.025 (858s)
+  42/80 unitary_rz tau=1 lam=  0.1 acc=0.645±0.027 (865s)
+  43/80 unitary_rz tau=1 lam=  0.3 acc=0.660±0.024 (866s)
+  44/80 unitary_rz tau=1 lam=  0.5 acc=0.668±0.021 (874s)
+  45/80 unitary_rz tau=1 lam=    1 acc=0.633±0.008 (875s)
+  46/80 unitary_rz tau=1 lam=  1.5 acc=0.635±0.009 (884s)
+  47/80 unitary_rz tau=1 lam=    2 acc=0.625±0.011 (885s)
+  48/80 unitary_rz tau=1 lam=    3 acc=0.624±0.011 (894s)
+  49/80 unitary_rz tau=1 lam=    5 acc=0.612±0.016 (895s)
+  50/80 unitary_rz tau=1 lam=   10 acc=0.632±0.024 (902s)
+  51/80 unitary_rz tau=2 lam=    0 acc=0.593±0.009 (903s)
+  52/80 unitary_rz tau=2 lam=  0.1 acc=0.603±0.017 (911s)
+  53/80 unitary_rz tau=2 lam=  0.3 acc=0.606±0.015 (912s)
+  54/80 unitary_rz tau=2 lam=  0.5 acc=0.590±0.006 (919s)
+  55/80 unitary_rz tau=2 lam=    1 acc=0.592±0.009 (922s)
+  56/80 unitary_rz tau=2 lam=  1.5 acc=0.631±0.016 (927s)
+  57/80 unitary_rz tau=2 lam=    2 acc=0.572±0.012 (931s)
+  58/80 unitary_rz tau=2 lam=    3 acc=0.609±0.020 (936s)
+  59/80 unitary_rz tau=2 lam=    5 acc=0.650±0.011 (939s)
+  60/80 legacy     tau=1 lam=    0 acc=0.623±0.012 (944s)
+  61/80 unitary_rz tau=2 lam=   10 acc=0.611±0.027 (946s)
+  62/80 legacy     tau=1 lam=  0.1 acc=0.625±0.008 (947s)
+  63/80 legacy     tau=1 lam=  0.3 acc=0.621±0.010 (949s)
+  64/80 legacy     tau=1 lam=  0.5 acc=0.623±0.011 (951s)
+  65/80 legacy     tau=1 lam=    1 acc=0.629±0.016 (952s)
+  66/80 legacy     tau=1 lam=  1.5 acc=0.629±0.013 (955s)
+  67/80 legacy     tau=1 lam=    2 acc=0.625±0.014 (956s)
+  68/80 legacy     tau=1 lam=    3 acc=0.625±0.014 (958s)
+  69/80 legacy     tau=1 lam=    5 acc=0.623±0.011 (959s)
+  70/80 legacy     tau=1 lam=   10 acc=0.623±0.011 (963s)
+  71/80 legacy     tau=2 lam=    0 acc=0.623±0.012 (964s)
+  72/80 legacy     tau=2 lam=  0.1 acc=0.623±0.011 (965s)
+  73/80 legacy     tau=2 lam=  0.3 acc=0.625±0.011 (966s)
+  74/80 legacy     tau=2 lam=  0.5 acc=0.618±0.008 (966s)
+  75/80 legacy     tau=2 lam=    1 acc=0.621±0.019 (967s)
+  76/80 legacy     tau=2 lam=  1.5 acc=0.622±0.019 (968s)
+  77/80 legacy     tau=2 lam=    2 acc=0.618±0.015 (968s)
+  78/80 legacy     tau=2 lam=    3 acc=0.625±0.016 (970s)
+  79/80 legacy     tau=2 lam=    5 acc=0.623±0.013 (970s)
+  80/80 legacy     tau=2 lam=   10 acc=0.622±0.011 (971s)
+{
+ "majority class": [
+  0.2865853658536585,
+  0.0
+ ],
+ "logreg on raw flattened inputs (scaled)": [
+  0.5072727272727272,
+  0.04083073303689973
+ ],
+ "logreg on raw flattened inputs (unscaled)": [
+  0.5777272727272728,
+  0.014034896001934732
+ ],
+ "logreg on per-channel mean/std/min/max": [
+  0.6645075757575757,
+  0.019422475455016925
+ ]
+}
+wrote results/thesis_revision/lp5_pooled.png

@@ -1,0 +1,23 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "tau": 1.0,
+ "theta": 1.0,
+ "T": 3000,
+ "seeds": 5,
+ "n_trajectories": 4,
+ "lams": "0,0.1,0.3,0.7,1.5,3,10",
+ "variants": "axis:x,axis:y,axis:z",
+ "max_delay": 12,
+ "workers": 4,
+ "out": "results/thesis_revision/axis",
+ "encoded_sites": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "seconds": 2012.1303992271423
+}

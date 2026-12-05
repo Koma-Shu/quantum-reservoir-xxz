@@ -1,0 +1,30 @@
+{
+ "baselines": {
+  "majority class": [
+   0.2865853658536585,
+   0.0
+  ],
+  "logreg on raw flattened inputs (scaled)": [
+   0.5072727272727272,
+   0.04083073303689973
+  ],
+  "logreg on raw flattened inputs (unscaled)": [
+   0.5777272727272728,
+   0.014034896001934732
+  ],
+  "logreg on per-channel mean/std/min/max": [
+   0.6645075757575757,
+   0.019422475455016925
+  ]
+ },
+ "args": {
+  "data": "data/robot+execution+failures/lp5.data",
+  "lams": "0,0.1,0.3,0.5,1,1.5,2,3,5,10",
+  "taus": "1,2",
+  "configs": "proposed,rz_reset,unitary_rz,legacy",
+  "n_trajectories": 4,
+  "workers": 4,
+  "out": "results/thesis_revision/lp5"
+ },
+ "seconds": 478.4953908920288
+}
