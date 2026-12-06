@@ -1,0 +1,26 @@
+{
+ "n_sites": 11,
+ "Delta": 0.5,
+ "theta": 1.0,
+ "T": 2000,
+ "seeds": 3,
+ "n_trajectories": 4,
+ "taus": "1",
+ "lams": "0,0.3,1,2,10",
+ "encoded_sites": [
+  0,
+  4,
+  6,
+  7,
+  9
+ ],
+ "max_delay": 12,
+ "ipc_degree": 2,
+ "workers": 1,
+ "config": "reset",
+ "exact": true,
+ "defect_site": 5,
+ "out": "results/stage_a/nbr_centre_both_S04679",
+ "defect_site_used": 5,
+ "seconds": 0.03129434585571289
+}
