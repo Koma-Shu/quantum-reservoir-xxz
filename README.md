@@ -12,17 +12,24 @@ Heisenberg XXZ スピン鎖の中央 1 サイトに磁場欠陥 λ を加える�
 |---|---|
 | 量子カオス性 | 隣接ギャップ比 ⟨r⟩ は λ ≈ 0.2〜1.5 J で GOE 的 (≥ 0.52)、λ ≥ 3 J で Poisson 側へ戻る (N = 11, 13, 15) |
 | 修士論文の帰無結果の原因 | 元の実装は毎時刻リザバーを初期化しており記憶がなかった。記述どおりのユニタリな入力注入でも、線形記憶容量は λ によらず 0 |
-| 非線形な容量 | 入力量子ビットをリセットして注入し、欠陥を入力サイトで挟むと、次数 2 の IPC は GOE 的な領域で可積分点より 11〜38% 大きく (τ = 1, 2, 4)、強い欠陥では下回る |
-| 入力配置への依存 | 入力サイトを欠陥から離すと、同じ λ で次数 2 の IPC はかえって減る (N = 9, 11)。増減は欠陥と入力サイトの位置関係で決まる |
-| 対照実験 | 同じ磁場を可積分性を保つ鎖の端に置くと、IPC の増加は現れない (ただし入力サイトとの隣接の有無とも交絡)。線形記憶容量は端の欠陥でも増えるため、カオス性の指標にならない |
+| 非線形な容量 | 入力量子ビットをリセットして注入し、欠陥を入力サイトで挟むと、次数 2 の IPC は GOE 的な領域で可積分点より 11〜38% 大きく (τ = 1, 2, 4)、強い欠陥では下回る。一見カオス性と対応するが、下の対照実験でこの解釈は否定される |
+| 可積分性の破れと IPC₂ | 欠陥の位置 (可積分性を破る中央 / 保つ端) と入力配置を独立に変えると、可積分性の破れは次数 2 の IPC の増減を決めていない (N = 11、鏡映対称でない入力配置の 2×2) |
+| 欠陥の隣の入力サイト | 特徴量の縮退の影響を受けない比較では、IPC₂ が弱〜中程度の λ で増えたのは欠陥サイトの隣がすべて入力サイトの配置だけ (N = 11 の 8 配置、中央・端の両方。増加は配置により +0.1〜+1.5)。隣に入力でないサイトがあると ≈ 0 か負 (N = 11 の 6 配置、N = 9, 13 でも同様)。経験的な規則性で、機構は不明 |
+| IPC₂ の内訳 | 増減の約 7〜9 割は異なる時刻の入力の積の項。容量の変化は λτ では揃わない |
+| 線形記憶容量 | ほとんどの配置で弱〜中程度の λ で増え、可積分なままの端の欠陥でも増える。カオス性の指標にならない |
+| 撤回 | 鏡映対称な入力配置 (入力サイト 1, 3, 5, 7, 9) に端の欠陥を置いた組での IPC₂ の大きな増加 (λ = 1 で +2.51) は、特徴量の縮退が解けることによる見かけのもので、根拠から外した (下の「方法上の注意」) |
 | 数値計算 | リセットチャネルを近似なしに計算 (`ExactResetQRC`)。量子軌道 4 本の平均では記憶容量が半分程度に過小評価される |
 | 元の分類タスク | 精度は λ にほとんど依存せず、記憶を測る指標としては不適切 |
 
 詳細は [docs/09_thesis_revision.md](docs/09_thesis_revision.md) を参照してください。
 
+**方法上の注意.** このリポジトリの計算では、同じ入力 u_t をすべての入力サイトに書き込みます。入力サイトの集合が鎖の鏡映で不変で、欠陥が中央にあるか λ = 0 のときは、鏡映で移り合う読み出し量が等しくなり特徴量の階数が落ちます (N = 11 で 43 個中 23)。このような配置に端の欠陥を置くと λ = 0.01 で階数が戻り、それだけで IPC₂ が増えます。鏡映対称な配置で端の欠陥と λ = 0 (または中央の欠陥) を比べた結果は交絡しています (`results/thesis_revision/exact_control_edge_adj*`, `results/stage_a/matched_edge_S2468*`, `results/stage_a/minimal_model_scan.txt` の端の欠陥の行。データは記録のため残しています)。今後の計算では、鏡映対称でない入力配置を使うか、入力サイトごとに独立な入力を書き込む必要があります。
+
 ![memory capacity and quadratic IPC](results/thesis_revision/fig_mc.png)
 
-![centre vs edge defect](results/thesis_revision/fig_control.png)
+![centre vs edge defect, asymmetric input layouts](results/thesis_revision/fig_control.png)
+
+上: 入力サイト 0, 2, …, 10 (欠陥の両隣が入力) での記憶容量と次数 2 の IPC。下: 鏡映対称でない 2 つの入力配置で欠陥を中央と端に置いた対照実験 (可積分点からの差、`results/stage_a/asym_*`)。
 
 ## 構成
 
@@ -31,7 +38,7 @@ docs/        研究の整理、コードの検証、研究計画、文献の整�
 src/qrc_xxz/ Python パッケージ (NumPy / SciPy / scikit-learn。GPU 不要)
 scripts/     データ取得と各計算のスクリプト
 tests/       単体テスト (pytest)
-results/     計算結果 (CSV / 図)
+results/     計算結果 (CSV / 図)。対照実験は results/stage_a/、N = 13 は results/n13/
 legacy/      修士研究当時のコードと実行結果 (無改変)
 data/        データ置き場 (scripts/download_data.sh で取得)
 ```
@@ -87,9 +94,25 @@ print(gap_ratio(eigh(H_even, eigvals_only=True)))    # 約 0.53 (GOE)。Poisson 
 | `python scripts/run_level_stats.py --n-sites 13` | 準位統計 ⟨r⟩(λ) |
 | `python scripts/run_phase_a_full.py --n-sites 11 --seeds 10 --taus 0.5,1,2,4` | 記憶容量と IPC の λ・τ 依存性 (中断しても再開可能) |
 | `python scripts/run_phase_b.py --n-sites 11 --variants axis:x,axis:y,axis:z` | エンコード軸の比較 |
+| `python scripts/run_phase_a_full.py --n-sites 11 --seeds 3 --taus 1 --T 2000 --exact --lams 0,0.3,1,2,10 --encoded-sites 1,3,4,7,9 --defect-site 10 --out results/stage_a/asym_edge_S13479` | 対照実験 (`results/stage_a/`)。入力配置と欠陥サイトを変えて実行 |
+| `python scripts/ipc2_decomposition.py --n-sites 11 --lams 0,0.3,1,10 --seeds 3 --layout adjacent:0,2,4,6,8,10 --layout far:0,2,8,10 --out results/stage_a/ipc2_decomp_N11` | 次数 2 の IPC の内訳 (同じ時刻 / 異なる時刻の積) |
 | `python scripts/run_thesis_revision.py --pooling pooled` | 修士論文の分類タスクの再計算 |
 | `python scripts/run_legacy_grid.py --grid 20` | 修士論文の λ–τ ヒートマップの再現 (元の実装で 62.5 時間 → 約 9 分) |
 | `python scripts/run_verification.py` | 元のコードの検証 |
+
+### `results/stage_a/` の対照実験 (N = 11, τ = 1, T = 2000, 厳密チャネル)
+
+| ファイル | 欠陥 | 入力サイト | 内容 |
+|---|---|---|---|
+| `asym_centre_S13479`, `asym_edge_S13479` | 中央 (5) / 端 (10) | 1, 3, 4, 7, 9 | 鏡映対称でない配置の 2×2。端の欠陥は隣がすべて入力 |
+| `asym_centre_S02378`, `asym_edge_S02378` | 中央 / 端 | 0, 2, 3, 7, 8 | 同上。どちらの欠陥も隣に入力なし |
+| `nbr_centre_both_S04679`, `nbr_centre_both_S1468` | 中央 | 0, 4, 6, 7, 9 / 1, 4, 6, 8 | 欠陥の隣がすべて入力 (近傍仮説の検証) |
+| `nbr_edge_S2369`, `nbr_edge_S0359` | 端 | 2, 3, 6, 9 / 0, 3, 5, 9 | 同上 |
+| `matched_centre_S2468` | 中央 | 2, 4, 6, 8 | 欠陥の隣がすべて入力 (鏡映対称だが欠陥が軸上で有効) |
+| `matched_edge_S2468` | 端 | 2, 4, 6, 8 | **交絡** (鏡映対称な配置に端の欠陥)。比較に使わない |
+| `delta0_adjacent` | 中央 | 0, 2, …, 10 | Δ = 0 (自由フェルミオン。磁場の位置によらず可積分) |
+| `ipc2_decomp_N11` | 中央 | 0, 2, …, 10 / 0, 2, 8, 10 | 次数 2 の IPC の内訳 |
+| `minimal_model_scan.txt` | 端 / 中央 | N = 3〜7 | 小さな鎖の走査。鏡映対称な配置に端の欠陥を置いた行は **交絡** |
 
 ## 規約
 

@@ -4,7 +4,8 @@
   results/thesis_revision/fig_level_stats.png  gap ratio <r>(lambda) for N = 11, 13, 15
   results/thesis_revision/fig_axis.png         memory capacity vs lambda for Rx / Rz / Ry reset injection
   results/thesis_revision/fig_mc.png           memory capacity and quadratic IPC vs lambda for four tau (N = 11)
-  results/thesis_revision/fig_control.png      2x2 control: centre/edge defect x input adjacent/not (paired differences)
+  results/thesis_revision/fig_control.png      2x2 control with asymmetric input layouts: centre/edge defect x
+                                               two layouts (paired differences; data in results/stage_a/asym_*)
 
 Usage: python scripts/make_thesis_figures.py
 """
@@ -153,17 +154,23 @@ def _paired_diff(path, key, max_seed=3):
 
 
 def control_figure():
-    """2x2 control: defect at the centre (non-integrable) or edge (integrable) x input site adjacent or not."""
-    runs = (("exact_control_centre_enc5", "centre, adjacent (inputs 0,2,4,6,8)", "o", "C0", "-"),
-            ("exact_control_centre_far5", "centre, not adjacent (inputs 1,3,7,9)", "o", "C0", "--"),
-            ("exact_control_edge_adj", "edge, adjacent (inputs 1,3,5,7,9)", "s", "C3", "-"),
-            ("exact_control_edge", "edge, not adjacent (inputs 0,2,4,6,8)", "s", "C3", "--"))
-    if not all((OUT / f"{r[0]}_raw.csv").exists() for r in runs):
+    """2x2 control: defect at the centre (non-integrable) or edge (integrable) x two mirror-asymmetric input layouts.
+
+    Only mirror-asymmetric layouts are used. With a mirror-symmetric layout (the same u_t is written to every
+    input site) an edge defect lifts a feature-rank degeneracy present at lambda = 0, which by itself changes
+    the capacities; the earlier version of this figure (edge defect, inputs 1,3,5,7,9) was confounded by this.
+    """
+    stage = ROOT / "results" / "stage_a"
+    runs = (("asym_centre_S13479", "centre, inputs 1,3,4,7,9 (one neighbour is an input)", "o", "C0", "-"),
+            ("asym_edge_S13479", "edge, inputs 1,3,4,7,9 (all neighbours are inputs)", "s", "C3", "-"),
+            ("asym_centre_S02378", "centre, inputs 0,2,3,7,8 (no input neighbour)", "o", "C0", "--"),
+            ("asym_edge_S02378", "edge, inputs 0,2,3,7,8 (no input neighbour)", "s", "C3", "--"))
+    if not all((stage / f"{r[0]}_raw.csv").exists() for r in runs):
         return
     fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0))
     for name, lab, mk, col, ls in runs:
         for ax, key in zip(axes, ("MC", "IPC_deg2")):
-            lams, m, e = _paired_diff(OUT / f"{name}_raw.csv", key)
+            lams, m, e = _paired_diff(stage / f"{name}_raw.csv", key)
             ax.errorbar(lams, m, yerr=e, marker=mk, color=col, ls=ls, capsize=2, lw=1.4,
                         mfc=col if ls == "-" else "white", label=lab)
     for ax, ttl in zip(axes, ("change in linear memory capacity ΔMC", "change in quadratic IPC ΔIPC$_2$")):
@@ -171,7 +178,7 @@ def control_figure():
         ax.axvspan(0.2, 1.5, color="#f2c14e", alpha=0.18, lw=0)
         ax.set_xscale("log"); ax.set_xlabel("defect strength λ [J]", fontsize=10)
         ax.set_title(ttl, fontsize=11)
-    axes[0].legend(fontsize=8, loc="lower left")
+    axes[0].legend(fontsize=7.5, loc="lower left")
     fig.tight_layout(); fig.savefig(OUT / "fig_control.png", dpi=160); plt.close(fig)
 
 

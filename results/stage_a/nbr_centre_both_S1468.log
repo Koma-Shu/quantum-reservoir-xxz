@@ -1,0 +1,7 @@
+N=11 encoded=(1, 4, 6, 8) defect=5 lams=[0.0, 0.3, 1.0, 2.0, 10.0] taus=[1.0] seeds=3 traj=4 T=2000
+  10/15 done (4942s)
+N=11 encoded=(1, 4, 6, 8) defect=5 lams=[0.0, 0.3, 1.0, 2.0, 10.0] taus=[1.0] seeds=3 traj=4 T=2000
+resuming: 14 jobs already done, 1 remaining
+  15/15 done (493s)
+wrote results/stage_a/nbr_centre_both_S1468_raw.csv results/stage_a/nbr_centre_both_S1468_summary.csv
+wrote results/stage_a/nbr_centre_both_S1468.png

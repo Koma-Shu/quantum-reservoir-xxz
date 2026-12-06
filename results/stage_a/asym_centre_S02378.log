@@ -1,0 +1,5 @@
+N=11 encoded=(0, 2, 3, 7, 8) defect=5 lams=[0.0, 0.3, 1.0, 2.0, 10.0] taus=[1.0] seeds=3 traj=4 T=2000
+resuming: 7 jobs already done, 8 remaining
+  15/15 done (1653s)
+wrote results/stage_a/asym_centre_S02378_raw.csv results/stage_a/asym_centre_S02378_summary.csv
+wrote results/stage_a/asym_centre_S02378.png
