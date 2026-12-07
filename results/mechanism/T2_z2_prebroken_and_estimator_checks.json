@@ -1,0 +1,17 @@
+{
+ "exact_vs_dm_offset0.000_maxdiff": 3.885780586188048e-15,
+ "exact_vs_dm_offset0.785_maxdiff": 7.105427357601002e-15,
+ "Piy_lam0_off0.000: max|YZZ(u)-YZZ(-u)|, max|XZ(u)+XZ(-u)|": [
+  1.2101430968414206e-14,
+  1.1851630787873546e-14
+ ],
+ "Piy_lam0.3_off0.000: max|YZZ(u)-YZZ(-u)|, max|XZ(u)+XZ(-u)|": [
+  0.4782427964680406,
+  0.7106670869369772
+ ],
+ "Piy_lam0_off0.785: max|YZZ(u)-YZZ(-u)|, max|XZ(u)+XZ(-u)|": [
+  1.1728210568526374,
+  1.4528458381078646
+ ],
+ "u_prefix_identical": true
+}

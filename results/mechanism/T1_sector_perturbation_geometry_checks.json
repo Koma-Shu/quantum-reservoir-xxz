@@ -1,0 +1,10 @@
+{
+ "dense_vs_block_z_lam0.0": 1.1857181902996672e-13,
+ "dense_vs_block_z_lam1.0": 9.228173780684301e-13,
+ "H_wb0_minus_H_z0": 0.0,
+ "H_y_hermitian": 0.0,
+ "ref_N9_even_MC": 2.9239708152098354,
+ "ref_N9_even_IPC2": 2.069267581468043,
+ "ref_expected": "MC=2.92397, IPC2=2.06927 (results/phase_a/phase_a_N9_exact.csv, lam=0)",
+ "ipc2_custom_vs_tasks": 2.220446049250313e-15
+}

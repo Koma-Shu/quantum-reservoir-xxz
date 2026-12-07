@@ -1,0 +1,66 @@
+{
+ "3site_D0.5_tau0.5": {
+  "varZ_lam0": 0.04892825458167295,
+  "varZ_max": 0.04892825458167295,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 0.75,
+  "lam_half_of_lam0": 0.75,
+  "lam_cZstd_half": 5.75
+ },
+ "3site_D0.5_tau1.0": {
+  "varZ_lam0": 0.11022871757493469,
+  "varZ_max": 0.11022871757493469,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 2.0,
+  "lam_half_of_lam0": 2.0,
+  "lam_cZstd_half": 3.0
+ },
+ "3site_D0.0_tau0.5": {
+  "varZ_lam0": 0.022314017154861407,
+  "varZ_max": 0.022314017154861407,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 6.0,
+  "lam_half_of_lam0": 6.0,
+  "lam_cZstd_half": 5.75
+ },
+ "3site_D0.0_tau1.0": {
+  "varZ_lam0": 0.09117691216164232,
+  "varZ_max": 0.09117691216164232,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 2.75,
+  "lam_half_of_lam0": 2.75,
+  "lam_cZstd_half": 2.75
+ },
+ "2site_D0.5_tau0.5": {
+  "varZ_lam0": 0.025517585768828933,
+  "varZ_max": 0.025517585768828933,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 0.5,
+  "lam_half_of_lam0": 0.5,
+  "lam_cZstd_half": 5.75
+ },
+ "2site_D0.5_tau1.0": {
+  "varZ_lam0": 0.05516446066277697,
+  "varZ_max": 0.05516446066277697,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 2.5,
+  "lam_half_of_lam0": 2.5,
+  "lam_cZstd_half": 3.0
+ },
+ "2site_D0.0_tau0.5": {
+  "varZ_lam0": 0.010672965876966931,
+  "varZ_max": 0.010755419339059859,
+  "lam_at_max": 1.75,
+  "lam_half_of_max": 6.0,
+  "lam_half_of_lam0": 6.0,
+  "lam_cZstd_half": 5.75
+ },
+ "2site_D0.0_tau1.0": {
+  "varZ_lam0": 0.04451988237047761,
+  "varZ_max": 0.04451988237047761,
+  "lam_at_max": 0.0,
+  "lam_half_of_max": 3.0,
+  "lam_half_of_lam0": 3.0,
+  "lam_cZstd_half": 3.0
+ }
+}
