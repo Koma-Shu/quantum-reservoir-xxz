@@ -12,7 +12,9 @@ with several estimators afterwards (``--analyse``):
   and both for delay windows 1..8 and 0..8.
 
 Run:      python scripts/n11_confirm.py --workers 4
-Analyse:  python scripts/n11_confirm.py --analyse
+Analyse:  python scripts/n11_confirm.py --analyse --tag cloud
+          (scores the feature files present on this machine, writes results/n11_confirm/capacities_<tag>.json,
+           and summarises all capacities_*.json, so results from several machines can be merged via git)
 Subset (e.g. to split between machines): --layouts P1,P2  --seeds 0,1,2
 """
 from __future__ import annotations
@@ -114,7 +116,8 @@ def capacities(F, u, min_delay):
     return out
 
 
-def analyse():
+def analyse(tag):
+    """Score every saved feature file here, write capacities_<tag>.json, then summarise all capacities_*.json."""
     rows = []
     for f in sorted(FEAT.glob("*.npz")):
         name, lamtag, stag = f.stem.split("_")
@@ -129,8 +132,13 @@ def analyse():
                 for q, x in v.items():
                     rec[f"{est}_k{md}_{q}"] = x
         rows.append(rec)
-    (OUT / "capacities.json").write_text(json.dumps(rows, indent=0))
-    summarize(rows)
+        print(f.stem, rank, round(rec['std_k1_IPC2'], 3), flush=True)
+    (OUT / f"capacities_{tag}.json").write_text(json.dumps(rows, indent=0))
+    merged = {}
+    for f in sorted(OUT.glob("capacities_*.json")):  # results from other machines
+        for r in json.loads(f.read_text()):
+            merged[(r["layout"], r["lam"], r["seed"])] = r
+    summarize(list(merged.values()))
 
 
 def summarize(rows):
@@ -171,11 +179,12 @@ def main():
     ap.add_argument("--layouts", default=",".join(LAYOUTS))
     ap.add_argument("--seeds", default=",".join(map(str, SEEDS)))
     ap.add_argument("--analyse", action="store_true")
+    ap.add_argument("--tag", default="local", help="name of capacities_<tag>.json written by --analyse")
     a = ap.parse_args()
     _check_layouts()
     FEAT.mkdir(parents=True, exist_ok=True)
     if a.analyse:
-        analyse(); return
+        analyse(a.tag); return
     names, seeds = a.layouts.split(","), [int(s) for s in a.seeds.split(",")]
     # seed-major order so that complete seeds accumulate first
     jobs = [(n, lam, s) for s in seeds for n in names for lam in LAMS
