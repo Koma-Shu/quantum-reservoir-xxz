@@ -46,6 +46,11 @@ LAYOUTS = {
     "F6": ((0, 4, 6, 8, 9), 5),   # P3 with 1->0
     "F7": ((0, 2, 4, 8, 9), 5),   # Q2 left side, free cluster 5,6,7
     "F8": ((1, 3, 7, 9, 10), 5),  # no nbr input, inputs at distance 2
+    # replica test: both neighbours inputs; does another free site share the defect's environment?
+    "G1": ((2, 3, 4, 6, 7), 5),   # no replica of site 5
+    "G2": ((0, 1, 4, 6, 9), 5),   # no replica (site 7 lies in cluster {7,8})
+    "G3": ((0, 1, 4, 6, 8), 5),   # replica: site 7 (between inputs 6 and 8)
+    "G4": ((1, 2, 4, 6, 7), 5),   # replica: site 3 (between inputs 2 and 4)
 }
 LAMS = (0.0, 0.3, 1.0)
 SEEDS = tuple(range(4))
@@ -181,6 +186,7 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--layouts", default=",".join(LAYOUTS))
     ap.add_argument("--seeds", default=",".join(map(str, SEEDS)))
+    ap.add_argument("--lams", default=",".join(f"{x:g}" for x in LAMS), help="subset of lambdas to run")
     ap.add_argument("--analyse", action="store_true")
     ap.add_argument("--tag", default="local", help="name of capacities_<tag>.json written by --analyse")
     a = ap.parse_args()
@@ -190,7 +196,7 @@ def main():
         analyse(a.tag); return
     names, seeds = a.layouts.split(","), [int(s) for s in a.seeds.split(",")]
     # seed-major order so that complete seeds accumulate first
-    jobs = [(n, lam, s) for s in seeds for n in names for lam in LAMS
+    jobs = [(n, lam, s) for s in seeds for n in names for lam in [float(x) for x in a.lams.split(",")]
             if not (FEAT / f"{n}_lam{lam:g}_s{s}.npz").exists()]
     print(f"{len(jobs)} jobs to run", flush=True)
     t0 = time.time()
