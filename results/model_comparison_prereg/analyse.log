@@ -1,0 +1,15 @@
+analysis
+  M-P    R2 +0.217  MAE 0.131  accuracy 0.767  balanced 0.825  FP 66  FN 1
+  M-SEG  R2 +0.483  MAE 0.109  accuracy 0.809  balanced 0.775  FP 25  FN 30
+  M-VD   R2 +0.646  MAE 0.084  accuracy 0.865  balanced 0.847  FP 20  FN 19
+  MSE(M-SEG) - MSE(M-VD) = +0.00778; 95% interval over layouts [0.0024960835744912567, 0.01296745710746581], over motif classes [0.0023047338358289557, 0.01334775699033308]
+  verdict: M-VD_WINS: M-VD predicts better than M-SEG on new layouts
+  S1a_no_gain: {"grade": "pass", "n": 20}
+  S1b_inner_sites_lose: {"grade": "pass", "n": 10}
+  S2_long_flank_4_segments: {"valid": true, "n": 20, "M_SEG": "not falsified", "M_VD": "falsified"}
+  S3_SEG_ends_no_gain: {"grade": "fail", "n": 36}
+  S3_VD_ends: {"grade": "pass", "n": 36}
+  S3_middle_no_gain: {"grade": "pass", "n": 24}
+  S4_small_u_3_site_motif: {"reading": "mixed", "M-P": "fail", "M-SEG": "fail", "M-VD": "fail"}
+  S5_same_predictors_same_gain: {"grade": "fail", "n": 114}
+wrote results/model_comparison_prereg/evaluation.json
