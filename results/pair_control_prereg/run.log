@@ -260,3 +260,299 @@ gate P0 (stage-1 part): N9_02356 rho1 zero files max|diff| 0.0e+00 (4 files); ex
   u(p|r) N11_134678 rho1 0.0067  ODDc0.98 0.0071  ODDp0.98 0.0479  ODDr0.98 0.0447  ODDc0.8 0.0104
 wrote results/pair_control_prereg/predictions.json: 228 stage-2 jobs, projected total 1.18 h on 4 workers, dropped blocks: none
 commit predictions.json and run.log before running --stage2
+stage 2 (field 0.1): 228 jobs, 0 already present, 228 to run, 4 workers
+  1/228 N9_012457 rho1 single 4 9s (total 10s)
+  2/228 N9_012457 ODDc0.98 single 4 9s (total 10s)
+  3/228 N9_012457 ODDp0.98 single 4 9s (total 10s)
+  4/228 N9_012457 ODDr0.98 single 4 9s (total 10s)
+  5/228 N9_012457 ODDc0.8 single 4 8s (total 18s)
+  6/228 N9_012457 ODDc0 single 4 8s (total 18s)
+  7/228 N9_012457 rho1 single 5 9s (total 19s)
+  8/228 N9_012457 ODDc0.98 single 5 9s (total 19s)
+  9/228 N9_012457 ODDp0.98 single 5 9s (total 26s)
+  10/228 N9_012457 ODDr0.98 single 5 9s (total 26s)
+  11/228 N9_012457 ODDc0.8 single 5 9s (total 27s)
+  12/228 N9_012457 ODDc0 single 5 9s (total 28s)
+  13/228 N9_012457 rho1 single 6 9s (total 35s)
+  14/228 N9_012457 ODDc0.98 single 6 9s (total 35s)
+  15/228 N9_012457 ODDp0.98 single 6 9s (total 37s)
+  16/228 N9_012457 ODDr0.98 single 6 9s (total 37s)
+  17/228 N9_012457 ODDc0.8 single 6 10s (total 46s)
+  18/228 N9_012457 ODDc0 single 6 11s (total 47s)
+  19/228 N9_012457 rho1 single 7 11s (total 47s)
+  20/228 N9_012457 ODDc0.98 single 7 11s (total 48s)
+  21/228 N9_012457 ODDp0.98 single 7 8s (total 54s)
+  22/228 N9_012457 ODDr0.98 single 7 8s (total 55s)
+  23/228 N9_012457 ODDc0.8 single 7 8s (total 56s)
+  24/228 N9_012457 ODDc0 single 7 8s (total 56s)
+  25/228 N9_012457 rho1 single 8 8s (total 62s)
+  26/228 N9_012457 ODDc0.98 single 8 8s (total 63s)
+  27/228 N9_012457 ODDp0.98 single 8 8s (total 64s)
+  28/228 N9_012457 ODDr0.98 single 8 8s (total 64s)
+  29/228 N9_012457 ODDc0.8 single 8 8s (total 70s)
+  30/228 N9_012457 ODDc0 single 8 8s (total 71s)
+  31/228 N9_012457 rho1 single 9 8s (total 72s)
+  32/228 N9_012457 ODDc0.98 single 9 8s (total 72s)
+  33/228 N9_012457 ODDp0.98 single 9 8s (total 78s)
+  34/228 N9_012457 ODDr0.98 single 9 8s (total 79s)
+  35/228 N9_012457 ODDc0.8 single 9 9s (total 81s)
+  36/228 N9_012457 ODDc0 single 9 9s (total 81s)
+  37/228 N9_012457 rho1 single 10 8s (total 86s)
+  38/228 N9_012457 ODDc0.98 single 10 8s (total 87s)
+  39/228 N9_012457 ODDp0.98 single 10 8s (total 89s)
+  40/228 N9_012457 ODDr0.98 single 10 8s (total 90s)
+  41/228 N9_012457 ODDc0.8 single 10 8s (total 95s)
+  42/228 N9_012457 ODDc0 single 10 8s (total 95s)
+  43/228 N9_012457 rho1 single 11 8s (total 97s)
+  44/228 N9_012457 ODDc0.98 single 11 8s (total 98s)
+  45/228 N9_012457 ODDp0.98 single 11 8s (total 103s)
+  46/228 N9_012457 ODDr0.98 single 11 8s (total 103s)
+  47/228 N9_012457 ODDc0.8 single 11 8s (total 105s)
+  48/228 N9_012457 ODDc0 single 11 8s (total 106s)
+  49/228 N9_023457 rho1 single 4 9s (total 111s)
+  50/228 N9_023457 ODDc0.98 single 4 8s (total 112s)
+  51/228 N9_023457 ODDp0.98 single 4 9s (total 114s)
+  52/228 N9_023457 ODDr0.98 single 4 8s (total 114s)
+  53/228 N9_023457 ODDc0.8 single 4 8s (total 119s)
+  54/228 N9_023457 ODDc0 single 4 9s (total 120s)
+  55/228 N9_023457 rho1 single 5 8s (total 122s)
+  56/228 N9_023457 ODDc0.98 single 5 8s (total 122s)
+  57/228 N9_023457 ODDp0.98 single 5 8s (total 128s)
+  58/228 N9_023457 ODDr0.98 single 5 8s (total 128s)
+  59/228 N9_023457 ODDc0.8 single 5 8s (total 130s)
+  60/228 N9_023457 ODDc0 single 5 8s (total 130s)
+  61/228 N9_023457 rho1 single 6 8s (total 136s)
+  62/228 N9_023457 ODDc0.98 single 6 8s (total 136s)
+  63/228 N9_023457 ODDp0.98 single 6 9s (total 139s)
+  64/228 N9_023457 ODDr0.98 single 6 8s (total 139s)
+  65/228 N9_023457 ODDc0.8 single 6 8s (total 144s)
+  66/228 N9_023457 ODDc0 single 6 8s (total 145s)
+  67/228 N9_023457 rho1 single 7 8s (total 147s)
+  68/228 N9_023457 ODDc0.98 single 7 8s (total 147s)
+  69/228 N9_023457 ODDp0.98 single 7 8s (total 153s)
+  70/228 N9_023457 ODDr0.98 single 7 8s (total 153s)
+  71/228 N9_023457 ODDc0.8 single 7 8s (total 155s)
+  72/228 N9_023457 ODDc0 single 7 8s (total 155s)
+  73/228 N9_023457 rho1 single 8 8s (total 161s)
+  74/228 N9_023457 ODDc0.98 single 8 8s (total 161s)
+  75/228 N9_023457 ODDp0.98 single 8 8s (total 163s)
+  76/228 N9_023457 ODDr0.98 single 8 8s (total 164s)
+  77/228 N9_023457 ODDc0.8 single 8 8s (total 169s)
+  78/228 N9_023457 ODDc0 single 8 8s (total 169s)
+  79/228 N9_023457 rho1 single 9 8s (total 171s)
+  80/228 N9_023457 ODDc0.98 single 9 8s (total 172s)
+  81/228 N9_023457 ODDp0.98 single 9 8s (total 177s)
+  82/228 N9_023457 ODDr0.98 single 9 8s (total 177s)
+  83/228 N9_023457 ODDc0.8 single 9 8s (total 179s)
+  84/228 N9_023457 ODDc0 single 9 8s (total 180s)
+  85/228 N9_023457 rho1 single 10 8s (total 185s)
+  86/228 N9_023457 ODDc0.98 single 10 8s (total 185s)
+  87/228 N9_023457 ODDp0.98 single 10 8s (total 187s)
+  88/228 N9_023457 ODDr0.98 single 10 8s (total 188s)
+  89/228 N9_023457 ODDc0.8 single 10 8s (total 193s)
+  90/228 N9_023457 ODDc0 single 10 8s (total 193s)
+  91/228 N9_023457 rho1 single 11 8s (total 195s)
+  92/228 N9_023457 ODDc0.98 single 11 8s (total 196s)
+  93/228 N9_023457 ODDp0.98 single 11 8s (total 202s)
+  94/228 N9_023457 ODDr0.98 single 11 8s (total 202s)
+  95/228 N9_023457 ODDc0.8 single 11 8s (total 203s)
+  96/228 N9_023457 ODDc0 single 11 8s (total 204s)
+  97/228 N9_023567 rho1 single 4 8s (total 210s)
+  98/228 N9_023567 ODDc0.98 single 4 9s (total 210s)
+  99/228 N9_023567 ODDp0.98 single 4 8s (total 212s)
+  100/228 N9_023567 ODDr0.98 single 4 8s (total 213s)
+  101/228 N9_023567 ODDc0.8 single 4 8s (total 218s)
+  102/228 N9_023567 ODDc0 single 4 8s (total 219s)
+  103/228 N9_023567 rho1 single 5 8s (total 220s)
+  104/228 N9_023567 ODDc0.98 single 5 9s (total 221s)
+  105/228 N9_023567 ODDp0.98 single 5 8s (total 226s)
+  106/228 N9_023567 ODDr0.98 single 5 8s (total 227s)
+  107/228 N9_023567 ODDc0.8 single 5 8s (total 228s)
+  108/228 N9_023567 ODDc0 single 5 8s (total 230s)
+  109/228 N9_023567 rho1 single 6 9s (total 234s)
+  110/228 N9_023567 ODDc0.98 single 6 8s (total 235s)
+  111/228 N9_023567 ODDp0.98 single 6 8s (total 236s)
+  112/228 N9_023567 ODDr0.98 single 6 8s (total 238s)
+  113/228 N9_023567 ODDc0.8 single 6 8s (total 243s)
+  114/228 N9_023567 ODDc0 single 6 8s (total 243s)
+  115/228 N9_023567 rho1 single 7 8s (total 245s)
+  116/228 N9_023567 ODDc0.98 single 7 8s (total 246s)
+  117/228 N9_023567 ODDp0.98 single 7 8s (total 251s)
+  118/228 N9_023567 ODDr0.98 single 7 8s (total 251s)
+  119/228 N9_023567 ODDc0.8 single 7 8s (total 253s)
+  120/228 N9_023567 ODDc0 single 7 8s (total 254s)
+  121/228 N9_023567 rho1 single 8 8s (total 259s)
+  122/228 N9_023567 ODDc0.98 single 8 8s (total 259s)
+  123/228 N9_023567 ODDp0.98 single 8 8s (total 261s)
+  124/228 N9_023567 ODDr0.98 single 8 9s (total 262s)
+  125/228 N9_023567 ODDc0.8 single 8 8s (total 267s)
+  126/228 N9_023567 ODDc0 single 8 8s (total 267s)
+  127/228 N9_023567 rho1 single 9 8s (total 269s)
+  128/228 N9_023567 ODDc0.98 single 9 8s (total 271s)
+  129/228 N9_023567 ODDp0.98 single 9 8s (total 275s)
+  130/228 N9_023567 ODDr0.98 single 9 8s (total 276s)
+  131/228 N9_023567 ODDc0.8 single 9 8s (total 277s)
+  132/228 N9_023567 ODDc0 single 9 8s (total 279s)
+  133/228 N9_023567 rho1 single 10 8s (total 283s)
+  134/228 N9_023567 ODDc0.98 single 10 8s (total 283s)
+  135/228 N9_023567 ODDp0.98 single 10 8s (total 285s)
+  136/228 N9_023567 ODDr0.98 single 10 8s (total 287s)
+  137/228 N9_023567 ODDc0.8 single 10 8s (total 291s)
+  138/228 N9_023567 ODDc0 single 10 8s (total 291s)
+  139/228 N9_023567 rho1 single 11 8s (total 293s)
+  140/228 N9_023567 ODDc0.98 single 11 8s (total 295s)
+  141/228 N9_023567 ODDp0.98 single 11 8s (total 299s)
+  142/228 N9_023567 ODDr0.98 single 11 8s (total 300s)
+  143/228 N9_023567 ODDc0.8 single 11 8s (total 302s)
+  144/228 N9_023567 ODDc0 single 11 8s (total 303s)
+  145/228 N9_02356 rho1 single 4 17s (total 316s)
+  146/228 N9_02356 rho1 single 5 17s (total 316s)
+  147/228 N9_02356 rho1 single 6 17s (total 318s)
+  148/228 N9_02356 rho1 single 7 16s (total 320s)
+  149/228 N11_014679 rho1 single 4 79s (total 395s)
+  150/228 N11_014679 rho1 single 5 79s (total 395s)
+  151/228 N11_014679 rho1 single 6 78s (total 396s)
+  152/228 N11_014679 rho1 single 7 78s (total 397s)
+  153/228 N11_014679 rho1 single 8 76s (total 471s)
+  154/228 N11_014679 rho1 single 9 80s (total 475s)
+  155/228 N11_014679 rho1 single 10 77s (total 475s)
+  156/228 N11_014679 rho1 single 11 77s (total 475s)
+  157/228 N11_134678 rho1 single 4 74s (total 545s)
+  158/228 N11_134678 rho1 single 5 79s (total 552s)
+  159/228 N11_134678 rho1 single 6 79s (total 553s)
+  160/228 N11_134678 rho1 single 7 75s (total 553s)
+  161/228 N11_134678 rho1 single 8 77s (total 622s)
+  162/228 N11_134678 rho1 single 9 78s (total 628s)
+  163/228 N11_134678 rho1 single 10 80s (total 632s)
+  164/228 N11_134678 rho1 single 11 77s (total 632s)
+  165/228 N11_014679 ODDc0.98 single 4 78s (total 700s)
+  166/228 N11_014679 ODDc0.98 single 5 78s (total 706s)
+  167/228 N11_014679 ODDc0.98 single 6 75s (total 706s)
+  168/228 N11_014679 ODDc0.98 single 7 77s (total 709s)
+  169/228 N11_014679 ODDc0.98 single 8 76s (total 776s)
+  170/228 N11_014679 ODDc0.98 single 9 78s (total 783s)
+  171/228 N11_014679 ODDc0.98 single 10 79s (total 785s)
+  172/228 N11_014679 ODDc0.98 single 11 80s (total 789s)
+  173/228 N11_134678 ODDc0.98 single 4 78s (total 854s)
+  174/228 N11_134678 ODDc0.98 single 5 74s (total 858s)
+  175/228 N11_134678 ODDc0.98 single 6 77s (total 862s)
+  176/228 N11_134678 ODDc0.98 single 7 77s (total 866s)
+  177/228 N11_134678 ODDc0.98 single 8 76s (total 930s)
+  178/228 N11_134678 ODDc0.98 single 9 76s (total 934s)
+  179/228 N11_134678 ODDc0.98 single 10 76s (total 938s)
+  180/228 N11_134678 ODDc0.98 single 11 75s (total 941s)
+  181/228 N11_014679 ODDp0.98 single 4 76s (total 1007s)
+  182/228 N11_014679 ODDp0.98 single 5 78s (total 1011s)
+  183/228 N11_014679 ODDp0.98 single 6 77s (total 1015s)
+  184/228 N11_014679 ODDp0.98 single 7 78s (total 1019s)
+  185/228 N11_014679 ODDp0.98 single 8 77s (total 1084s)
+  186/228 N11_014679 ODDp0.98 single 9 77s (total 1089s)
+  187/228 N11_014679 ODDp0.98 single 10 76s (total 1091s)
+  188/228 N11_014679 ODDp0.98 single 11 76s (total 1095s)
+  189/228 N11_134678 ODDp0.98 single 4 78s (total 1162s)
+  190/228 N11_134678 ODDp0.98 single 5 78s (total 1167s)
+  191/228 N11_134678 ODDp0.98 single 6 78s (total 1169s)
+  192/228 N11_134678 ODDp0.98 single 7 78s (total 1172s)
+  193/228 N11_134678 ODDp0.98 single 8 77s (total 1239s)
+  194/228 N11_134678 ODDp0.98 single 9 77s (total 1244s)
+  195/228 N11_134678 ODDp0.98 single 10 78s (total 1247s)
+  196/228 N11_134678 ODDp0.98 single 11 75s (total 1248s)
+  197/228 N11_014679 ODDr0.98 single 4 79s (total 1318s)
+  198/228 N11_014679 ODDr0.98 single 5 76s (total 1320s)
+  199/228 N11_014679 ODDr0.98 single 6 78s (total 1325s)
+  200/228 N11_014679 ODDr0.98 single 7 77s (total 1325s)
+  201/228 N11_014679 ODDr0.98 single 8 76s (total 1395s)
+  202/228 N11_014679 ODDr0.98 single 9 75s (total 1395s)
+  203/228 N11_014679 ODDr0.98 single 10 76s (total 1400s)
+  204/228 N11_014679 ODDr0.98 single 11 75s (total 1400s)
+  205/228 N11_134678 ODDr0.98 single 4 76s (total 1471s)
+  206/228 N11_134678 ODDr0.98 single 5 77s (total 1472s)
+  207/228 N11_134678 ODDr0.98 single 6 77s (total 1477s)
+  208/228 N11_134678 ODDr0.98 single 7 73s (total 1477s)
+  209/228 N11_134678 ODDr0.98 single 8 72s (total 1543s)
+  210/228 N11_134678 ODDr0.98 single 9 76s (total 1548s)
+  211/228 N11_134678 ODDr0.98 single 10 71s (total 1548s)
+  212/228 N11_134678 ODDr0.98 single 11 75s (total 1552s)
+  213/228 N11_014679 ODDc0.8 single 4 75s (total 1618s)
+  214/228 N11_014679 ODDc0.8 single 5 75s (total 1620s)
+  215/228 N11_014679 ODDc0.8 single 6 77s (total 1625s)
+  216/228 N11_014679 ODDc0.8 single 7 75s (total 1627s)
+  217/228 N11_014679 ODDc0.8 single 8 75s (total 1692s)
+  218/228 N11_014679 ODDc0.8 single 9 76s (total 1696s)
+  219/228 N11_014679 ODDc0.8 single 10 78s (total 1703s)
+  220/228 N11_014679 ODDc0.8 single 11 75s (total 1703s)
+  221/228 N11_134678 ODDc0.8 single 4 71s (total 1764s)
+  222/228 N11_134678 ODDc0.8 single 5 76s (total 1772s)
+  223/228 N11_134678 ODDc0.8 single 6 73s (total 1775s)
+  224/228 N11_134678 ODDc0.8 single 7 73s (total 1776s)
+  225/228 N11_134678 ODDc0.8 single 8 73s (total 1837s)
+  226/228 N11_134678 ODDc0.8 single 9 75s (total 1847s)
+  227/228 N11_134678 ODDc0.8 single 10 74s (total 1849s)
+  228/228 N11_134678 ODDc0.8 single 11 72s (total 1849s)
+stage 2 finished in 1849s
+analysis
+  gate P0: pass (N9_02356 rho1 files max|diff| 0.0e+00, per-seed gains max|diff| 1.2e-14, H15 and F2 prefix 0.0e+00, dense simulation zero 9.8e-15, single 1.9e-13)
+  N9_02356   rho1      u(p|r) 0.0043  M  36  zero-field total 3.509 (stream-A targets 3.509)  B 3.503  G +0.845 (se 0.052)  Ret +1.00  G_AA +0.845  G_ins +0.871
+  N9_023567  rho1      u(p|r) 0.0040  M  36  zero-field total 2.831 (stream-A targets 2.831)  B 2.826  G +0.813 (se 0.065)  Ret +1.00  G_AA +0.813  G_ins +0.903
+  N9_023567  ODDc0.98  u(p|r) 0.0045  M 136  zero-field total 2.386 (stream-A targets 2.350)  B 2.373  G +0.803 (se 0.056)  Ret +0.99  G_AA +0.821  G_ins +0.832  G_noise +0.832  pert from rho1: all 0.0901 pair 0.0098  [alike, contiguous]
+  N9_023567  ODDp0.98  u(p|r) 0.0446  M 136  zero-field total 2.530 (stream-A targets 2.187)  B 2.515  G +0.029 (se 0.011)  Ret +0.04  G_AA +0.077  G_ins +0.027  G_noise +0.068  pert from rho1: all 0.0922 pair 0.1149  [split, non-contiguous]
+  N9_023567  ODDr0.98  u(p|r) 0.0419  M 136  zero-field total 2.524 (stream-A targets 2.214)  B 2.510  G +0.043 (se 0.012)  Ret +0.05  G_AA +0.086  G_ins +0.033  G_noise +0.081  pert from rho1: all 0.0889 pair 0.1092  [split, contiguous]
+  N9_023567  ODDc0.8   u(p|r) 0.0082  M 136  zero-field total 2.106 (stream-A targets 1.784)  B 2.094  G +0.450 (se 0.042)  Ret +0.55  G_AA +0.575  G_ins +0.475  G_noise +0.596  pert from rho1: all 0.2896 pair 0.0303  [alike, contiguous]
+  N9_023567  ODDc0     u(p|r) 0.0165  M 136  zero-field total 1.880 (stream-A targets 1.571)  B 1.864  G +0.309 (se 0.044)  Ret +0.38  G_AA +0.382  G_ins +0.361  G_noise +0.317  pert from rho1: all 0.8063 pair 0.0596  [alike, contiguous]
+  N9_012457  rho1      u(p|r) 0.0066  M  36  zero-field total 3.456 (stream-A targets 3.456)  B 3.451  G +0.547 (se 0.040)  Ret +1.00  G_AA +0.547  G_ins +0.599
+  N9_012457  ODDc0.98  u(p|r) 0.0070  M 136  zero-field total 2.651 (stream-A targets 2.631)  B 2.641  G +0.593 (se 0.037)  Ret +1.08  G_AA +0.602  G_ins +0.626  G_noise +0.582  pert from rho1: all 0.0888 pair 0.0096  [alike, contiguous]
+  N9_012457  ODDp0.98  u(p|r) 0.0478  M 136  zero-field total 2.954 (stream-A targets 2.553)  B 2.940  G +0.013 (se 0.014)  Ret +0.02  G_AA +0.093  G_ins -0.007  G_noise +0.080  pert from rho1: all 0.0915 pair 0.1147  [split, non-contiguous]
+  N9_012457  ODDr0.98  u(p|r) 0.0447  M 136  zero-field total 2.611 (stream-A targets 2.325)  B 2.598  G +0.025 (se 0.003)  Ret +0.05  G_AA +0.067  G_ins +0.019  G_noise +0.081  pert from rho1: all 0.0916 pair 0.1102  [split, contiguous]
+  N9_012457  ODDc0.8   u(p|r) 0.0103  M 136  zero-field total 2.266 (stream-A targets 2.095)  B 2.256  G +0.375 (se 0.024)  Ret +0.68  G_AA +0.483  G_ins +0.368  G_noise +0.479  pert from rho1: all 0.2846 pair 0.0298  [alike, contiguous]
+  N9_012457  ODDc0     u(p|r) 0.0148  M 136  zero-field total 1.852 (stream-A targets 1.660)  B 1.841  G +0.317 (se 0.030)  Ret +0.58  G_AA +0.407  G_ins +0.330  G_noise +0.292  pert from rho1: all 0.7775 pair 0.0586  [alike, contiguous]
+  N9_023457  rho1      u(p|r) 0.0095  M  36  zero-field total 1.948 (stream-A targets 1.948)  B 1.943  G +0.517 (se 0.023)  Ret +1.00  G_AA +0.517  G_ins +0.566
+  N9_023457  ODDc0.98  u(p|r) 0.0095  M 136  zero-field total 1.877 (stream-A targets 1.867)  B 1.865  G +0.508 (se 0.023)  Ret +0.98  G_AA +0.507  G_ins +0.553  G_noise +0.448  pert from rho1: all 0.0885 pair 0.0141  [alike, non-contiguous]
+  N9_023457  ODDp0.98  u(p|r) 0.0452  M 136  zero-field total 1.772 (stream-A targets 1.433)  B 1.754  G +0.036 (se 0.006)  Ret +0.07  G_AA +0.080  G_ins +0.030  G_noise +0.048  pert from rho1: all 0.0923 pair 0.1115  [split, contiguous]
+  N9_023457  ODDr0.98  u(p|r) 0.0451  M 136  zero-field total 1.791 (stream-A targets 1.453)  B 1.777  G +0.031 (se 0.009)  Ret +0.06  G_AA +0.063  G_ins +0.019  G_noise +0.057  pert from rho1: all 0.0889 pair 0.1102  [split, contiguous]
+  N9_023457  ODDc0.8   u(p|r) 0.0095  M 136  zero-field total 1.715 (stream-A targets 1.702)  B 1.705  G +0.524 (se 0.022)  Ret +1.01  G_AA +0.525  G_ins +0.580  G_noise +0.247  pert from rho1: all 0.2850 pair 0.0436  [alike, non-contiguous]
+  N9_023457  ODDc0     u(p|r) 0.0095  M 136  zero-field total 1.569 (stream-A targets 1.558)  B 1.554  G +0.522 (se 0.024)  Ret +1.01  G_AA +0.523  G_ins +0.597  G_noise +0.110  pert from rho1: all 0.7917 pair 0.0848  [alike, non-contiguous]
+  N11_014679 rho1      u(p|r) 0.0057  M  36  zero-field total 4.243 (stream-A targets 4.243)  B 4.242  G +0.647 (se 0.040)  Ret +1.00  G_AA +0.647  G_ins +0.673
+  N11_014679 ODDc0.98  u(p|r) 0.0058  M 136  zero-field total 3.784 (stream-A targets 3.658)  B 3.776  G +0.672 (se 0.043)  Ret +1.04  G_AA +0.663  G_ins +0.687  G_noise +0.609  pert from rho1: all 0.0874 pair 0.0054  [alike, contiguous]
+  N11_014679 ODDp0.98  u(p|r) 0.0447  M 136  zero-field total 3.885 (stream-A targets 3.522)  B 3.879  G +0.019 (se 0.013)  Ret +0.03  G_AA +0.052  G_ins +0.018  G_noise +0.083  pert from rho1: all 0.0904 pair 0.1112  [split, non-contiguous]
+  N11_014679 ODDr0.98  u(p|r) 0.0443  M 136  zero-field total 4.106 (stream-A targets 3.827)  B 4.101  G +0.028 (se 0.008)  Ret +0.04  G_AA +0.053  G_ins +0.018  G_noise +0.072  pert from rho1: all 0.0928 pair 0.1120  [split, contiguous]
+  N11_014679 ODDc0.8   u(p|r) 0.0065  M 136  zero-field total 3.316 (stream-A targets 2.682)  B 3.309  G +0.610 (se 0.047)  Ret +0.94  G_AA +0.643  G_ins +0.603  G_noise +0.491  pert from rho1: all 0.2798 pair 0.0176  [alike, contiguous]
+  N11_134678 rho1      u(p|r) 0.0067  M  36  zero-field total 3.572 (stream-A targets 3.572)  B 3.568  G +0.596 (se 0.033)  Ret +1.00  G_AA +0.596  G_ins +0.618
+  N11_134678 ODDc0.98  u(p|r) 0.0071  M 136  zero-field total 3.041 (stream-A targets 3.009)  B 3.033  G +0.582 (se 0.025)  Ret +0.98  G_AA +0.581  G_ins +0.583  G_noise +0.575  pert from rho1: all 0.0877 pair 0.0097  [alike, contiguous]
+  N11_134678 ODDp0.98  u(p|r) 0.0479  M 136  zero-field total 3.434 (stream-A targets 3.223)  B 3.425  G +0.045 (se 0.008)  Ret +0.08  G_AA +0.062  G_ins +0.042  G_noise +0.060  pert from rho1: all 0.0913 pair 0.1148  [split, non-contiguous]
+  N11_134678 ODDr0.98  u(p|r) 0.0447  M 136  zero-field total 3.189 (stream-A targets 2.937)  B 3.180  G +0.035 (se 0.009)  Ret +0.06  G_AA +0.063  G_ins +0.027  G_noise +0.071  pert from rho1: all 0.0915 pair 0.1102  [split, contiguous]
+  N11_134678 ODDc0.8   u(p|r) 0.0104  M 136  zero-field total 2.699 (stream-A targets 2.040)  B 2.694  G +0.460 (se 0.018)  Ret +0.77  G_AA +0.525  G_ins +0.437  G_noise +0.475  pert from rho1: all 0.2816 pair 0.0301  [alike, contiguous]
+  unit N9_023567  ODDp (non-contiguous) against ODDc: all features 0.0922 / 0.0901 (q 1.024; M1 holds); pair 0.1149 / 0.0098 (spare 0.085; M2 holds); share on own sites and bonds 0.63 / 0.83; other features 0.0652 / 0.0446; non-input sites 0.1020 / 0.0669; non-input sites outside the pair 0.0039 / 0.1442; ZZ block ratio 0.966
+  unit N9_023567  ODDr (contiguous) against ODDc: all features 0.0889 / 0.0901 (q 0.987; M1 holds); pair 0.1092 / 0.0098 (spare 0.090; M2 holds); share on own sites and bonds 0.68 / 0.83; other features 0.0573 / 0.0446; non-input sites 0.0969 / 0.0669; non-input sites outside the pair 0.0000 / 0.1442; ZZ block ratio 0.856
+  unit N9_012457  ODDp (non-contiguous) against ODDc: all features 0.0915 / 0.0888 (q 1.031; M1 holds); pair 0.1147 / 0.0096 (spare 0.084; M2 holds); share on own sites and bonds 0.63 / 0.95; other features 0.0646 / 0.0234; non-input sites 0.1011 / 0.0085; non-input sites outside the pair 0.0030 / 0.0001; ZZ block ratio 0.911
+  unit N9_012457  ODDr (contiguous) against ODDc: all features 0.0916 / 0.0888 (q 1.032; M1 holds); pair 0.1102 / 0.0096 (spare 0.088; M2 holds); share on own sites and bonds 0.58 / 0.95; other features 0.0672 / 0.0234; non-input sites 0.1181 / 0.0085; non-input sites outside the pair 0.1424 / 0.0001; ZZ block ratio 0.807
+  unit N9_023457  ODDp (contiguous) against ODDc: all features 0.0923 / 0.0885 (q 1.043; M1 holds); pair 0.1115 / 0.0141 (spare 0.127; M2 holds); share on own sites and bonds 0.58 / 0.90; other features 0.0675 / 0.0349; non-input sites 0.1192 / 0.0125; non-input sites outside the pair 0.1424 / 0.0031; ZZ block ratio 0.833
+  unit N9_023457  ODDr (contiguous) against ODDc: all features 0.0889 / 0.0885 (q 1.005; M1 holds); pair 0.1102 / 0.0141 (spare 0.128; M2 holds); share on own sites and bonds 0.69 / 0.90; other features 0.0571 / 0.0349; non-input sites 0.0969 / 0.0125; non-input sites outside the pair 0.0000 / 0.0031; ZZ block ratio 0.833
+  unit N11_014679 ODDp (non-contiguous) against ODDc: all features 0.0904 / 0.0874 (q 1.034; M1 holds); pair 0.1112 / 0.0054 (spare 0.049; M2 holds); share on own sites and bonds 0.59 / 0.89; other features 0.0655 / 0.0332; non-input sites 0.0972 / 0.0486; non-input sites outside the pair 0.0738 / 0.0747; ZZ block ratio 0.938
+  unit N11_014679 ODDr (contiguous) against ODDc: all features 0.0928 / 0.0874 (q 1.063; M1 holds); pair 0.1120 / 0.0054 (spare 0.048; M2 holds); share on own sites and bonds 0.58 / 0.89; other features 0.0683 / 0.0332; non-input sites 0.1036 / 0.0486; non-input sites outside the pair 0.0909 / 0.0747; ZZ block ratio 0.948
+  unit N11_134678 ODDp (non-contiguous) against ODDc: all features 0.0913 / 0.0877 (q 1.042; M1 holds); pair 0.1148 / 0.0097 (spare 0.085; M2 holds); share on own sites and bonds 0.63 / 0.81; other features 0.0643 / 0.0445; non-input sites 0.0924 / 0.0613; non-input sites outside the pair 0.0034 / 0.1026; ZZ block ratio 0.999
+  unit N11_134678 ODDr (contiguous) against ODDc: all features 0.0915 / 0.0877 (q 1.044; M1 holds); pair 0.1102 / 0.0097 (spare 0.088; M2 holds); share on own sites and bonds 0.58 / 0.81; other features 0.0671 / 0.0445; non-input sites 0.1080 / 0.0613; non-input sites outside the pair 0.1036 / 0.1026; ZZ block ratio 0.885
+  M3 N9_023567  perturbation of the fielded site p: ODDc 0.0137, ODDr 0.0121 (ratio 1.13; holds)
+  M3 N9_012457  perturbation of the fielded site p: ODDc 0.0135, ODDr 0.0122 (ratio 1.11; holds)
+  M3 N9_023457  perturbation of the fielded site p: ODDc 0.0141, ODDr 0.0002 (ratio 76.42; holds)
+  M3 N11_014679 perturbation of the fielded site p: ODDc 0.0077, ODDr 0.0125 (ratio 0.62; FAILS)
+  M3 N11_134678 perturbation of the fielded site p: ODDc 0.0136, ODDr 0.0122 (ratio 1.12; holds)
+  memory class N9_023567  site 8 under ODDc 0.1442, r under ODDr 0.1557 (ratio 0.93; u(p|site) 0.7541): in the class
+  memory class N9_012457  site 8 under ODDc 0.0001, r under ODDr 0.1569 (ratio 0.00; u(p|site) 0.8323): not in the class
+  memory class N9_023457  site 8 under ODDc 0.0031, r under ODDr 0.1561 (ratio 0.02; u(p|site) 0.8572): not in the class
+  memory class N11_014679 site 2 under ODDc 0.1057, r under ODDr 0.1570 (ratio 0.67; u(p|site) 0.6595): in the class
+  memory class N11_134678 site 9 under ODDc 0.1503, r under ODDr 0.1569 (ratio 0.96; u(p|site) 0.7909): in the class
+  ODDc0 N9_023567  (c at an end): pert of p 0.0833, of r 0.0018, of the pair 0.0596 (0.53 of the split arms); u(p|r) 0.0165
+  ODDc0 N9_012457  (c at an end): pert of p 0.0820, of r 0.0018, of the pair 0.0586 (0.52 of the split arms); u(p|r) 0.0148
+  ODDc0 N9_023457  (c between p and r): pert of p 0.0851, of r 0.0845, of the pair 0.0848 (0.76 of the split arms); u(p|r) 0.0095
+  N9 (headline): eligible N9_023567, N9_012457, N9_023457; memory class N9_023567  V0 pass  M1 pass  M2 pass  M3 pass  D0 pass  D1 pass  D2 pass
+      C1 pass  C2 pass  C2m pass  F1 fail  L1 pass  K1 fail  C1n pass  C1c pass  S1 pass  X1 pass  X0 pass  E1 PAIR_SPECIFIC  E2 PAIR_SPECIFIC
+      contrast N9_023567/p +0.774*  N9_023567/r +0.760  N9_012457/p +0.581*  N9_012457/r +0.569  N9_023457/p +0.471  N9_023457/r +0.476 | Ret(ODDc) 0.99  1.08  0.98 | Ret(split) 0.04  0.05  0.02  0.05  0.07  0.06 | Ret(escalated ODDc) 0.55  0.68  1.01 | Ret(ODDc with a stream of its own) 0.38  0.58  1.01^ (^ = c between p and r) | S1 48/48   (* = split arm with non-contiguous streams)
+      per-layout codes (descriptive): N9_023567 PAIR_SPECIFIC  N9_012457 PAIR_SPECIFIC  N9_023457 PAIR_SPECIFIC
+      verdict row 3: PAIR_SPECIFIC: the gain is lost when the odd neighbourhood is that of p or of r, with or without contiguous streams, and kept when it is the third neighbourhood; in at least one layout the control drives a non-input site outside the pair at least half as strongly as a split arm drives r, and the gain is kept there: the loss is tied to the pair, not to any differently driven non-input site
+  N11: eligible N11_014679, N11_134678; memory class N11_014679, N11_134678  V0 pass  M1 pass  M2 pass  M3 fail  D0 pass  D1 pass  D2 pass
+      C1 pass  C2 pass  C2m pass  F1 fail  L1 pass  K1 fail  C1n pass  C1c pass  S1 pass  X1 pass  E1 PAIR_SPECIFIC  E2 PAIR_SPECIFIC
+      contrast N11_014679/p +0.653*  N11_014679/r +0.644  N11_134678/p +0.537*  N11_134678/r +0.548 | Ret(ODDc) 1.04  0.98 | Ret(split) 0.03  0.04  0.08  0.06 | Ret(escalated ODDc) 0.94  0.77 | S1 32/32   (* = split arm with non-contiguous streams)
+      per-layout codes (descriptive): N11_014679 PAIR_SPECIFIC  N11_134678 PAIR_SPECIFIC
+      verdict row 3: PAIR_SPECIFIC: the gain is lost when the odd neighbourhood is that of p or of r, with or without contiguous streams, and kept when it is the third neighbourhood; in at least one layout the control drives a non-input site outside the pair at least half as strongly as a split arm drives r, and the gain is kept there: the loss is tied to the pair, not to any differently driven non-input site [control perturbs the fielded site less than ODDr (M3) in: N11_014679]
+  wording allowed: the loss is tied to the pair, not to any differently driven non-input site (both sizes)
+wrote results/pair_control_prereg/evaluation.json
