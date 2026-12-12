@@ -1,0 +1,119 @@
+analysis
+  gate P0: pass (N=9 rho1 files max|diff| 0.0e+00, per-seed gains max|diff| 6.9e-14, N=11 prefix 0.0e+00)
+  N9_0135    rho1      u 0.0032  M   36  base 3.559  floor 0.003  G +0.699  Ret +1.00  G_ins +0.721  same +0.010
+  N9_0135    rho0.999  u 0.0044  M  820  base 3.234  floor 0.083  G +0.523  Ret +0.75  G_ins +0.483  same -0.002  G_noise +0.481
+  N9_0135    rho0.99   u 0.0156  M  820  base 2.701  floor 0.086  G +0.100  Ret +0.14  G_ins +0.105  same +0.002  G_noise +0.132
+  N9_0135    rho0.9    u 0.1243  M  820  base 1.818  floor 0.086  G -0.006  Ret -0.01  G_ins +0.012  G_noise -0.017
+  N9_0135    rho0.5    u 0.5262  M  820  base 1.278  floor 0.095  G +0.009  Ret +0.01  G_ins +0.005
+  N9_0135    rho0      u 0.8329  M  528  base 1.428  floor 0.064  G +0.013  Ret +0.02  G_ins +0.013
+  N9_0135    SPL       u 0.6180  M  136  base 2.304  floor 0.013  G +0.002  Ret +0.00  G_ins +0.007
+  N9_0357    rho1      u 0.0067  M   36  base 3.889  floor 0.005  G +0.729  Ret +1.00  G_ins +0.706  same -0.000
+  N9_0357    rho0.999  u 0.0080  M  820  base 3.689  floor 0.058  G +0.578  Ret +0.79  G_ins +0.508  same -0.013  G_noise +0.485
+  N9_0357    rho0.99   u 0.0187  M  820  base 3.107  floor 0.066  G +0.153  Ret +0.21  G_ins +0.118  same -0.010  G_noise +0.085
+  N9_0357    rho0.9    u 0.1221  M  820  base 2.028  floor 0.086  G +0.005  Ret +0.01  G_ins +0.016  G_noise -0.021
+  N9_0357    rho0.5    u 0.5176  M  820  base 1.145  floor 0.091  G +0.004  Ret +0.01  G_ins +0.011
+  N9_0357    rho0      u 0.8928  M  528  base 0.911  floor 0.042  G +0.010  Ret +0.01  G_ins -0.004
+  N9_0357    SPL       u 0.5797  M  136  base 3.035  floor 0.011  G +0.005  Ret +0.01  G_ins +0.002
+  N9_01356   rho1      u 0.0002  M   36  base 3.840  floor 0.007  G +0.660  Ret +1.00  G_ins +0.663  same +0.009
+  N9_01356   rho0.999  u 0.0017  M 1176  base 3.170  floor 0.091  G +0.630  Ret +0.95  G_ins +0.363  same -0.013  G_noise +0.606
+  N9_01356   rho0.99   u 0.0150  M 1176  base 2.429  floor 0.098  G +0.164  Ret +0.25  G_ins +0.129  same -0.011  G_noise +0.105
+  N9_01356   rho0.9    u 0.1402  M 1176  base 1.508  floor 0.105  G +0.018  Ret +0.03  G_ins +0.030  G_noise -0.019
+  N9_01356   rho0.5    u 0.5726  M 1176  base 1.068  floor 0.109  G +0.007  Ret +0.01  G_ins +0.011
+  N9_01356   rho0      u 0.9187  M  820  base 0.925  floor 0.088  G +0.005  Ret +0.01  G_ins -0.008
+  N9_01356   SPL       u 0.6874  M  136  base 2.429  floor 0.012  G -0.016  Ret -0.02  G_ins -0.012
+  N9_01358   rho1      u 0.0073  M   36  base 4.510  floor 0.006  G +0.616  Ret +1.00  G_ins +0.597  same +0.046
+  N9_01358   rho0.999  u 0.0089  M 1176  base 4.136  floor 0.119  G +0.415  Ret +0.67  G_ins +0.341  same +0.002  G_noise +0.381
+  N9_01358   rho0.99   u 0.0216  M 1176  base 3.315  floor 0.124  G +0.085  Ret +0.14  G_ins +0.064  same -0.011  G_noise +0.068
+  N9_01358   rho0.9    u 0.1389  M 1176  base 1.820  floor 0.139  G -0.004  Ret -0.01  G_ins +0.010  G_noise -0.036
+  N9_01358   rho0.5    u 0.5580  M 1176  base 0.912  floor 0.123  G +0.003  Ret +0.00  G_ins +0.002
+  N9_01358   rho0      u 0.9083  M  820  base 0.829  floor 0.081  G +0.010  Ret +0.02  G_ins -0.003
+  N9_01358   SPL       u 0.5801  M  136  base 3.050  floor 0.010  G +0.001  Ret +0.00  G_ins +0.001
+  N9_12357   rho1      u 0.0082  M   36  base 3.690  floor 0.005  G +0.615  Ret +1.00  G_ins +0.628  same +0.046
+  N9_12357   rho0.999  u 0.0095  M 1176  base 3.279  floor 0.119  G +0.540  Ret +0.88  G_ins +0.518  same +0.012  G_noise +0.512
+  N9_12357   rho0.99   u 0.0210  M 1176  base 2.510  floor 0.119  G +0.180  Ret +0.29  G_ins +0.171  same +0.003  G_noise +0.124
+  N9_12357   rho0.9    u 0.1313  M 1176  base 1.257  floor 0.126  G +0.012  Ret +0.02  G_ins +0.032  G_noise -0.000
+  N9_12357   rho0.5    u 0.5356  M 1176  base 0.638  floor 0.122  G +0.006  Ret +0.01  G_ins +0.010
+  N9_12357   rho0      u 0.8992  M  820  base 0.498  floor 0.084  G +0.001  Ret +0.00  G_ins -0.018
+  N9_12357   SPL       u 0.6817  M  136  base 1.785  floor 0.011  G +0.013  Ret +0.02  G_ins +0.007
+  N9_02356   rho1      u 0.0041  M   36  base 3.201  floor 0.008  G +0.824  Ret +1.00  G_ins +0.859  same +0.003
+  N9_02356   rho0.999  u 0.0062  M 1176  base 2.308  floor 0.107  G +0.466  Ret +0.57  G_ins +0.493  same -0.005  G_noise +0.401
+  N9_02356   rho0.99   u 0.0249  M 1176  base 1.864  floor 0.102  G +0.087  Ret +0.11  G_ins +0.102  same -0.008  G_noise +0.082
+  N9_02356   rho0.9    u 0.1985  M 1176  base 1.248  floor 0.111  G +0.009  Ret +0.01  G_ins +0.020  G_noise +0.004
+  N9_02356   rho0.5    u 0.7380  M 1176  base 1.017  floor 0.115  G +0.007  Ret +0.01  G_ins +0.011
+  N9_02356   rho0      u 0.9957  M  820  base 0.911  floor 0.095  G +0.002  Ret +0.00  G_ins -0.015
+  N9_02356   NEG       u 0.7883  M  136  base 1.730  floor 0.015  G -0.008  Ret -0.01  G_ins -0.009
+  N9_02356   POS       u 0.0159  M  136  base 2.392  floor 0.017  G +0.416  Ret +0.51  G_ins +0.425
+  N9X_01368  rho1      u 0.0034  M   36  base 3.442  floor 0.004  G +0.801  Ret +1.00  G_ins +0.838  same -0.012
+  N9X_01368  rho0.999  u 0.0053  M 1176  base 2.629  floor 0.133  G +0.489  Ret +0.61  G_ins +0.417  same -0.002  G_noise +0.405
+  N9X_01368  rho0.99   u 0.0221  M 1176  base 2.262  floor 0.120  G +0.083  Ret +0.10  G_ins +0.044  same -0.003  G_noise +0.041
+  N9X_01368  rho0.9    u 0.1810  M 1176  base 1.539  floor 0.119  G +0.002  Ret +0.00  G_ins +0.002  G_noise -0.038
+  N9X_01368  rho0.5    u 0.7200  M 1176  base 0.836  floor 0.123  G -0.001  Ret -0.00  G_ins +0.001
+  N9X_01368  rho0      u 0.9474  M  820  base 0.815  floor 0.075  G +0.005  Ret +0.01  G_ins -0.001
+  N9X_01368  NEG       u 0.8611  M  136  base 2.629  floor 0.015  G -0.005  Ret -0.01  G_ins -0.007
+  N9X_01368  POS       u 0.0169  M  136  base 2.933  floor 0.014  G +0.363  Ret +0.45  G_ins +0.269
+  N9X_0257   rho1      u 0.0104  M   36  base 3.366  floor 0.005  G +0.594  Ret +1.00  G_ins +0.627  same +0.008
+  N9X_0257   rho0.999  u 0.0121  M  820  base 2.880  floor 0.065  G +0.415  Ret +0.70  G_ins +0.459  same -0.006  G_noise +0.384
+  N9X_0257   rho0.99   u 0.0273  M  820  base 2.358  floor 0.088  G +0.117  Ret +0.20  G_ins +0.120  same -0.009  G_noise +0.076
+  N9X_0257   rho0.9    u 0.1762  M  820  base 1.667  floor 0.091  G +0.020  Ret +0.03  G_ins +0.007  G_noise -0.018
+  N9X_0257   rho0.5    u 0.7076  M  820  base 1.055  floor 0.078  G +0.015  Ret +0.02  G_ins +0.001
+  N9X_0257   rho0      u 0.9290  M  528  base 0.912  floor 0.052  G +0.008  Ret +0.01  G_ins +0.001
+  N9X_0257   NEG       u 0.8496  M  136  base 2.363  floor 0.017  G +0.015  Ret +0.02  G_ins +0.011
+  N9X_02368  rho1      u 0.0052  M   36  base 3.978  floor 0.002  G +0.661  Ret +1.00  G_ins +0.644  same +0.024
+  N9X_02368  rho0.999  u 0.0071  M 1176  base 3.384  floor 0.121  G +0.432  Ret +0.65  G_ins +0.232  same +0.001  G_noise +0.389
+  N9X_02368  rho0.99   u 0.0235  M 1176  base 2.709  floor 0.114  G +0.116  Ret +0.17  G_ins +0.023  same -0.001  G_noise +0.053
+  N9X_02368  rho0.9    u 0.1780  M 1176  base 1.591  floor 0.102  G +0.011  Ret +0.02  G_ins -0.006  G_noise -0.035
+  N9X_02368  rho0.5    u 0.7046  M 1176  base 0.798  floor 0.103  G +0.005  Ret +0.01  G_ins -0.001
+  N9X_02368  rho0      u 0.9967  M  820  base 0.742  floor 0.087  G +0.000  Ret +0.00  G_ins +0.002
+  N9X_02368  NEG       u 0.7984  M  136  base 2.477  floor 0.012  G +0.003  Ret +0.01  G_ins -0.012
+  N9X_02368  POS       u 0.0174  M  136  base 1.877  floor 0.011  G +0.173  Ret +0.26  G_ins +0.233
+  N9_0356    rho1      u 0.6151  M   36  base 3.944  floor 0.005  G +0.001  Ret +1.00  G_ins +0.006
+  N9_0356    rho0.999  u 0.6161  M  820  base 3.882  floor 0.068  G +0.000  Ret +0.04  G_ins +0.013
+  N9_0356    rho0.99   u 0.6226  M  820  base 3.294  floor 0.069  G -0.003  Ret -2.70  G_ins +0.009
+  N9_0356    rho0.9    u 0.6768  M  820  base 2.225  floor 0.069  G -0.003  Ret -2.54  G_ins +0.009
+  N9_0356    rho0.5    u 0.8433  M  820  base 1.468  floor 0.089  G +0.002  Ret +1.75  G_ins +0.009
+  N9_0356    rho0      u 0.9484  M  528  base 1.345  floor 0.041  G +0.010  Ret +7.69  G_ins -0.001
+  N9_1235    rho1      u 0.6565  M   36  base 2.658  floor 0.004  G +0.010  Ret +1.00  G_ins +0.016
+  N9_1235    rho0.999  u 0.6568  M  820  base 2.673  floor 0.077  G +0.011  Ret +1.16  G_ins +0.018
+  N9_1235    rho0.99   u 0.6590  M  820  base 2.279  floor 0.080  G +0.008  Ret +0.86  G_ins +0.019
+  N9_1235    rho0.9    u 0.6776  M  820  base 1.613  floor 0.077  G +0.001  Ret +0.11  G_ins +0.006
+  N9_1235    rho0.5    u 0.7524  M  820  base 1.163  floor 0.080  G +0.004  Ret +0.45  G_ins -0.004
+  N9_1235    rho0      u 0.8591  M  528  base 1.362  floor 0.061  G +0.010  Ret +1.04  G_ins +0.011
+  N9_01235   rho1      u 0.6564  M   36  base 2.279  floor 0.007  G +0.003  Ret +1.00  G_ins +0.008
+  N9_01235   rho0.999  u 0.6564  M 1176  base 2.240  floor 0.131  G +0.009  Ret +2.79  G_ins +0.001
+  N9_01235   rho0.99   u 0.6581  M 1176  base 1.956  floor 0.122  G +0.006  Ret +1.88  G_ins +0.003
+  N9_01235   rho0.9    u 0.6778  M 1176  base 1.384  floor 0.121  G +0.000  Ret +0.01  G_ins +0.010
+  N9_01235   rho0.5    u 0.7612  M 1176  base 1.133  floor 0.123  G +0.006  Ret +1.68  G_ins +0.008
+  N9_01235   rho0      u 0.8613  M  820  base 1.329  floor 0.086  G -0.002  Ret -0.53  G_ins -0.007
+  N9_01235   CTL       u 0.6401  M  136  base 1.849  floor 0.012  G -0.002  Ret -0.67  G_ins -0.004
+  N9_03567   rho1      u 0.6173  M   36  base 3.471  floor 0.005  G -0.008  Ret +1.00  G_ins -0.007
+  N9_03567   rho0.999  u 0.6174  M 1176  base 3.249  floor 0.130  G -0.012  Ret +1.42  G_ins -0.002
+  N9_03567   rho0.99   u 0.6220  M 1176  base 2.608  floor 0.133  G -0.015  Ret +1.85  G_ins -0.000
+  N9_03567   rho0.9    u 0.6730  M 1176  base 1.612  floor 0.134  G -0.004  Ret +0.49  G_ins +0.004
+  N9_03567   rho0.5    u 0.8296  M 1176  base 0.874  floor 0.131  G -0.001  Ret +0.09  G_ins -0.002
+  N9_03567   rho0      u 0.9366  M  820  base 0.764  floor 0.074  G +0.006  Ret -0.71  G_ins -0.012
+  N9_03567   CTL       u 0.8523  M  136  base 1.479  floor 0.012  G +0.003  Ret -0.38  G_ins +0.000
+  N9_12356   rho1      u 0.7440  M   36  base 2.714  floor 0.004  G -0.005  Ret +1.00  G_ins -0.001
+  N9_12356   rho0.999  u 0.7442  M 1176  base 2.252  floor 0.106  G -0.004  Ret +0.92  G_ins -0.019
+  N9_12356   rho0.99   u 0.7480  M 1176  base 1.853  floor 0.106  G -0.005  Ret +1.13  G_ins -0.010
+  N9_12356   rho0.9    u 0.7875  M 1176  base 1.300  floor 0.115  G +0.004  Ret -0.94  G_ins +0.004
+  N9_12356   rho0.5    u 0.9254  M 1176  base 0.991  floor 0.106  G +0.006  Ret -1.33  G_ins +0.010
+  N9_12356   rho0      u 0.9958  M  820  base 0.909  floor 0.074  G -0.001  Ret +0.28  G_ins -0.015
+  N9_12356   CTL       u 0.9951  M  136  base 1.495  floor 0.017  G +0.003  Ret -0.61  G_ins -0.006
+  H15        rho1      u 0.0061  M   36  base 4.186  floor 0.005  G +0.703  Ret +1.00  G_ins +0.702  same +0.013
+  H15        rho0.99   u 0.0265  M 1176  base 3.066  floor 0.074  G +0.062  Ret +0.09  G_ins +0.061  same -0.003  G_noise +0.105
+  H15        rho0      u 0.9429  M  820  base 0.818  floor 0.062  G +0.007  Ret +0.01  G_ins -0.019
+  H15        NEG       u 0.6036  M  136  base 3.036  floor 0.013  G +0.021  Ret +0.03  G_ins +0.024
+  H15        POS       u 0.0100  M  136  base 2.810  floor 0.008  G +0.419  Ret +0.60  G_ins +0.451
+  H01        rho1      u 0.0022  M   36  base 3.814  floor 0.004  G +0.634  Ret +1.00  G_ins +0.686  same +0.016
+  H01        rho0.99   u 0.0145  M 1176  base 2.793  floor 0.056  G +0.180  Ret +0.28  G_ins +0.063  same +0.001  G_noise +0.134
+  H01        rho0      u 0.8690  M  820  base 1.491  floor 0.052  G +0.010  Ret +0.02  G_ins +0.003
+  H12        rho1      u 0.7828  M   36  base 4.042  floor 0.002  G +0.011  Ret +1.00  G_ins -0.000
+  H12        rho0.99   u 0.7879  M 1176  base 3.092  floor 0.076  G -0.004  Ret -0.36  G_ins -0.006
+  H12        rho0      u 0.9123  M  820  base 1.625  floor 0.043  G +0.006  Ret +0.52  G_ins -0.005
+  N9 primary: B1 pass  B2 fail  B3 fail  P1 pass  | rho0: RelRet +0.040, contrast +0.001
+  N9 secondary: P2 pass  P3a pass  P3b pass  P4 pass  S1 pass  N1 below noise 0 of 9  E1 {'B1': 'pass', 'B2': 'pass', 'B3': 'fail', 'P1': 'pass'}
+  N9 verdict: NOT_INTERPRETABLE: no gain in the positive-control arm: the measure is not shown to be sensitive with a second stream present; no collapse is interpreted [estimator-dependent] [not replicated at N=11]
+  N11 primary: B1 pass  B2 pass  B3 pass  P1 pass  | rho0: RelRet +0.047, contrast +0.003
+  N11 secondary: P2 None  P3a None  P3b pass  P4 pass  S1 pass  N1 below noise 0 of 2  E1 {'B1': 'pass', 'B2': 'pass', 'B3': 'pass', 'P1': 'pass'}
+  N11 verdict: SPECIFIC: the gain and the near-duplicate both require that the pair be driven by the same stream; both vanish with independent inputs
+wrote results/independent_input_prereg/evaluation.json
