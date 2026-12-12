@@ -300,3 +300,315 @@ gate P0 (stage-1 part): N=9 rho1 zero files max|diff| 0.0e+00 (12 files); existi
   u(p|r) N9X_0257   NEG 0.9972
 wrote results/common_vs_differential_prereg/predictions.json: 220 stage-2 jobs, projected total 1.80 h on 4 workers, dropped blocks: none
 commit predictions.json and run.log before running --stage2
+stage 2 (field 0.1): 220 jobs, 0 already present, 220 to run, 4 workers
+  1/220 N9_02356 rho1 single 4 16s (total 17s)
+  2/220 N9_02356 DIFF0.99 single 4 16s (total 17s)
+  3/220 N9_02356 SPLa0.98 single 4 16s (total 17s)
+  4/220 N9_02356 SPLb0.98 single 4 16s (total 17s)
+  5/220 N9_02356 COM0.99 single 4 16s (total 33s)
+  6/220 N9_02356 SPLa0.99 single 4 17s (total 34s)
+  7/220 N9_02356 SPLb0.99 single 4 16s (total 34s)
+  8/220 N9_02356 DIFF0.9 single 4 16s (total 34s)
+  9/220 N9_02356 SPLa0.8 single 4 16s (total 49s)
+  10/220 N9_02356 SPLb0.8 single 4 16s (total 49s)
+  11/220 N9_02356 COM0.9 single 4 16s (total 49s)
+  12/220 N9_02356 SPLa0.9 single 4 16s (total 50s)
+  13/220 N9_02356 SPLb0.9 single 4 16s (total 65s)
+  14/220 N9_02356 POS single 4 16s (total 65s)
+  15/220 N9_02356 NEG single 4 17s (total 66s)
+  16/220 N9X_01368 rho1 single 4 16s (total 66s)
+  17/220 N9X_01368 DIFF0.99 single 4 16s (total 81s)
+  18/220 N9X_01368 SPLa0.98 single 4 16s (total 81s)
+  19/220 N9X_01368 SPLb0.98 single 4 16s (total 82s)
+  20/220 N9X_01368 COM0.99 single 4 16s (total 82s)
+  21/220 N9X_01368 SPLa0.99 single 4 16s (total 97s)
+  22/220 N9X_01368 SPLb0.99 single 4 16s (total 97s)
+  23/220 N9X_01368 DIFF0.9 single 4 16s (total 99s)
+  24/220 N9X_01368 SPLa0.8 single 4 16s (total 99s)
+  25/220 N9X_01368 SPLb0.8 single 4 16s (total 114s)
+  26/220 N9X_01368 COM0.9 single 4 16s (total 114s)
+  27/220 N9X_01368 SPLa0.9 single 4 16s (total 115s)
+  28/220 N9X_01368 SPLb0.9 single 4 16s (total 115s)
+  29/220 N9X_01368 POS single 4 16s (total 130s)
+  30/220 N9X_01368 NEG single 4 16s (total 130s)
+  31/220 N9X_02368 rho1 single 4 16s (total 131s)
+  32/220 N9X_02368 DIFF0.99 single 4 16s (total 131s)
+  33/220 N9X_02368 SPLa0.98 single 4 16s (total 146s)
+  34/220 N9X_02368 SPLb0.98 single 4 16s (total 146s)
+  35/220 N9X_02368 COM0.99 single 4 16s (total 148s)
+  36/220 N9X_02368 SPLa0.99 single 4 16s (total 148s)
+  37/220 N9X_02368 SPLb0.99 single 4 16s (total 162s)
+  38/220 N9X_02368 DIFF0.9 single 4 16s (total 162s)
+  39/220 N9X_02368 SPLa0.8 single 4 16s (total 164s)
+  40/220 N9X_02368 SPLb0.8 single 4 16s (total 164s)
+  41/220 N9X_02368 COM0.9 single 4 16s (total 178s)
+  42/220 N9X_02368 SPLa0.9 single 4 16s (total 178s)
+  43/220 N9X_02368 SPLb0.9 single 4 16s (total 180s)
+  44/220 N9X_02368 POS single 4 16s (total 180s)
+  45/220 N9X_02368 NEG single 4 16s (total 194s)
+  46/220 N9X_0257 NEG single 4 31s (total 209s)
+  47/220 N9_02356 rho1 single 5 16s (total 209s)
+  48/220 N9_02356 DIFF0.99 single 5 16s (total 209s)
+  49/220 N9_02356 SPLa0.98 single 5 16s (total 210s)
+  50/220 N9_02356 SPLb0.98 single 5 16s (total 212s)
+  51/220 N9_02356 COM0.99 single 5 16s (total 212s)
+  52/220 N9_02356 SPLa0.99 single 5 16s (total 225s)
+  53/220 N9_02356 SPLb0.99 single 5 16s (total 226s)
+  54/220 N9_02356 DIFF0.9 single 5 16s (total 228s)
+  55/220 N9_02356 SPLa0.8 single 5 16s (total 228s)
+  56/220 N9_02356 SPLb0.8 single 5 16s (total 241s)
+  57/220 N9_02356 COM0.9 single 5 16s (total 242s)
+  58/220 N9_02356 SPLa0.9 single 5 16s (total 244s)
+  59/220 N9_02356 SPLb0.9 single 5 16s (total 245s)
+  60/220 N9_02356 POS single 5 16s (total 258s)
+  61/220 N9_02356 NEG single 5 16s (total 258s)
+  62/220 N9X_01368 rho1 single 5 16s (total 260s)
+  63/220 N9X_01368 DIFF0.99 single 5 16s (total 260s)
+  64/220 N9X_01368 SPLa0.98 single 5 16s (total 274s)
+  65/220 N9X_01368 SPLb0.98 single 5 16s (total 274s)
+  66/220 N9X_01368 COM0.99 single 5 16s (total 277s)
+  67/220 N9X_01368 SPLa0.99 single 5 16s (total 277s)
+  68/220 N9X_01368 SPLb0.99 single 5 16s (total 290s)
+  69/220 N9X_01368 DIFF0.9 single 5 16s (total 290s)
+  70/220 N9X_01368 SPLa0.8 single 5 16s (total 292s)
+  71/220 N9X_01368 SPLb0.8 single 5 16s (total 293s)
+  72/220 N9X_01368 COM0.9 single 5 16s (total 306s)
+  73/220 N9X_01368 SPLa0.9 single 5 16s (total 306s)
+  74/220 N9X_01368 SPLb0.9 single 5 16s (total 308s)
+  75/220 N9X_01368 POS single 5 16s (total 309s)
+  76/220 N9X_01368 NEG single 5 16s (total 322s)
+  77/220 N9X_02368 rho1 single 5 16s (total 322s)
+  78/220 N9X_02368 DIFF0.99 single 5 16s (total 323s)
+  79/220 N9X_02368 SPLa0.98 single 5 16s (total 325s)
+  80/220 N9X_02368 SPLb0.98 single 5 16s (total 338s)
+  81/220 N9X_02368 COM0.99 single 5 16s (total 338s)
+  82/220 N9X_02368 SPLa0.99 single 5 16s (total 339s)
+  83/220 N9X_02368 SPLb0.99 single 5 16s (total 341s)
+  84/220 N9X_02368 DIFF0.9 single 5 16s (total 355s)
+  85/220 N9X_02368 SPLa0.8 single 5 16s (total 355s)
+  86/220 N9X_02368 SPLb0.8 single 5 16s (total 355s)
+  87/220 N9X_02368 COM0.9 single 5 16s (total 357s)
+  88/220 N9X_02368 SPLa0.9 single 5 16s (total 371s)
+  89/220 N9X_02368 SPLb0.9 single 5 16s (total 371s)
+  90/220 N9X_02368 POS single 5 16s (total 371s)
+  91/220 N9X_02368 NEG single 5 16s (total 374s)
+  92/220 N9X_0257 NEG single 5 30s (total 400s)
+  93/220 N9_02356 rho1 single 6 16s (total 400s)
+  94/220 N9_02356 DIFF0.99 single 6 16s (total 400s)
+  95/220 N9_02356 SPLa0.98 single 6 16s (total 400s)
+  96/220 N9_02356 SPLb0.98 single 6 16s (total 403s)
+  97/220 N9_02356 COM0.99 single 6 16s (total 403s)
+  98/220 N9_02356 SPLa0.99 single 6 16s (total 405s)
+  99/220 N9_02356 SPLb0.99 single 6 16s (total 416s)
+  100/220 N9_02356 DIFF0.9 single 6 16s (total 419s)
+  101/220 N9_02356 SPLa0.8 single 6 16s (total 419s)
+  102/220 N9_02356 SPLb0.8 single 6 16s (total 421s)
+  103/220 N9_02356 COM0.9 single 6 16s (total 432s)
+  104/220 N9_02356 SPLa0.9 single 6 16s (total 435s)
+  105/220 N9_02356 SPLb0.9 single 6 16s (total 435s)
+  106/220 N9_02356 POS single 6 16s (total 437s)
+  107/220 N9_02356 NEG single 6 16s (total 448s)
+  108/220 N9X_01368 rho1 single 6 16s (total 451s)
+  109/220 N9X_01368 DIFF0.99 single 6 16s (total 452s)
+  110/220 N9X_01368 SPLa0.98 single 6 16s (total 453s)
+  111/220 N9X_01368 SPLb0.98 single 6 16s (total 464s)
+  112/220 N9X_01368 COM0.99 single 6 16s (total 468s)
+  113/220 N9X_01368 SPLa0.99 single 6 16s (total 468s)
+  114/220 N9X_01368 SPLb0.99 single 6 16s (total 470s)
+  115/220 N9X_01368 DIFF0.9 single 6 16s (total 480s)
+  116/220 N9X_01368 SPLa0.8 single 6 17s (total 484s)
+  117/220 N9X_01368 SPLb0.8 single 6 16s (total 484s)
+  118/220 N9X_01368 COM0.9 single 6 16s (total 486s)
+  119/220 N9X_01368 SPLa0.9 single 6 16s (total 496s)
+  120/220 N9X_01368 SPLb0.9 single 6 16s (total 500s)
+  121/220 N9X_01368 POS single 6 17s (total 501s)
+  122/220 N9X_01368 NEG single 6 16s (total 502s)
+  123/220 N9X_02368 rho1 single 6 17s (total 512s)
+  124/220 N9X_02368 DIFF0.99 single 6 17s (total 517s)
+  125/220 N9X_02368 SPLa0.98 single 6 18s (total 519s)
+  126/220 N9X_02368 SPLb0.98 single 6 17s (total 519s)
+  127/220 N9X_02368 COM0.99 single 6 18s (total 530s)
+  128/220 N9X_02368 SPLa0.99 single 6 16s (total 533s)
+  129/220 N9X_02368 SPLb0.99 single 6 18s (total 537s)
+  130/220 N9X_02368 DIFF0.9 single 6 17s (total 537s)
+  131/220 N9X_02368 SPLa0.8 single 6 17s (total 547s)
+  132/220 N9X_02368 SPLb0.8 single 6 16s (total 549s)
+  133/220 N9X_02368 COM0.9 single 6 17s (total 553s)
+  134/220 N9X_02368 SPLa0.9 single 6 17s (total 553s)
+  135/220 N9X_02368 SPLb0.9 single 6 16s (total 563s)
+  136/220 N9X_02368 POS single 6 16s (total 565s)
+  137/220 N9X_02368 NEG single 6 16s (total 569s)
+  138/220 N9X_0257 NEG single 6 31s (total 584s)
+  139/220 N9_02356 rho1 single 7 16s (total 584s)
+  140/220 N9_02356 DIFF0.99 single 7 16s (total 584s)
+  141/220 N9_02356 SPLa0.98 single 7 16s (total 586s)
+  142/220 N9_02356 SPLb0.98 single 7 16s (total 596s)
+  143/220 N9_02356 COM0.99 single 7 16s (total 597s)
+  144/220 N9_02356 SPLa0.99 single 7 16s (total 600s)
+  145/220 N9_02356 SPLb0.99 single 7 16s (total 602s)
+  146/220 N9_02356 DIFF0.9 single 7 16s (total 612s)
+  147/220 N9_02356 SPLa0.8 single 7 16s (total 613s)
+  148/220 N9_02356 SPLb0.8 single 7 16s (total 616s)
+  149/220 N9_02356 COM0.9 single 7 16s (total 618s)
+  150/220 N9_02356 SPLa0.9 single 7 16s (total 628s)
+  151/220 N9_02356 SPLb0.9 single 7 16s (total 629s)
+  152/220 N9_02356 POS single 7 16s (total 632s)
+  153/220 N9_02356 NEG single 7 16s (total 635s)
+  154/220 N9X_01368 rho1 single 7 16s (total 644s)
+  155/220 N9X_01368 DIFF0.99 single 7 16s (total 645s)
+  156/220 N9X_01368 SPLa0.98 single 7 16s (total 649s)
+  157/220 N9X_01368 SPLb0.98 single 7 16s (total 650s)
+  158/220 N9X_01368 COM0.99 single 7 16s (total 660s)
+  159/220 N9X_01368 SPLa0.99 single 7 16s (total 661s)
+  160/220 N9X_01368 SPLb0.99 single 7 16s (total 665s)
+  161/220 N9X_01368 DIFF0.9 single 7 16s (total 666s)
+  162/220 N9X_01368 SPLa0.8 single 7 16s (total 676s)
+  163/220 N9X_01368 SPLb0.8 single 7 16s (total 677s)
+  164/220 N9X_01368 COM0.9 single 7 16s (total 682s)
+  165/220 N9X_01368 SPLa0.9 single 7 16s (total 682s)
+  166/220 N9X_01368 SPLb0.9 single 7 16s (total 693s)
+  167/220 N9X_01368 POS single 7 16s (total 693s)
+  168/220 N9X_01368 NEG single 7 16s (total 698s)
+  169/220 N9X_02368 rho1 single 7 16s (total 698s)
+  170/220 N9X_02368 DIFF0.99 single 7 16s (total 709s)
+  171/220 N9X_02368 SPLa0.98 single 7 16s (total 709s)
+  172/220 N9X_02368 SPLb0.98 single 7 16s (total 714s)
+  173/220 N9X_02368 COM0.99 single 7 16s (total 714s)
+  174/220 N9X_02368 SPLa0.99 single 7 16s (total 725s)
+  175/220 N9X_02368 SPLb0.99 single 7 16s (total 725s)
+  176/220 N9X_02368 DIFF0.9 single 7 16s (total 730s)
+  177/220 N9X_02368 SPLa0.8 single 7 16s (total 730s)
+  178/220 N9X_02368 SPLb0.8 single 7 16s (total 741s)
+  179/220 N9X_02368 COM0.9 single 7 16s (total 741s)
+  180/220 N9X_02368 SPLa0.9 single 7 16s (total 746s)
+  181/220 N9X_02368 SPLb0.9 single 7 16s (total 746s)
+  182/220 N9X_02368 POS single 7 16s (total 757s)
+  183/220 N9X_02368 NEG single 7 16s (total 757s)
+  184/220 N9X_0257 NEG single 7 30s (total 776s)
+  185/220 H15 rho1 single 4 212s (total 958s)
+  186/220 H15 rho1 single 5 188s (total 958s)
+  187/220 H15 rho1 single 6 196s (total 958s)
+  188/220 H15 rho1 single 7 187s (total 963s)
+  189/220 H15 DIFF0.99 single 4 193s (total 1138s)
+  190/220 H15 DIFF0.99 single 5 198s (total 1151s)
+  191/220 H15 DIFF0.99 single 6 190s (total 1151s)
+  192/220 H15 DIFF0.99 single 7 184s (total 1151s)
+  193/220 H15 SPLa0.98 single 4 198s (total 1335s)
+  194/220 H15 SPLa0.98 single 5 190s (total 1336s)
+  195/220 H15 SPLa0.98 single 6 198s (total 1346s)
+  196/220 H15 SPLa0.98 single 7 195s (total 1346s)
+  197/220 H15 SPLb0.98 single 4 204s (total 1539s)
+  198/220 H15 SPLb0.98 single 5 190s (total 1539s)
+  199/220 H15 SPLb0.98 single 6 203s (total 1549s)
+  200/220 H15 SPLb0.98 single 7 205s (total 1551s)
+  201/220 H15 COM0.99 single 4 192s (total 1719s)
+  202/220 H15 COM0.99 single 5 199s (total 1738s)
+  203/220 H15 COM0.99 single 6 189s (total 1738s)
+  204/220 H15 COM0.99 single 7 206s (total 1758s)
+  205/220 H15 SPLa0.99 single 4 191s (total 1910s)
+  206/220 H15 SPLa0.99 single 5 187s (total 1925s)
+  207/220 H15 SPLa0.99 single 6 201s (total 1939s)
+  208/220 H15 SPLa0.99 single 7 185s (total 1943s)
+  209/220 H15 SPLb0.99 single 4 185s (total 2095s)
+  210/220 H15 SPLb0.99 single 5 183s (total 2109s)
+  211/220 H15 SPLb0.99 single 6 205s (total 2144s)
+  212/220 H15 SPLb0.99 single 7 203s (total 2147s)
+  213/220 H15 DIFF0.9 single 4 213s (total 2308s)
+  214/220 H15 DIFF0.9 single 5 177s (total 2308s)
+  215/220 H15 DIFF0.9 single 6 204s (total 2348s)
+  216/220 H15 DIFF0.9 single 7 183s (total 2348s)
+  217/220 H15 COM0.9 single 4 199s (total 2485s)
+  218/220 H15 COM0.9 single 5 185s (total 2493s)
+  219/220 H15 COM0.9 single 6 207s (total 2537s)
+  220/220 H15 COM0.9 single 7 211s (total 2560s)
+stage 2 finished in 2560s
+analysis
+  gate P0: pass (N=9 rho1 files max|diff| 0.0e+00, per-seed gains max|diff| 2.9e-14, H15 prefix 0.0e+00)
+  N9_02356   rho1      u(p|r) 0.0043  M  36  B 3.503  G +0.845 (se 0.052)  Ret +1.00  G_AA +0.845  G_ins +0.871
+  N9_02356   DIFF0.99  u(p|r) 0.0417  M 300  B 2.811  G +0.038 (se 0.010)  Ret +0.04  G_AA +0.055  G_ins +0.048  G_noise +0.042  pert of the pair from rho1 0.1106 from REF 0.1084
+  N9_02356   SPLa0.98  u(p|r) 0.0065  M 300  B 2.670  G +0.437 (se 0.047)  Ret +0.52  G_AA +0.510  G_ins +0.481  G_noise +0.029  pert of the pair from rho1 0.1092 from REF 0.1095
+  N9_02356   SPLb0.98  u(p|r) 0.0047  M 300  B 2.319  G +0.669 (se 0.052)  Ret +0.79  G_AA +0.675  G_ins +0.753  G_noise +0.030  pert of the pair from rho1 0.1082 from REF 0.1069
+  N9_02356   COM0.99   u(p|r) 0.0044  M 300  B 3.107  G +0.729 (se 0.046)  Ret +0.86  G_AA +0.734  G_ins +0.913  G_noise +0.044  pert of the pair from rho1 0.1070 from REF 0.0066
+  N9_02356   SPLa0.99  u(p|r) 0.0054  M 300  B 2.783  G +0.571 (se 0.045)  Ret +0.68  G_AA +0.611  G_ins +0.624  G_noise +0.075  pert of the pair from rho1 0.0771 from REF 0.0774
+  N9_02356   SPLb0.99  u(p|r) 0.0045  M 300  B 2.471  G +0.723 (se 0.053)  Ret +0.86  G_AA +0.726  G_ins +0.813  G_noise +0.075  pert of the pair from rho1 0.0763 from REF 0.0756
+  N9_02356   REF0.99   u(p|r) 0.0043  M 300  B 3.408  (zero field only)  pert of the pair from rho1 0.1057
+  N9_02356   REF0.98   u(p|r) 0.0042  M 300  B 3.307  (zero field only)  pert of the pair from rho1 0.1497
+  N9_02356   DIFF0.9   u(p|r) 0.3159  M 300  B 1.982  G -0.000 (se 0.005)  Ret -0.00  G_AA -0.004  G_ins +0.002  G_noise -0.009  pert of the pair from rho1 0.3527 from REF 0.3414
+  N9_02356   SPLa0.8   u(p|r) 0.0248  M 300  B 1.765  G +0.032 (se 0.022)  Ret +0.04  G_AA +0.093  G_ins +0.087  G_noise -0.010  pert of the pair from rho1 0.3627 from REF 0.3484
+  N9_02356   SPLb0.8   u(p|r) 0.0093  M 300  B 1.683  G +0.288 (se 0.055)  Ret +0.34  G_AA +0.269  G_ins +0.446  G_noise -0.009  pert of the pair from rho1 0.3604 from REF 0.3398
+  N9_02356   COM0.9    u(p|r) 0.0055  M 300  B 2.605  G +0.498 (se 0.021)  Ret +0.59  G_AA +0.439  G_ins +0.770  G_noise -0.008  pert of the pair from rho1 0.3419 from REF 0.0204
+  N9_02356   SPLa0.9   u(p|r) 0.0150  M 300  B 2.100  G +0.117 (se 0.025)  Ret +0.14  G_AA +0.195  G_ins +0.167  G_noise -0.007  pert of the pair from rho1 0.2495 from REF 0.2456
+  N9_02356   SPLb0.9   u(p|r) 0.0067  M 300  B 1.893  G +0.421 (se 0.061)  Ret +0.50  G_AA +0.427  G_ins +0.557  G_noise -0.005  pert of the pair from rho1 0.2475 from REF 0.2398
+  N9_02356   REF0.9    u(p|r) 0.0041  M 300  B 2.837  (zero field only)  pert of the pair from rho1 0.3378
+  N9_02356   REF0.8    u(p|r) 0.0039  M 300  B 2.492  (zero field only)  pert of the pair from rho1 0.4841
+  N9_02356   POS       u(p|r) 0.0159  M 136  B 2.501  G +0.398 (se 0.064)  Ret +0.47  G_AA +0.478  G_ins +0.493
+  N9_02356   NEG       u(p|r) 0.9967  M 136  B 1.803  G -0.015 (se 0.007)  Ret -0.02  G_AA -0.001  G_ins -0.007
+  N9X_01368  rho1      u(p|r) 0.0036  M  36  B 3.549  G +0.883 (se 0.026)  Ret +1.00  G_AA +0.883  G_ins +0.925
+  N9X_01368  DIFF0.99  u(p|r) 0.0384  M 300  B 2.853  G +0.021 (se 0.013)  Ret +0.02  G_AA +0.086  G_ins -0.002  G_noise +0.054  pert of the pair from rho1 0.1092 from REF 0.1064
+  N9X_01368  SPLa0.98  u(p|r) 0.0040  M 300  B 2.752  G +0.608 (se 0.048)  Ret +0.69  G_AA +0.650  G_ins +0.657  G_noise +0.038  pert of the pair from rho1 0.1091 from REF 0.1046
+  N9X_01368  SPLb0.98  u(p|r) 0.0041  M 300  B 2.670  G +0.833 (se 0.042)  Ret +0.94  G_AA +0.894  G_ins +0.958  G_noise +0.037  pert of the pair from rho1 0.1092 from REF 0.1035
+  N9X_01368  COM0.99   u(p|r) 0.0037  M 300  B 3.160  G +0.929 (se 0.029)  Ret +1.05  G_AA +0.956  G_ins +1.107  G_noise +0.054  pert of the pair from rho1 0.1078 from REF 0.0072
+  N9X_01368  SPLa0.99  u(p|r) 0.0038  M 300  B 2.828  G +0.640 (se 0.053)  Ret +0.72  G_AA +0.676  G_ins +0.707  G_noise +0.088  pert of the pair from rho1 0.0770 from REF 0.0740
+  N9X_01368  SPLb0.99  u(p|r) 0.0038  M 300  B 2.899  G +0.896 (se 0.038)  Ret +1.02  G_AA +0.920  G_ins +1.049  G_noise +0.088  pert of the pair from rho1 0.0770 from REF 0.0732
+  N9X_01368  REF0.99   u(p|r) 0.0035  M 300  B 3.435  (zero field only)  pert of the pair from rho1 0.1057
+  N9X_01368  REF0.98   u(p|r) 0.0035  M 300  B 3.339  (zero field only)  pert of the pair from rho1 0.1496
+  N9X_01368  DIFF0.9   u(p|r) 0.2993  M 300  B 2.573  G -0.003 (se 0.005)  Ret -0.00  G_AA +0.001  G_ins +0.001  G_noise -0.006  pert of the pair from rho1 0.3488 from REF 0.3354
+  N9X_01368  SPLa0.8   u(p|r) 0.0082  M 300  B 2.052  G +0.313 (se 0.032)  Ret +0.35  G_AA +0.314  G_ins +0.372  G_noise -0.005  pert of the pair from rho1 0.3624 from REF 0.3318
+  N9X_01368  SPLb0.8   u(p|r) 0.0091  M 300  B 1.747  G +0.204 (se 0.043)  Ret +0.23  G_AA +0.496  G_ins +0.439  G_noise -0.006  pert of the pair from rho1 0.3625 from REF 0.3289
+  N9X_01368  COM0.9    u(p|r) 0.0051  M 300  B 2.663  G +0.523 (se 0.046)  Ret +0.59  G_AA +0.735  G_ins +0.754  G_noise -0.006  pert of the pair from rho1 0.3442 from REF 0.0225
+  N9X_01368  SPLa0.9   u(p|r) 0.0058  M 300  B 2.357  G +0.450 (se 0.034)  Ret +0.51  G_AA +0.481  G_ins +0.487  G_noise -0.006  pert of the pair from rho1 0.2492 from REF 0.2343
+  N9X_01368  SPLb0.9   u(p|r) 0.0062  M 300  B 2.039  G +0.447 (se 0.040)  Ret +0.51  G_AA +0.707  G_ins +0.598  G_noise -0.007  pert of the pair from rho1 0.2493 from REF 0.2320
+  N9X_01368  REF0.9    u(p|r) 0.0034  M 300  B 2.816  (zero field only)  pert of the pair from rho1 0.3376
+  N9X_01368  REF0.8    u(p|r) 0.0032  M 300  B 2.432  (zero field only)  pert of the pair from rho1 0.4836
+  N9X_01368  POS       u(p|r) 0.0169  M 136  B 2.978  G +0.386 (se 0.035)  Ret +0.44  G_AA +0.456  G_ins +0.295
+  N9X_01368  NEG       u(p|r) 0.9970  M 136  B 2.777  G -0.014 (se 0.010)  Ret -0.02  G_AA +0.004  G_ins -0.010
+  N9X_02368  rho1      u(p|r) 0.0051  M  36  B 4.188  G +0.663 (se 0.050)  Ret +1.00  G_AA +0.663  G_ins +0.660
+  N9X_02368  DIFF0.99  u(p|r) 0.0381  M 300  B 3.581  G +0.024 (se 0.014)  Ret +0.04  G_AA +0.067  G_ins +0.019  G_noise +0.052  pert of the pair from rho1 0.1080 from REF 0.1050
+  N9X_02368  SPLa0.98  u(p|r) 0.0062  M 300  B 3.284  G +0.413 (se 0.012)  Ret +0.62  G_AA +0.496  G_ins +0.349  G_noise +0.040  pert of the pair from rho1 0.1092 from REF 0.1094
+  N9X_02368  SPLb0.98  u(p|r) 0.0053  M 300  B 3.122  G +0.592 (se 0.039)  Ret +0.89  G_AA +0.586  G_ins +0.590  G_noise +0.041  pert of the pair from rho1 0.1092 from REF 0.1095
+  N9X_02368  COM0.99   u(p|r) 0.0052  M 300  B 3.610  G +0.567 (se 0.049)  Ret +0.86  G_AA +0.582  G_ins +0.566  G_noise +0.053  pert of the pair from rho1 0.1077 from REF 0.0078
+  N9X_02368  SPLa0.99  u(p|r) 0.0056  M 300  B 3.447  G +0.496 (se 0.012)  Ret +0.75  G_AA +0.543  G_ins +0.432  G_noise +0.096  pert of the pair from rho1 0.0770 from REF 0.0773
+  N9X_02368  SPLb0.99  u(p|r) 0.0052  M 300  B 3.322  G +0.600 (se 0.043)  Ret +0.91  G_AA +0.594  G_ins +0.606  G_noise +0.096  pert of the pair from rho1 0.0771 from REF 0.0774
+  N9X_02368  REF0.99   u(p|r) 0.0050  M 300  B 4.088  (zero field only)  pert of the pair from rho1 0.1060
+  N9X_02368  REF0.98   u(p|r) 0.0050  M 300  B 3.981  (zero field only)  pert of the pair from rho1 0.1500
+  N9X_02368  DIFF0.9   u(p|r) 0.2903  M 300  B 2.776  G -0.003 (se 0.004)  Ret -0.01  G_AA +0.000  G_ins +0.001  G_noise -0.011  pert of the pair from rho1 0.3450 from REF 0.3309
+  N9X_02368  SPLa0.8   u(p|r) 0.0175  M 300  B 2.405  G +0.076 (se 0.029)  Ret +0.11  G_AA +0.152  G_ins +0.069  G_noise -0.012  pert of the pair from rho1 0.3627 from REF 0.3472
+  N9X_02368  SPLb0.8   u(p|r) 0.0084  M 300  B 2.125  G +0.342 (se 0.026)  Ret +0.52  G_AA +0.311  G_ins +0.465  G_noise -0.012  pert of the pair from rho1 0.3629 from REF 0.3481
+  N9X_02368  COM0.9    u(p|r) 0.0068  M 300  B 2.978  G +0.311 (se 0.046)  Ret +0.47  G_AA +0.388  G_ins +0.379  G_noise -0.011  pert of the pair from rho1 0.3440 from REF 0.0244
+  N9X_02368  SPLa0.9   u(p|r) 0.0111  M 300  B 2.766  G +0.151 (se 0.032)  Ret +0.23  G_AA +0.267  G_ins +0.134  G_noise -0.010  pert of the pair from rho1 0.2494 from REF 0.2451
+  N9X_02368  SPLb0.9   u(p|r) 0.0066  M 300  B 2.488  G +0.457 (se 0.030)  Ret +0.69  G_AA +0.460  G_ins +0.523  G_noise -0.009  pert of the pair from rho1 0.2495 from REF 0.2455
+  N9X_02368  REF0.9    u(p|r) 0.0049  M 300  B 3.460  (zero field only)  pert of the pair from rho1 0.3385
+  N9X_02368  REF0.8    u(p|r) 0.0048  M 300  B 3.081  (zero field only)  pert of the pair from rho1 0.4847
+  N9X_02368  POS       u(p|r) 0.0172  M 136  B 2.046  G +0.162 (se 0.027)  Ret +0.24  G_AA +0.280  G_ins +0.217
+  N9X_02368  NEG       u(p|r) 0.9970  M 136  B 2.761  G -0.010 (se 0.010)  Ret -0.02  G_AA +0.001  G_ins -0.011
+  H15        rho1      u(p|r) 0.0059  M  36  B 4.381  G +0.745 (se 0.032)  Ret +1.00  G_AA +0.745  G_ins +0.749
+  H15        DIFF0.99  u(p|r) 0.0426  M 300  B 3.873  G +0.037 (se 0.005)  Ret +0.05  G_AA +0.067  G_ins +0.033  G_noise +0.112  pert of the pair from rho1 0.1103 from REF 0.1107
+  H15        SPLa0.98  u(p|r) 0.0075  M 300  B 3.594  G +0.542 (se 0.038)  Ret +0.73  G_AA +0.579  G_ins +0.487  G_noise +0.107  pert of the pair from rho1 0.1084 from REF 0.1075
+  H15        SPLb0.98  u(p|r) 0.0060  M 300  B 3.268  G +0.717 (se 0.020)  Ret +0.96  G_AA +0.714  G_ins +0.773  G_noise +0.108  pert of the pair from rho1 0.1076 from REF 0.1051
+  H15        COM0.99   u(p|r) 0.0059  M 300  B 3.976  G +0.721 (se 0.054)  Ret +0.97  G_AA +0.707  G_ins +0.758  G_noise +0.117  pert of the pair from rho1 0.1063 from REF 0.0037
+  H15        SPLa0.99  u(p|r) 0.0067  M 300  B 3.769  G +0.621 (se 0.037)  Ret +0.83  G_AA +0.643  G_ins +0.560  G_noise +0.160  pert of the pair from rho1 0.0765 from REF 0.0760
+  H15        SPLb0.99  u(p|r) 0.0059  M 300  B 3.537  G +0.724 (se 0.022)  Ret +0.97  G_AA +0.722  G_ins +0.772  G_noise +0.163  pert of the pair from rho1 0.0759 from REF 0.0743
+  H15        REF0.99   u(p|r) 0.0058  M 300  B 4.228  (zero field only)  pert of the pair from rho1 0.1058
+  H15        REF0.98   u(p|r) 0.0058  M 300  B 4.092  (zero field only)  pert of the pair from rho1 0.1497
+  H15        DIFF0.9   u(p|r) 0.3152  M 300  B 3.081  G -0.002 (se 0.005)  Ret -0.00  G_AA +0.005  G_ins +0.002  G_noise +0.041  pert of the pair from rho1 0.3517
+  H15        COM0.9    u(p|r) 0.0059  M 300  B 3.447  G +0.566 (se 0.046)  Ret +0.76  G_AA +0.512  G_ins +0.672  G_noise +0.041  pert of the pair from rho1 0.3399
+  N9X_0257   NEG       u(p|r) 0.9972  M 136  B 2.725  G -0.001 (se 0.004)  Ret     -  G_AA +0.002  G_ins +0.003
+  N9 DIFF0.99 against SPL0.98 (primary): M1 pass (upper pass, lower pass)  V0 pass  C1 pass  C2 pass  F1 fail  S1 pass  C1i pass  C2i pass  D1 pass  D2 pass  N1 pass  E1 PAIR_SPECIFIC  E2 PAIR_SPECIFIC
+      contrast N9_02356/a +0.399  N9_02356/b +0.632  N9X_01368/a +0.587  N9X_01368/b +0.812  N9X_02368/a +0.389  N9X_02368/b +0.568 | Ret(SPL) 0.52  0.79  0.69  0.94  0.62  0.89 | Ret(DIFF) 0.04  0.02  0.04 | Ret(COM) 0.86  1.05  0.86
+      same-rho split arm: contrast +0.533  +0.685  +0.618  +0.875  +0.473  +0.576 | Ret 0.68  0.86  0.72  1.02  0.75  0.91
+      per-layout codes (descriptive): N9_02356 PAIR_SPECIFIC  N9X_01368 PAIR_SPECIFIC  N9X_02368 PAIR_SPECIFIC
+      verdict row 3: PAIR_SPECIFIC: the gain is kept when the flanks of p and r are decorrelated alike and reduced when they are decorrelated from each other, although the differential arm does not perturb the features of the pair more
+  N9 DIFF0.9 against SPL0.8 (secondary): M1 pass (upper pass, lower pass)  V0 pass  C1 fail  C2 fail  F1 fail  S1 pass but one  C1i pass  C2i fail  D1 pass  D2 pass  N1 pass  E1 PARTIAL  E2 PARTIAL
+      contrast N9_02356/a +0.032  N9_02356/b +0.289  N9X_01368/a +0.316  N9X_01368/b +0.208  N9X_02368/a +0.079  N9X_02368/b +0.346 | Ret(SPL) 0.04  0.34  0.35  0.23  0.11  0.52 | Ret(DIFF) -0.00  -0.00  -0.01 | Ret(COM) 0.59  0.59  0.47
+      same-rho split arm: contrast +0.117  +0.421  +0.454  +0.451  +0.154  +0.461 | Ret 0.14  0.50  0.51  0.51  0.23  0.69
+      per-layout codes (descriptive): N9_02356 PARTIAL  N9X_01368 PAIR_SPECIFIC  N9X_02368 PARTIAL
+      verdict row 8: PARTIAL: no clean classification; numbers are reported without a claim
+  N11 DIFF0.99 against SPL0.98 (primary): M1 pass (upper pass, lower pass)  V0 pass  C1 pass  C2 pass  F1 fail  S1 pass  C1i pass  C2i pass  D1 pass  D2 pass  N1 pass  E1 PAIR_SPECIFIC  E2 PAIR_SPECIFIC
+      contrast H15/a +0.506  H15/b +0.680 | Ret(SPL) 0.73  0.96 | Ret(DIFF) 0.05 | Ret(COM) 0.97
+      same-rho split arm: contrast +0.584  +0.687 | Ret 0.83  0.97
+      per-layout codes (descriptive): H15 PAIR_SPECIFIC
+      verdict row 3: PAIR_SPECIFIC: the gain is kept when the flanks of p and r are decorrelated alike and reduced when they are decorrelated from each other, although the differential arm does not perturb the features of the pair more
+  N11 rho 0.9: NOT_EVALUATED
+  replication block: RB1 pass  RB2 fail  RB3 fail  RI6 pass  E1 R_NOT_ATTRIBUTED | Ret(POS) N9_02356 0.471  N9X_01368 0.438  N9X_02368 0.244 | POS-NEG +0.413  +0.400  +0.172
+      verdict row 2: R_SENSITIVITY_NOT_MET: the positive-control criterion is missed again; the block design is not interpreted [estimator-dependent]
+wrote results/common_vs_differential_prereg/evaluation.json
