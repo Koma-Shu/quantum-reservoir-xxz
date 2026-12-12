@@ -1,0 +1,4 @@
+headline {"P1": "fail", "P1_NS": "fail", "P2": "pass_with_exceptions", "P2_near": "pass", "P3": "fail", "P3_NS": "fail", "P4_cross": "fail", "P4_triple": "fail", "P5": "fail", "P6": "fail", "P4": "fail", "counts": {"similar": 65, "dissimilar": 107, "grey": 20, "clean_pairs": 21, "cross": 5, "triple": 4}}
+pooled {"P1": "fail", "P1_NS": "fail", "P2": "fail", "P2_near": "fail", "P3": "fail", "P3_NS": "fail", "P4_cross": "pass_with_exceptions", "P4_triple": "pass_with_exceptions", "P5": "fail", "P6": "fail", "P4": "pass_with_exceptions", "counts": {"similar": 85, "dissimilar": 153, "grey": 29, "clean_pairs": 26, "cross": 8, "triple": 6}}
+secondary {"S1_competitors": "pass", "S2_high_variance_negatives": "pass", "S3_two_sided_cancellation": "fail", "S4_spearman": "pass", "S6_index_stability": "pass"}
+wrote results/mechanism_prereg/evaluation.json
