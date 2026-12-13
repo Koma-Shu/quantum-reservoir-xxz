@@ -119,3 +119,67 @@ stage 2 (field 0.1, new arm): 40 jobs, 0 already present, 40 to run, 4 workers
   40/40 N11_134678 ALIKE0.98 single 11 73s (total 341s)
 stage 2 finished in 341s; sha256 of the 40 field files of the new arm written to results/alike_arm_prereg/stage2_feature_sha256.json (sha256 over these hashes: 33caa778bc7f67d5fb41f17479ed5a56fb46b1ecc3bde814b097819fbf4d38f2)
 commit stage2_feature_sha256.json and run.log before running --analyse
+analysis
+  gate P0: pass (gains of the reused cells against the earlier study max|diff| 0.0e+00, same eligible layouts True, in stage 1 0.0e+00; existing field files simulated again bit for bit True; new files against the dense simulation: zero 1.0e-14, single 1.9e-13; stage-1 part: numbers 0.0e+00, zero-field files bit for bit True)
+  N9_023567  rho1      u(p|r) 0.0040  M  36  zero-field total 2.831 (stream-A targets 2.831)  B 2.826  G +0.813 (se 0.065)  Ret +1.00  G_AA +0.813  G_ins +0.903
+  N9_023567  ODDp0.98  u(p|r) 0.0446  M 136  zero-field total 2.530 (stream-A targets 2.187)  B 2.515  G +0.029 (se 0.011)  Ret +0.04  G_AA +0.077  G_ins +0.027  pert from rho1: all 0.0922 pair 0.1149 p 0.1602 r 0.0124
+  N9_023567  ODDr0.98  u(p|r) 0.0419  M 136  zero-field total 2.524 (stream-A targets 2.214)  B 2.510  G +0.043 (se 0.012)  Ret +0.05  G_AA +0.086  G_ins +0.033  pert from rho1: all 0.0889 pair 0.1092 p 0.0121 r 0.1557
+  N9_023567  ODDc0.98  u(p|r) 0.0045  M 136  zero-field total 2.386 (stream-A targets 2.350)  B 2.373  G +0.803 (se 0.056)  Ret +0.99  G_AA +0.821  G_ins +0.832  pert from rho1: all 0.0901 pair 0.0098 p 0.0137 r 0.0003
+  N9_023567  ALIKE0.98 u(p|r) 0.0043  M 136  zero-field total 2.291 (stream-A targets 2.237)  B 2.279  G +0.789 (se 0.047)  Ret +0.97  G_AA +0.800  G_ins +0.854  G_noise +0.031  pert from rho1: all 0.1311 pair 0.1530 p 0.1548 r 0.1512
+  N9_012457  rho1      u(p|r) 0.0066  M  36  zero-field total 3.456 (stream-A targets 3.456)  B 3.451  G +0.547 (se 0.040)  Ret +1.00  G_AA +0.547  G_ins +0.599
+  N9_012457  ODDp0.98  u(p|r) 0.0478  M 136  zero-field total 2.954 (stream-A targets 2.553)  B 2.940  G +0.013 (se 0.014)  Ret +0.02  G_AA +0.093  G_ins -0.007  pert from rho1: all 0.0915 pair 0.1147 p 0.1602 r 0.0124
+  N9_012457  ODDr0.98  u(p|r) 0.0447  M 136  zero-field total 2.611 (stream-A targets 2.325)  B 2.598  G +0.025 (se 0.003)  Ret +0.05  G_AA +0.067  G_ins +0.019  pert from rho1: all 0.0916 pair 0.1102 p 0.0122 r 0.1569
+  N9_012457  ODDc0.98  u(p|r) 0.0070  M 136  zero-field total 2.651 (stream-A targets 2.631)  B 2.641  G +0.593 (se 0.037)  Ret +1.08  G_AA +0.602  G_ins +0.626  pert from rho1: all 0.0888 pair 0.0096 p 0.0135 r 0.0003
+  N9_012457  ALIKE0.98 u(p|r) 0.0069  M 136  zero-field total 2.487 (stream-A targets 2.457)  B 2.476  G +0.571 (se 0.033)  Ret +1.04  G_AA +0.572  G_ins +0.627  G_noise +0.060  pert from rho1: all 0.1324 pair 0.1530 p 0.1547 r 0.1512
+  N9_023457  rho1      u(p|r) 0.0095  M  36  zero-field total 1.948 (stream-A targets 1.948)  B 1.943  G +0.517 (se 0.023)  Ret +1.00  G_AA +0.517  G_ins +0.566
+  N9_023457  ODDp0.98  u(p|r) 0.0452  M 136  zero-field total 1.772 (stream-A targets 1.433)  B 1.754  G +0.036 (se 0.006)  Ret +0.07  G_AA +0.080  G_ins +0.030  pert from rho1: all 0.0923 pair 0.1115 p 0.1574 r 0.0002
+  N9_023457  ODDr0.98  u(p|r) 0.0451  M 136  zero-field total 1.791 (stream-A targets 1.453)  B 1.777  G +0.031 (se 0.009)  Ret +0.06  G_AA +0.063  G_ins +0.019  pert from rho1: all 0.0889 pair 0.1102 p 0.0002 r 0.1561
+  N9_023457  ODDc0.98  u(p|r) 0.0095  M 136  zero-field total 1.877 (stream-A targets 1.867)  B 1.865  G +0.508 (se 0.023)  Ret +0.98  G_AA +0.507  G_ins +0.553  pert from rho1: all 0.0885 pair 0.0141 p 0.0141 r 0.0141
+  N9_023457  ALIKE0.98 u(p|r) 0.0094  M 136  zero-field total 1.758 (stream-A targets 1.739)  B 1.745  G +0.488 (se 0.024)  Ret +0.94  G_AA +0.475  G_ins +0.552  G_noise +0.025  pert from rho1: all 0.1287 pair 0.1555 p 0.1561 r 0.1550
+  N11_014679 rho1      u(p|r) 0.0057  M  36  zero-field total 4.243 (stream-A targets 4.243)  B 4.242  G +0.647 (se 0.040)  Ret +1.00  G_AA +0.647  G_ins +0.673
+  N11_014679 ODDp0.98  u(p|r) 0.0447  M 136  zero-field total 3.885 (stream-A targets 3.522)  B 3.879  G +0.019 (se 0.013)  Ret +0.03  G_AA +0.052  G_ins +0.018  pert from rho1: all 0.0904 pair 0.1112 p 0.1576 r 0.0124
+  N11_014679 ODDr0.98  u(p|r) 0.0443  M 136  zero-field total 4.106 (stream-A targets 3.827)  B 4.101  G +0.028 (se 0.008)  Ret +0.04  G_AA +0.053  G_ins +0.018  pert from rho1: all 0.0928 pair 0.1120 p 0.0125 r 0.1570
+  N11_014679 ODDc0.98  u(p|r) 0.0058  M 136  zero-field total 3.784 (stream-A targets 3.658)  B 3.776  G +0.672 (se 0.043)  Ret +1.04  G_AA +0.663  G_ins +0.687  pert from rho1: all 0.0874 pair 0.0054 p 0.0077 r 0.0002
+  N11_014679 ALIKE0.98 u(p|r) 0.0058  M 136  zero-field total 3.678 (stream-A targets 3.589)  B 3.666  G +0.635 (se 0.042)  Ret +0.98  G_AA +0.620  G_ins +0.708  G_noise +0.053  pert from rho1: all 0.1326 pair 0.1517 p 0.1521 r 0.1514
+  N11_134678 rho1      u(p|r) 0.0067  M  36  zero-field total 3.572 (stream-A targets 3.572)  B 3.568  G +0.596 (se 0.033)  Ret +1.00  G_AA +0.596  G_ins +0.618
+  N11_134678 ODDp0.98  u(p|r) 0.0479  M 136  zero-field total 3.434 (stream-A targets 3.223)  B 3.425  G +0.045 (se 0.008)  Ret +0.08  G_AA +0.062  G_ins +0.042  pert from rho1: all 0.0913 pair 0.1148 p 0.1603 r 0.0124
+  N11_134678 ODDr0.98  u(p|r) 0.0447  M 136  zero-field total 3.189 (stream-A targets 2.937)  B 3.180  G +0.035 (se 0.009)  Ret +0.06  G_AA +0.063  G_ins +0.027  pert from rho1: all 0.0915 pair 0.1102 p 0.0122 r 0.1569
+  N11_134678 ODDc0.98  u(p|r) 0.0071  M 136  zero-field total 3.041 (stream-A targets 3.009)  B 3.033  G +0.582 (se 0.025)  Ret +0.98  G_AA +0.581  G_ins +0.583  pert from rho1: all 0.0877 pair 0.0097 p 0.0136 r 0.0003
+  N11_134678 ALIKE0.98 u(p|r) 0.0069  M 136  zero-field total 3.003 (stream-A targets 2.975)  B 2.992  G +0.548 (se 0.031)  Ret +0.92  G_AA +0.540  G_ins +0.577  G_noise +0.024  pert from rho1: all 0.1322 pair 0.1530 p 0.1547 r 0.1512
+  size N9_023567  against ODDp: pair perturbation 0.1530 / 0.1149 = 1.332 (per seed 1.300 to 1.394; lower bound holds, upper bound FAILS)
+  size N9_023567  against ODDr: pair perturbation 0.1530 / 0.1092 = 1.402 (per seed 1.371 to 1.467; lower bound holds, upper bound FAILS)
+  size N9_012457  against ODDp: pair perturbation 0.1530 / 0.1147 = 1.333 (per seed 1.302 to 1.393; lower bound holds, upper bound FAILS)
+  size N9_012457  against ODDr: pair perturbation 0.1530 / 0.1102 = 1.388 (per seed 1.355 to 1.456; lower bound holds, upper bound FAILS)
+  size N9_023457  against ODDp: pair perturbation 0.1555 / 0.1115 = 1.395 (per seed 1.363 to 1.462; lower bound holds, upper bound FAILS)
+  size N9_023457  against ODDr: pair perturbation 0.1555 / 0.1102 = 1.411 (per seed 1.380 to 1.473; lower bound holds, upper bound FAILS)
+  size N11_014679 against ODDp: pair perturbation 0.1517 / 0.1112 = 1.365 (per seed 1.334 to 1.428; lower bound holds, upper bound FAILS)
+  size N11_014679 against ODDr: pair perturbation 0.1517 / 0.1120 = 1.355 (per seed 1.325 to 1.421; lower bound holds, upper bound FAILS)
+  size N11_134678 against ODDp: pair perturbation 0.1530 / 0.1148 = 1.334 (per seed 1.302 to 1.393; lower bound holds, upper bound FAILS)
+  size N11_134678 against ODDr: pair perturbation 0.1530 / 0.1102 = 1.388 (per seed 1.355 to 1.455; lower bound holds, upper bound FAILS)
+  sites N9_023567  p 0.1548 against 0.1602 under ODDp (ratio 0.966); r 0.1512 against 0.1557 under ODDr (ratio 0.971); p / r 1.024; all features 0.1311: per-site size within 0.85-1.15
+  sites N9_012457  p 0.1547 against 0.1602 under ODDp (ratio 0.965); r 0.1512 against 0.1569 under ODDr (ratio 0.964); p / r 1.023; all features 0.1324: per-site size within 0.85-1.15
+  sites N9_023457  p 0.1561 against 0.1574 under ODDp (ratio 0.992); r 0.1550 against 0.1561 under ODDr (ratio 0.993); p / r 1.007; all features 0.1287: per-site size within 0.85-1.15
+  sites N11_014679 p 0.1521 against 0.1576 under ODDp (ratio 0.965); r 0.1514 against 0.1570 under ODDr (ratio 0.964); p / r 1.005; all features 0.1326: per-site size within 0.85-1.15
+  sites N11_134678 p 0.1547 against 0.1603 under ODDp (ratio 0.965); r 0.1512 against 0.1569 under ODDr (ratio 0.964); p / r 1.023; all features 0.1322: per-site size within 0.85-1.15
+  index N9_023567  u(p|r) new arm 0.0043 (rho1 0.0040; D1 holds); ODDp minus new arm +0.0403 (D2 holds); ODDr minus new arm +0.0376 (D2 holds); p - r feature difference new arm 0.0520, rho1 0.0505, ODDp 0.1705, ODDr 0.1664, ODDc 0.0526
+  index N9_012457  u(p|r) new arm 0.0069 (rho1 0.0066; D1 holds); ODDp minus new arm +0.0409 (D2 holds); ODDr minus new arm +0.0378 (D2 holds); p - r feature difference new arm 0.0888, rho1 0.0883, ODDp 0.1868, ODDr 0.1821, ODDc 0.0892
+  index N9_023457  u(p|r) new arm 0.0094 (rho1 0.0095; D1 holds); ODDp minus new arm +0.0358 (D2 holds); ODDr minus new arm +0.0357 (D2 holds); p - r feature difference new arm 0.0957, rho1 0.0957, ODDp 0.1827, ODDr 0.1835, ODDc 0.0957
+  index N11_014679 u(p|r) new arm 0.0058 (rho1 0.0057; D1 holds); ODDp minus new arm +0.0390 (D2 holds); ODDr minus new arm +0.0386 (D2 holds); p - r feature difference new arm 0.0666, rho1 0.0663, ODDp 0.1759, ODDr 0.1763, ODDc 0.0668
+  index N11_134678 u(p|r) new arm 0.0069 (rho1 0.0067; D1 holds); ODDp minus new arm +0.0410 (D2 holds); ODDr minus new arm +0.0378 (D2 holds); p - r feature difference new arm 0.0892, rho1 0.0888, ODDp 0.1871, ODDr 0.1824, ODDc 0.0896
+  control N9_023567  ODDc from rho1: pair 0.0098 p 0.0137 r 0.0003; u(p|r) ODDc 0.0045, new arm 0.0043
+  control N9_012457  ODDc from rho1: pair 0.0096 p 0.0135 r 0.0003; u(p|r) ODDc 0.0070, new arm 0.0069
+  control N9_023457  ODDc from rho1: pair 0.0141 p 0.0141 r 0.0141; u(p|r) ODDc 0.0095, new arm 0.0094
+  control N11_014679 ODDc from rho1: pair 0.0054 p 0.0077 r 0.0002; u(p|r) ODDc 0.0058, new arm 0.0058
+  control N11_134678 ODDc from rho1: pair 0.0097 p 0.0136 r 0.0003; u(p|r) ODDc 0.0071, new arm 0.0069
+  N9 (headline): eligible N9_023567, N9_012457, N9_023457  V0 pass  SZ_site pass  SZ_low pass  pair_within fail  D1 pass  D2 pass
+      K1 pass  K2 pass  L1 fail  S1 pass  E1 ALIKE_KEEPS  E2 ALIKE_KEEPS
+      Ret(new arm) 0.97  1.04  0.94 (lowest seed 0.91  0.98  0.85) | new arm minus split arm N9_023567/p +0.760  N9_023567/r +0.746  N9_012457/p +0.558  N9_012457/r +0.546  N9_023457/p +0.451  N9_023457/r +0.457 | Ret(split) 0.04  0.05  0.02  0.05  0.07  0.06 | Ret(ODDc) 0.99  1.08  0.98 | new arm minus ODDc -0.014  -0.023  -0.020 | S1 48/48
+      per-layout codes (descriptive): N9_023567 ALIKE_KEEPS  N9_012457 ALIKE_KEEPS  N9_023457 ALIKE_KEEPS
+      verdict row 5: ALIKE_KEEPS: a private stream that reaches p and r alike keeps at least half of the gain in every layout, and at least 0.15 more gain than either split arm, while it changes each site of the pair as much as a split arm changes its odd site (within 0.85-1.15; change measured from the rho1 features). The arm is the control ODDc with the two streams exchanged, so this is a size control within one design that agrees with the registered ODDc result; it is not an independent test; each site of the pair is changed 0.85-1.15 times as much as in a split arm; the pair as a whole is changed more than 1.15 times as much, because both sites are changed instead of one; 'of the same size' is used per site only [pair perturbation larger than in the split arms (ratio 1.33 to 1.41)]
+  N11: eligible N11_014679, N11_134678  V0 pass  SZ_site pass  SZ_low pass  pair_within fail  D1 pass  D2 pass
+      K1 pass  K2 pass  L1 fail  S1 pass  E1 ALIKE_KEEPS  E2 ALIKE_KEEPS
+      Ret(new arm) 0.98  0.92 (lowest seed 0.88  0.89) | new arm minus split arm N11_014679/p +0.616  N11_014679/r +0.607  N11_134678/p +0.503  N11_134678/r +0.513 | Ret(split) 0.03  0.04  0.08  0.06 | Ret(ODDc) 1.04  0.98 | new arm minus ODDc -0.037  -0.035 | S1 32/32
+      per-layout codes (descriptive): N11_014679 ALIKE_KEEPS  N11_134678 ALIKE_KEEPS
+      verdict row 5: ALIKE_KEEPS: a private stream that reaches p and r alike keeps at least half of the gain in every layout, and at least 0.15 more gain than either split arm, while it changes each site of the pair as much as a split arm changes its odd site (within 0.85-1.15; change measured from the rho1 features). The arm is the control ODDc with the two streams exchanged, so this is a size control within one design that agrees with the registered ODDc result; it is not an independent test; each site of the pair is changed 0.85-1.15 times as much as in a split arm; the pair as a whole is changed more than 1.15 times as much, because both sites are changed instead of one; 'of the same size' is used per site only [pair perturbation larger than in the split arms (ratio 1.33 to 1.39)]
+  wording allowed: on the same five layouts and in one design, at both sizes: the private stream removes the gain when it reaches p and r differently and keeps at least half of it when it reaches them alike, with a change of the features that is of the same size at each site of the pair and larger for the pair as a whole. This is a size control within one design: the arm is the earlier control ODDc with the two streams exchanged, the result agrees with that control and is not counted as an independent test
+wrote results/alike_arm_prereg/evaluation.json
