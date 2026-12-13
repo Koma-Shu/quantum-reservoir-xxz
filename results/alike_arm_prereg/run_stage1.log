@@ -1,0 +1,78 @@
+reused files of pair_control_prereg: 160 zero-field files and 16 source files agree with the sha256 frozen in results/pair_control_prereg/predictions.json; 160 field files hashed now (they were not hashed in that study)
+stage 1 (zero field, new arm): 40 jobs, 0 already present, 40 to run, 4 workers
+  1/40 N9_012457 ALIKE0.98 zero 4 8s (total 9s)
+  2/40 N9_012457 ALIKE0.98 zero 5 8s (total 9s)
+  3/40 N9_012457 ALIKE0.98 zero 6 8s (total 9s)
+  4/40 N9_012457 ALIKE0.98 zero 7 8s (total 9s)
+  5/40 N9_012457 ALIKE0.98 zero 8 8s (total 16s)
+  6/40 N9_012457 ALIKE0.98 zero 9 8s (total 17s)
+  7/40 N9_012457 ALIKE0.98 zero 10 8s (total 17s)
+  8/40 N9_012457 ALIKE0.98 zero 11 8s (total 17s)
+  9/40 N9_023457 ALIKE0.98 zero 4 8s (total 24s)
+  10/40 N9_023457 ALIKE0.98 zero 5 8s (total 24s)
+  11/40 N9_023457 ALIKE0.98 zero 6 9s (total 25s)
+  12/40 N9_023457 ALIKE0.98 zero 7 8s (total 25s)
+  13/40 N9_023457 ALIKE0.98 zero 8 8s (total 32s)
+  14/40 N9_023457 ALIKE0.98 zero 9 8s (total 33s)
+  15/40 N9_023457 ALIKE0.98 zero 10 9s (total 34s)
+  16/40 N9_023457 ALIKE0.98 zero 11 8s (total 34s)
+  17/40 N9_023567 ALIKE0.98 zero 4 8s (total 41s)
+  18/40 N9_023567 ALIKE0.98 zero 5 8s (total 41s)
+  19/40 N9_023567 ALIKE0.98 zero 6 8s (total 42s)
+  20/40 N9_023567 ALIKE0.98 zero 7 8s (total 42s)
+  21/40 N9_023567 ALIKE0.98 zero 8 8s (total 48s)
+  22/40 N9_023567 ALIKE0.98 zero 9 8s (total 48s)
+  23/40 N9_023567 ALIKE0.98 zero 10 8s (total 50s)
+  24/40 N9_023567 ALIKE0.98 zero 11 8s (total 50s)
+  25/40 N11_014679 ALIKE0.98 zero 4 74s (total 122s)
+  26/40 N11_014679 ALIKE0.98 zero 5 75s (total 123s)
+  27/40 N11_014679 ALIKE0.98 zero 6 74s (total 124s)
+  28/40 N11_014679 ALIKE0.98 zero 7 75s (total 126s)
+  29/40 N11_014679 ALIKE0.98 zero 8 73s (total 196s)
+  30/40 N11_014679 ALIKE0.98 zero 9 77s (total 201s)
+  31/40 N11_014679 ALIKE0.98 zero 10 74s (total 201s)
+  32/40 N11_014679 ALIKE0.98 zero 11 74s (total 201s)
+  33/40 N11_134678 ALIKE0.98 zero 4 73s (total 269s)
+  34/40 N11_134678 ALIKE0.98 zero 5 72s (total 270s)
+  35/40 N11_134678 ALIKE0.98 zero 6 76s (total 276s)
+  36/40 N11_134678 ALIKE0.98 zero 7 74s (total 276s)
+  37/40 N11_134678 ALIKE0.98 zero 8 74s (total 343s)
+  38/40 N11_134678 ALIKE0.98 zero 9 77s (total 347s)
+  39/40 N11_134678 ALIKE0.98 zero 10 76s (total 350s)
+  40/40 N11_134678 ALIKE0.98 zero 11 74s (total 350s)
+gate P0 (stage-1 part): zero-field numbers of the reused cells against the earlier study max|diff| 0.0e+00 (120 numbers); per-seed gains of the 20 reused cells, from the field files hashed now, against the earlier evaluation max|diff| 0.0e+00, same eligible layouts True; 5 existing zero-field files simulated again, bit for bit True (max|diff| 0.0e+00); new files against the dense simulation max|diff| 1.0e-14 (5 checks)
+  size N9_023567  against ODDp: pair perturbation 0.1530 / 0.1149 = 1.332 (per seed 1.300 to 1.394; lower bound holds, upper bound FAILS)
+  size N9_023567  against ODDr: pair perturbation 0.1530 / 0.1092 = 1.402 (per seed 1.371 to 1.467; lower bound holds, upper bound FAILS)
+  size N9_012457  against ODDp: pair perturbation 0.1530 / 0.1147 = 1.333 (per seed 1.302 to 1.393; lower bound holds, upper bound FAILS)
+  size N9_012457  against ODDr: pair perturbation 0.1530 / 0.1102 = 1.388 (per seed 1.355 to 1.456; lower bound holds, upper bound FAILS)
+  size N9_023457  against ODDp: pair perturbation 0.1555 / 0.1115 = 1.395 (per seed 1.363 to 1.462; lower bound holds, upper bound FAILS)
+  size N9_023457  against ODDr: pair perturbation 0.1555 / 0.1102 = 1.411 (per seed 1.380 to 1.473; lower bound holds, upper bound FAILS)
+  size N11_014679 against ODDp: pair perturbation 0.1517 / 0.1112 = 1.365 (per seed 1.334 to 1.428; lower bound holds, upper bound FAILS)
+  size N11_014679 against ODDr: pair perturbation 0.1517 / 0.1120 = 1.355 (per seed 1.325 to 1.421; lower bound holds, upper bound FAILS)
+  size N11_134678 against ODDp: pair perturbation 0.1530 / 0.1148 = 1.334 (per seed 1.302 to 1.393; lower bound holds, upper bound FAILS)
+  size N11_134678 against ODDr: pair perturbation 0.1530 / 0.1102 = 1.388 (per seed 1.355 to 1.455; lower bound holds, upper bound FAILS)
+  sites N9_023567  p 0.1548 against 0.1602 under ODDp (ratio 0.966); r 0.1512 against 0.1557 under ODDr (ratio 0.971); p / r 1.024; all features 0.1311: per-site size within 0.85-1.15
+  sites N9_012457  p 0.1547 against 0.1602 under ODDp (ratio 0.965); r 0.1512 against 0.1569 under ODDr (ratio 0.964); p / r 1.023; all features 0.1324: per-site size within 0.85-1.15
+  sites N9_023457  p 0.1561 against 0.1574 under ODDp (ratio 0.992); r 0.1550 against 0.1561 under ODDr (ratio 0.993); p / r 1.007; all features 0.1287: per-site size within 0.85-1.15
+  sites N11_014679 p 0.1521 against 0.1576 under ODDp (ratio 0.965); r 0.1514 against 0.1570 under ODDr (ratio 0.964); p / r 1.005; all features 0.1326: per-site size within 0.85-1.15
+  sites N11_134678 p 0.1547 against 0.1603 under ODDp (ratio 0.965); r 0.1512 against 0.1569 under ODDr (ratio 0.964); p / r 1.023; all features 0.1322: per-site size within 0.85-1.15
+  index N9_023567  u(p|r) new arm 0.0043 (rho1 0.0040; D1 holds); ODDp minus new arm +0.0403 (D2 holds); ODDr minus new arm +0.0376 (D2 holds); p - r feature difference new arm 0.0520, rho1 0.0505, ODDp 0.1705, ODDr 0.1664, ODDc 0.0526
+  index N9_012457  u(p|r) new arm 0.0069 (rho1 0.0066; D1 holds); ODDp minus new arm +0.0409 (D2 holds); ODDr minus new arm +0.0378 (D2 holds); p - r feature difference new arm 0.0888, rho1 0.0883, ODDp 0.1868, ODDr 0.1821, ODDc 0.0892
+  index N9_023457  u(p|r) new arm 0.0094 (rho1 0.0095; D1 holds); ODDp minus new arm +0.0358 (D2 holds); ODDr minus new arm +0.0357 (D2 holds); p - r feature difference new arm 0.0957, rho1 0.0957, ODDp 0.1827, ODDr 0.1835, ODDc 0.0957
+  index N11_014679 u(p|r) new arm 0.0058 (rho1 0.0057; D1 holds); ODDp minus new arm +0.0390 (D2 holds); ODDr minus new arm +0.0386 (D2 holds); p - r feature difference new arm 0.0666, rho1 0.0663, ODDp 0.1759, ODDr 0.1763, ODDc 0.0668
+  index N11_134678 u(p|r) new arm 0.0069 (rho1 0.0067; D1 holds); ODDp minus new arm +0.0410 (D2 holds); ODDr minus new arm +0.0378 (D2 holds); p - r feature difference new arm 0.0892, rho1 0.0888, ODDp 0.1871, ODDr 0.1824, ODDc 0.0896
+  control N9_023567  ODDc from rho1: pair 0.0098 p 0.0137 r 0.0003; u(p|r) ODDc 0.0045, new arm 0.0043
+  control N9_012457  ODDc from rho1: pair 0.0096 p 0.0135 r 0.0003; u(p|r) ODDc 0.0070, new arm 0.0069
+  control N9_023457  ODDc from rho1: pair 0.0141 p 0.0141 r 0.0141; u(p|r) ODDc 0.0095, new arm 0.0094
+  control N11_014679 ODDc from rho1: pair 0.0054 p 0.0077 r 0.0002; u(p|r) ODDc 0.0058, new arm 0.0058
+  control N11_134678 ODDc from rho1: pair 0.0097 p 0.0136 r 0.0003; u(p|r) ODDc 0.0071, new arm 0.0069
+  zero-field checks N9: SZ_site pass  SZ_low pass  pair_within fail  D1 pass  D2 pass
+  zero-field checks N11: SZ_site pass  SZ_low pass  pair_within fail  D1 pass  D2 pass
+  zero-field total N9_023567  rho1 2.831 (stream-A targets 2.831)  ODDp0.98 2.530 (stream-A targets 2.187)  ODDr0.98 2.524 (stream-A targets 2.214)  ODDc0.98 2.386 (stream-A targets 2.350)  ALIKE0.98 2.291 (stream-A targets 2.237)
+  zero-field total N9_012457  rho1 3.456 (stream-A targets 3.456)  ODDp0.98 2.954 (stream-A targets 2.553)  ODDr0.98 2.611 (stream-A targets 2.325)  ODDc0.98 2.651 (stream-A targets 2.631)  ALIKE0.98 2.487 (stream-A targets 2.457)
+  zero-field total N9_023457  rho1 1.948 (stream-A targets 1.948)  ODDp0.98 1.772 (stream-A targets 1.433)  ODDr0.98 1.791 (stream-A targets 1.453)  ODDc0.98 1.877 (stream-A targets 1.867)  ALIKE0.98 1.758 (stream-A targets 1.739)
+  zero-field total N11_014679 rho1 4.243 (stream-A targets 4.243)  ODDp0.98 3.885 (stream-A targets 3.522)  ODDr0.98 4.106 (stream-A targets 3.827)  ODDc0.98 3.784 (stream-A targets 3.658)  ALIKE0.98 3.678 (stream-A targets 3.589)
+  zero-field total N11_134678 rho1 3.572 (stream-A targets 3.572)  ODDp0.98 3.434 (stream-A targets 3.223)  ODDr0.98 3.189 (stream-A targets 2.937)  ODDc0.98 3.041 (stream-A targets 3.009)  ALIKE0.98 3.003 (stream-A targets 2.975)
+sha256 over the hashes of the 160 reused field files: ad45d747eb00d8523c268b007e7a47782dfa35a948fac23bbdca4a7d43c1982e; over those of the 40 new zero-field files: 82b0dfd8b1f782de0026a1de1b5b3287e9fe19101d73c03b8b0242786e16c722
+wrote results/alike_arm_prereg/predictions.json: 40 stage-2 jobs
+commit predictions.json and run.log before running --stage2
