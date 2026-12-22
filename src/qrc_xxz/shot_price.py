@@ -36,6 +36,7 @@ from scipy.linalg import cho_factor, cho_solve, cholesky, eigh, solve_triangular
 
 from .hamiltonian import xxz_defect_sector_hamiltonian
 from .reservoir import _BASIS_ROTATION, BlockPropagator, ExactResetQRC
+from .step_models import DensePropagator, step_unitary
 
 N_SETTINGS = 3
 
@@ -86,11 +87,17 @@ class ShotReservoir(ExactResetQRC):
     ``keep_states``     also store the low-rank factors A_t with rho_t = A_t A_t^dagger.
     ``memoryless``      restart from the fixed initial state before *every* input: the
                         memoryless feature map / extreme-learning-machine special case.
+    ``model``           "xxz" or one of ``step_models.MODELS``; ``tfim_g`` is the field g of "tfim".
+    ``fields_x``        transverse field per site (multiplies the Pauli matrix X); ``None`` = none.
+                        The XXZ chain without it uses the block propagator, everything else a dense unitary.
     """
 
     fields: Sequence[float] | None = None
     keep_states: bool = False
     memoryless: bool = False
+    model: str = "xxz"
+    tfim_g: float = 1.0
+    fields_x: Sequence[float] | None = None
 
     def __post_init__(self):
         super().__post_init__()
@@ -98,7 +105,11 @@ class ShotReservoir(ExactResetQRC):
             raise ValueError("ShotReservoir uses the fixed readout ('x','y','z','zz')")
         f = np.zeros(self.n_sites) if self.fields is None else np.asarray(self.fields, float)
         self.fields = tuple(f)
-        self.U = FieldPropagator(self.n_sites, self.J, self.Delta, f, self.tau)
+        if self.model == "xxz" and self.fields_x is None:
+            self.U = FieldPropagator(self.n_sites, self.J, self.Delta, f, self.tau)
+        else:
+            self.U = DensePropagator(step_unitary(self.model, self.n_sites, f, self.tau, J=self.J, Delta=self.Delta,
+                                                  g=self.tfim_g, fields_x=self.fields_x))
         self._tables = setting_tables(self.n_sites)
         h1 = self.n_sites // 2
         self._half = {}
@@ -436,11 +447,60 @@ class SLDMetric:
         v = self.vector(X)
         return float(v @ v)
 
+    def rotate(self, X: np.ndarray) -> np.ndarray:
+        return self.W.conj().T @ X @ self.W
+
+    def factored_vector(self, terms: Iterable[tuple[float, np.ndarray]], shift: np.ndarray,
+                        out: np.ndarray | None = None) -> np.ndarray:
+        """``vector(sum_i c_i B_i B_i^dagger - X0)`` from the low-rank factors B_i and ``shift = rotate(X0)``."""
+        R = -shift
+        for c, B in terms:
+            w = self.W.conj().T @ B
+            R = R + (c * w) @ w.conj().T
+        self.dropped += float(np.sum(np.abs(R[~self.ok]) ** 2))
+        R *= self.g
+        up = R[self.iu]
+        out = np.empty(R.size) if out is None else out
+        d, m = len(R), len(up)
+        out[:d] = R.diagonal().real
+        np.multiply(up.real, np.sqrt(2.0), out=out[d:d + m])
+        np.multiply(up.imag, np.sqrt(2.0), out=out[d + m:])
+        return out
+
 
 def kernel_spectrum(Z: np.ndarray) -> np.ndarray:
     """Eigenvalues kappa of the averaged SLD kernel (1/T) Z^T Z (via the smaller side)."""
     K = Z @ Z.T if Z.shape[0] <= Z.shape[1] else Z.T @ Z
-    return np.clip(np.linalg.eigvalsh(K / len(Z)), 0, None)
+    K /= len(Z)
+    return np.clip(np.linalg.eigvalsh(K), 0, None)
+
+
+def odd_metric_correction(Z: np.ndarray, zm: np.ndarray) -> np.ndarray:
+    """In place: SLD vectors at the even part of rho_bar -> vectors of the Q metric Var_rho_bar on odd observables.
+
+    ``zm`` is the vector of the odd part of rho_bar.  From ||X||_Q^2 = |z|^2 + (z.zm)^2 / (1 - |zm|^2):
+    z_Q = z + c (z.zm) zm with 2 c + c^2 |zm|^2 = 1 / (1 - |zm|^2).
+    """
+    m = float(zm @ zm)
+    if m >= 1:
+        raise ValueError("odd part of the mean state has norm >= 1")
+    if m > 0:
+        c = (1 / np.sqrt(1 - m) - 1) / m
+        proj = c * (Z @ zm)
+        for z, a in zip(Z, proj):                                   # row by row: no second array of the size of Z
+            z += a * zm
+    return Z
+
+
+def target_norms(Z: np.ndarray, Y: np.ndarray) -> np.ndarray:
+    """F_y = ||E[y rho]||^2 for the columns of ``Y`` (centred, unit variance) from the vectors ``Z`` (T, 4^N)."""
+    return np.sum((Y.T @ Z / len(Z)) ** 2, axis=1)
+
+
+def target_capacities(F: np.ndarray, V: np.ndarray, S: float, Y: np.ndarray) -> np.ndarray:
+    """In-sample C_y = c^T (G + V/S)^{-1} c per target: the exact capacity for the empirical measure."""
+    c = centred(F).T @ Y / len(F)
+    return np.sum(c * cho_solve(cho_factor(gram(F) + V / S), c), axis=0)
 
 
 def linear_bound(chi2: float, S: float) -> float:
@@ -448,15 +508,44 @@ def linear_bound(chi2: float, S: float) -> float:
     return N_SETTINGS * S * chi2
 
 
-def refined_bound(kappa: np.ndarray, S: float) -> float:
+def saturating(t, S: float):
+    """f_n(t) = n t / (1 + (n-1) t),  n = 3 S.  Per target: C_y <= f_n(F_y)."""
+    n = N_SETTINGS * S
+    return n * t / (1 + (n - 1) * t)
+
+
+def refined_bound(kappa: np.ndarray, S: float, n_features: int | None = None) -> float:
     """C_tot <= sum_k n kappa_k / (1 + (n-1) kappa_k),  n = 3 S.
+
+    With ``n_features`` the sum runs over the ``n_features`` largest kappa only, which bounds any readout with
+    at most that many linearly independent features (interlacing); ``None`` bounds every readout.
 
     Any readout linear in n single-copy outcomes has history variance n^2 Var f_B and shot variance
     at least n E Var(B) with B the average observable, so its resolved capacity is at most the one of the
     metric (1 - 1/n) G + J/n, where J is the SLD quadratic form and kappa the spectrum of J^{-1} G.
     """
-    n = N_SETTINGS * S
-    return float(np.sum(n * kappa / (1 + (n - 1) * kappa)))
+    k = kappa if n_features is None else np.sort(kappa)[::-1][:n_features]
+    return float(np.sum(saturating(k, S)))
+
+
+def noise_cross_singular_values(V: np.ndarray, Qe: np.ndarray, Qo: np.ndarray) -> np.ndarray:
+    """varsigma_i: singular values of V_ee^{-1/2} V_eo V_oo^{-1/2} (independent of S)."""
+    Le, Lo = cholesky(Qe.T @ V @ Qe, lower=True), cholesky(Qo.T @ V @ Qo, lower=True)
+    X = solve_triangular(Le, Qe.T @ V @ Qo, lower=True)
+    return np.linalg.svd(solve_triangular(Lo, X.T, lower=True), compute_uv=False)
+
+
+def shared_shot_bound(s_odd: np.ndarray, varsigma: np.ndarray, S: float) -> tuple[float, float, float]:
+    """``(bound, T1, T2)`` of the total unlocking term when even and odd features share shots.
+
+    U_tot <= (sqrt(T1) + sqrt(T2))^2 with T1 = n_o chi_o^2 / ((1 - s_1^o)(1 - varsigma^2)) and
+    T2 = sum_i varsigma_i^2 / (4 (1 - varsigma^2)).  All three settings carry odd features, so n_o = n = 3 S.
+    ``s_odd`` is the spectrum of the odd sector in the Q metric; its sum is chi_o^2.
+    """
+    v = 1 - float(np.max(varsigma)) ** 2
+    T1 = linear_bound(float(np.sum(s_odd)), S) / ((1 - float(np.max(s_odd))) * v)
+    T2 = float(np.sum(np.asarray(varsigma) ** 2)) / (4 * v)
+    return (np.sqrt(T1) + np.sqrt(T2)) ** 2, T1, T2
 
 
 def state_vectors(metric: SLDMetric, matrices: Iterable[np.ndarray]) -> np.ndarray:

@@ -173,3 +173,122 @@ def test_field_reversal_equals_input_reversal():
     sign = np.array([-1] * N + [1] * N + [-1] * N + [1] * (N - 1))
     assert np.allclose(a.F, b.F * sign)
     assert np.isclose(sp.total_capacity(sp.gram(a.F), a.mean_covariance(), 1e3), sp.total_capacity(sp.gram(b.F), b.mean_covariance(), 1e3))
+
+
+# ---------------------------------------------------------------------------------------------
+# measurement-independent bounds: truncation, copy accounting, shared shots
+# ---------------------------------------------------------------------------------------------
+@pytest.fixture(scope="module")
+def field_states():
+    """Record at an opposite field, SLD vectors of all centred states, odd sector in the Q metric."""
+    r = rec(sp.field_pattern(N, "opposite", 0.3), keep_states=True)
+    rhos = [sp.density(a) for a in r.A]
+    bar, perm = np.mean(rhos, axis=0), sp.mirror_permutation(N)
+    met = sp.SLDMetric(bar)
+    Z = sp.state_vectors(met, (x - bar for x in rhos))
+    met_e, bar_o = sp.SLDMetric(bar - sp.odd_part(bar, perm)), sp.odd_part(bar, perm)
+    Zo = sp.state_vectors(met_e, (sp.odd_part(x - bar, perm) for x in rhos))
+    return dict(r=r, rhos=rhos, bar=bar, perm=perm, met=met, Z=Z, met_e=met_e, bar_o=bar_o, Zo=Zo, zm=met_e.vector(bar_o))
+
+
+def test_factored_vectors_equal_dense_ones(field_states):
+    s = field_states
+    A, p = s["r"].A[5], s["perm"]
+    v = s["met"].factored_vector([(1.0, A)], s["met"].rotate(s["bar"]))
+    assert np.allclose(v, s["Z"][5], atol=1e-9)
+    v = s["met_e"].factored_vector([(0.5, A), (-0.5, A[p])], s["met_e"].rotate(s["bar_o"]))
+    assert np.allclose(v, s["Zo"][5], atol=1e-9)
+
+
+def test_q_metric_is_the_variational_maximum(field_states):
+    """||X||_Q^2 = max over odd A of (Tr X A)^2 / Var_rho_bar(A), with the mean of A subtracted."""
+    s = field_states
+    X = sp.odd_part(s["rhos"][3] - s["bar"], s["perm"])
+    zq = sp.odd_metric_correction(s["Zo"][3:4].copy(), s["zm"])[0]
+    n2 = float(zq @ zq)
+    assert n2 > float(s["Zo"][3] @ s["Zo"][3]) * (1 + 1e-6)
+    rng = np.random.default_rng(0)
+    B = []
+    for _ in range(40):
+        M = rng.normal(size=X.shape) + 1j * rng.normal(size=X.shape)
+        B.append(sp.odd_part(M + M.conj().T, s["perm"]))
+    me = s["met_e"]                                                 # the maximiser: SLD of X + t * bar_o at the even part
+    t = float(s["Zo"][3] @ s["zm"]) / (1 - float(s["zm"] @ s["zm"]))
+    R = me.rotate(X + t * s["bar_o"]) * me.g ** 2
+    L = me.W @ R @ me.W.conj().T
+    var = lambda A: np.trace(s["bar"] @ A @ A).real - np.trace(s["bar"] @ A).real ** 2
+    val = lambda A: np.trace(X @ A).real ** 2 / var(A)
+    assert np.isclose(val(L), n2, rtol=1e-6)
+    assert all(val(A) <= n2 * (1 + 1e-9) and val(L + 1e-3 * A) <= n2 * (1 + 1e-9) for A in B)
+
+
+def test_truncated_bounds(field_states):
+    s, (Qe, Qo) = field_states, sp.mirror_bases(N)
+    r = s["r"]
+    G, V, k = sp.gram(r.F), r.mean_covariance(), sp.kernel_spectrum(s["Z"])
+    so = sp.kernel_spectrum(sp.odd_metric_correction(s["Zo"].copy(), s["zm"]))
+    varsigma = sp.noise_cross_singular_values(V, Qe, Qo)
+    assert 1e-3 < varsigma.max() < 1 and so.max() < 1
+    for S in (1, 10, 1e2, 1e4, 1e6):
+        C, p = sp.total_capacity(G, V, S), G.shape[0]
+        assert C <= sp.refined_bound(k, S, p) <= min(p, sp.refined_bound(k, S))
+        Co = sp.total_capacity(Qo.T @ G @ Qo, Qo.T @ V @ Qo, S)
+        assert Co <= sp.refined_bound(so, S, Qo.shape[1]) <= min(Qo.shape[1], sp.linear_bound(so.sum(), S))
+        U = C - sp.total_capacity(Qe.T @ G @ Qe, Qe.T @ V @ Qe, S)
+        b, T1, T2 = sp.shared_shot_bound(so, varsigma, S)
+        assert 0 < U <= b and np.isclose(b, T1 + T2 + 2 * np.sqrt(T1 * T2))
+    # the truncation keeps the largest terms, whatever the order of the input
+    assert np.isclose(sp.refined_bound(np.array([0.1, 0.5, 0.2]), 1, 2), sp.saturating(0.5, 1) + sp.saturating(0.2, 1))
+
+
+def test_shared_shot_bound_needs_the_noise_term():
+    """One odd feature without any signal: U comes from the shared-shot noise alone, below T2 but not below n chi_o^2 = 0."""
+    V = np.array([[1.0, 0.6], [0.6, 1.0]])                          # even and odd feature of one setting
+    varsigma = sp.noise_cross_singular_values(V, np.eye(2)[:, :1], np.eye(2)[:, 1:])
+    assert np.isclose(varsigma[0], 0.6)
+    best = 0.0
+    for g in (0.1, 0.5, 1.0, 2.0):
+        G = np.diag([g, 0.0])
+        U = float(np.trace(np.linalg.solve(G + V, G))) - g / (g + 1)
+        b, T1, T2 = sp.shared_shot_bound(np.zeros(3), varsigma, 1)
+        assert T1 == 0 and 0 < U <= b == pytest.approx(T2)
+        best = max(best, U / T2)
+    assert best > 0.5
+
+
+def _largest_ratio(s, S):
+    """Largest C_y / f_n(F_y) over the targets that make C_y / F_y stationary in the span of the centred features."""
+    r = s["r"]
+    Fc = sp.centred(r.F)
+    T = len(Fc)
+    L = np.linalg.cholesky(sp.gram(r.F) + r.mean_covariance() / S)
+    a = np.linalg.solve(L, Fc.T) / np.sqrt(T)                       # C_y = |a y|^2 / T for |y|^2 = T
+    z = s["Z"] / np.sqrt(T)                                         # F_y = |z^T y|^2 / T
+    q = np.linalg.svd(Fc, full_matrices=False)[0]
+    A, K = (a @ q).T @ (a @ q), (z.T @ q).T @ (z.T @ q)
+    from scipy.linalg import eigh
+    Y = q @ eigh(A, K)[1]
+    Y = Y / Y.std(axis=0)
+    C, F = sp.target_capacities(r.F, r.mean_covariance(), S, Y), sp.target_norms(s["Z"], Y)
+    return float(np.max(C / sp.saturating(F, S)))
+
+
+def test_copy_accounting(field_states, monkeypatch):
+    """S shots in each of the three settings are n = 3S copies: the per-target bound holds with 3S and fails with S."""
+    assert sp.N_SETTINGS == 3
+    assert _largest_ratio(field_states, 1) <= 1 + 1e-9
+    monkeypatch.setattr(sp, "N_SETTINGS", 1)
+    assert _largest_ratio(field_states, 1) > 1.05
+
+
+def test_per_target_bound_for_delay_targets(field_states):
+    r = field_states["r"]
+    for d in (1, 2):
+        Y = sp.delay_targets(U, d, washout=W)
+        F = sp.target_norms(field_states["Z"], Y)
+        X = np.einsum("t,tij->ij", Y[:, 0], np.array(field_states["rhos"])) / len(Y)
+        assert np.isclose(F[0], field_states["met"].norm2(X), rtol=1e-6)
+        for S in (1, 1e2, 1e4):
+            C = sp.target_capacities(r.F, r.mean_covariance(), S, Y)
+            full = sp.quad_capacity(sp.resolvent(sp.gram(r.F), r.mean_covariance(), S), sp.block_covariances(r.F, Y))[0]
+            assert np.isclose(C.sum(), full) and np.all(C <= sp.saturating(F, S) * (1 + 1e-9))

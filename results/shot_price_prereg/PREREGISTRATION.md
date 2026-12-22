@@ -275,3 +275,63 @@ Core-time, from the timing probe of Section 1 (simulation) and the pilot (overhe
 | Total | | about 480 core-minutes = 8 core-hours |
 
 With four processes the expected wall time is 2.5 to 3.5 hours; the longest single job is A11 at about 55 minutes per seed. The cap is 8 hours of wall time on 4 cores (32 core-hours), which leaves a factor of about 4 for slow-down under parallel load and for one restart.
+
+
+## 14. Amendment of 2026-12-22, before the bound stage and before any E5 run at the registered sizes
+
+Written after the debug runs of the new code at N = 5 (tfim, randxxz) and N = 6 (circuit), which are seen
+data. No threshold, cell, seed, layout, lambda, S or T of Sections 3, 5 and 7 is changed.
+
+A1. Degenerate layout. In E5-CIRC with inputs (0,2,5,7) the perturbation acts on qubits 0 and 7 after the
+last gate, and both are reset before the next step. PROVEN: the memory does not depend on lambda, and the
+features at lambda are a fixed rotation of the zero-field features (X and Y of sites 0 and 7 by the angle
+lambda/2). The span of the feature functions is that of zero field, the rank stays 2N = 16, and U tends to 0
+for S to infinity at every lambda. At finite S, U is the gain from reading an even feature a second time in
+another setting. COMPUTED at N = 6, inputs (0,2,3,5), seed 0: U <= 6.4e-4, down to 8e-11.
+The system stays in the study and all its registered rows are scored. In every table and sentence it is
+labelled "no noiseless unlocking". Its H1 and H2 test the predictors on a shot-noise effect only, and its
+P3 holds by construction (ratio about 800 at N = 6); neither is counted as support for the statements on
+the unlocking of new directions. The generality sentence names this layout separately.
+
+A2. Arithmetic of the exact side in E5. U and g are differences of two capacities of order ten. In double
+precision their rounding error grows with S (5e-8 at S = 1e9, N = 6), which exceeds U in the layout of A1.
+COMPUTED at N = 6: double precision gives H1 total 4 of 30 cells failing, H2 total 8 of 33, H2 degree 2 8 of
+33, and U = -4.9e-8; the same cached arrays with 70 decimal digits give no failing cell (worst 2.6e-4,
+2.2e-3, 4.6e-3) and smallest U = +8.3e-11. For inputs (1,4) both evaluations give the same rows.
+Rule, for every E5 system alike: the rows H1, H2 and P3 and the check K8 are produced twice by
+score_e5_exact.py: (a) as registered, in double precision; (b) with U and g, total and degree 2, recomputed
+from the cached features and shot covariances with 70 decimal digits. Phi, Psi and the naive law are not
+recomputed. Thresholds, cells and skip rules are those of score.py. Both results are copied into the verdict
+table as "(a) / (b)". The verdict of a row is (b), because Section 2 defines U and g and not their
+floating-point values. A row in which (a) and (b) differ is marked "rounding-limited in double precision".
+K8 in E5 is violated only if the 70-digit U of a cell is at or below -1e-9; a double-precision value below
+-1e-9 with a 70-digit value above it is recorded as rounding and does not start the stop rule of Section 9.
+The number of digits is fixed at 70. This rule does not apply to the main study (N = 9, 11), which is scored
+by score.py alone.
+
+A3. E5-TFIM fallback. If one of the two layouts is not admitted at g = 1, both layouts are run and scored at
+g = 0.5; the g = 1 files are kept and reported as not admitted.
+
+A4. Failures expected from the seen N = 5 data, not excused: E1a in E5-TFIM (zero-field rank 2 and 4 instead
+of 11) and P3 in E5-TFIM with inputs (1,3) (1.16 against 3). They are scored as registered.
+
+A5. Scoring of E5. score_e5.py replaces score.py in the last command of Section 12: it runs the registered
+score.py unchanged and finds the echo-state file by its full name, which contains the model. Rows scored
+for E5: E1a, H1, H2, P3; all other printed rows are descriptive. The stage u1 is run with
+`--stage u1 --n-sites 7 --layout 1,3,5`. Resolutions of the wording of Section 7 are listed in Section 6
+of the report of the additions (operators, order of the GUE draws, rotation before the readout).
+
+A6. Code hashes (sha256), registered for the stages below:
+
+    7f73033b4dbadf45231525d0be825eb0c2e70ff4a297c7f436066b12f67b14d3  src/qrc_xxz/shot_price.py
+    e25e41e61233741a9df965aa7fe0a23a3cd3c686414059db4616197a60f6b469  src/qrc_xxz/step_models.py
+    7e251b1755d750c71e79eac87672c075041b77d858092425ef34f247a8b6a911  scripts/shot_price_study.py
+    7aa8a3d013f21b556740ae8f9f42df17d5c72aac9888c1803a58942cba3fc170  tests/test_shot_price.py
+    9a366385efa82f39a54a6f33651ca73fd720c9e93bda6d12623dd28b4903166d  tests/test_step_models.py
+    1a5811dec271742dde725de757f70600493fde71bab7ee2d63d5fa407e516342  tests/test_shot_price_study.py
+    c6cf57039bb12c6c4f2c1da95c77779120b6c57bb0e5371de1f98fc88db0d732  tests/test_score_exact.py   (import path adapted to this repository)
+    6e33b07b41fff189f05a7a930a4e86f721e053e573aaf33e34cd801e170cce64  score_e5.py
+    669ab3a5800e7b436bbca19dbfccce15b9dca57b2880959bb3a6923827724722  score_e5_exact.py
+
+Unchanged: score.py 52b62dfc... (registered). All other files of src, scripts and tests are identical to the original repository.
+
