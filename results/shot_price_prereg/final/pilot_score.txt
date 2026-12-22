@@ -1,0 +1,104 @@
+
+N5 (0,1,2,3,4) memoryless   [no echo-state file]
+   H1 total               cells   33  failing   0  worst 4.665e-05  threshold 0.01  PASS
+   H2 total               cells   33  failing   0  worst 0.0002706  threshold 0.01  PASS
+   H3 total               cells    7  failing   0  worst 0.002961  threshold 0.05  PASS
+   H4 total               cells   20  failing   0  worst 0.0001234  threshold 0.03  PASS
+   P4 total               cells    3  failing   0  worst 4.474e-05  threshold 0.02  PASS
+   H1 d2                  cells   30  failing   0  worst 0.0006463  threshold 0.02, skipped 3  PASS
+   H2 d2                  cells   33  failing   0  worst 0.0003483  threshold 0.02  PASS
+   H3 d2                  cells    7  failing   0  worst 0.003843  threshold 0.1  PASS
+   H4 d2                  cells   20  failing   0  worst 0.0006527  threshold 0.03  PASS
+   P4 d2                  cells    3  failing   0  worst 0.0002335  threshold 0.02  PASS
+   P3                     cells    3  failing   0  worst 117.8  threshold 3.0  PASS
+   (P1 original, total)   cells   18  failing   0  worst 0.001394  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   0  worst 11  threshold 11  PASS
+   E1 rank(0.1)           cells    1  failing   0  worst 19  threshold 19  PASS
+   zero-field rank 11 (2N+1 = 11), odd features 1.8e-15, noise cross block 4.3e-16
+
+N5 (0,2,4)   [echo-state distance at 300 steps 1.2e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.0001595  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.0002975  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.003278  threshold 0.05  PASS
+   H4 total               cells   40  failing   0  worst 0.008343  threshold 0.03  PASS
+   P4 total               cells    6  failing   0  worst 0.002493  threshold 0.02  PASS
+   H1 d2                  cells   54  failing   0  worst 0.0002051  threshold 0.02, skipped 12  PASS
+   H2 d2                  cells   66  failing   0  worst 0.0006529  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.007301  threshold 0.1  PASS
+   H4 d2                  cells   40  failing   0  worst 0.006207  threshold 0.03  PASS
+   P4 d2                  cells    6  failing   0  worst 0.0007458  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 139.9  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.009152  threshold 0.02  PASS
+   E1 rank(0)             cells    4  failing   0  worst 11  threshold 11  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 19  threshold 19  PASS
+   zero-field rank 11 (2N+1 = 11), odd features 1.7e-15, noise cross block 4.3e-16
+
+N5 (1,3)   [echo-state distance at 300 steps 5.4e-15: admitted]
+   H1 total               cells   66  failing   0  worst 0.001198  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.001177  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.01331  threshold 0.05  PASS
+   H4 total               cells   40  failing   0  worst 0.01116  threshold 0.03  PASS
+   P4 total               cells    6  failing   0  worst 0.0009655  threshold 0.02  PASS
+   H1 d2                  cells   66  failing   0  worst 0.003369  threshold 0.02  PASS
+   H2 d2                  cells   66  failing   0  worst 0.00347  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.03942  threshold 0.1  PASS
+   H4 d2                  cells   40  failing   0  worst 0.01154  threshold 0.03  PASS
+   P4 d2                  cells    6  failing   0  worst 0.0008536  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 6.013  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.001156  threshold 0.02  PASS
+   E1 rank(0)             cells    4  failing   0  worst 11  threshold 11  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 19  threshold 19  PASS
+   zero-field rank 11 (2N+1 = 11), odd features 2.7e-15, noise cross block 5.6e-16
+
+N7 (0,2,4,6)   [echo-state distance at 300 steps 3.2e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.000208  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.001053  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.007392  threshold 0.05  PASS
+   H4 total               cells   40  failing   0  worst 0.00284  threshold 0.03  PASS
+   P4 total               cells    6  failing   0  worst 0.001749  threshold 0.02  PASS
+   H1 d2                  cells   54  failing   0  worst 0.0003734  threshold 0.02, skipped 12  PASS
+   H2 d2                  cells   66  failing   0  worst 0.001058  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.01171  threshold 0.1  PASS
+   H4 d2                  cells   40  failing   0  worst 0.001816  threshold 0.03  PASS
+   P4 d2                  cells    6  failing   0  worst 0.002766  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 171.3  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   2  worst 0.07331  threshold 0.02  FAIL
+   E1 rank(0)             cells    4  failing   0  worst 15  threshold 15  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 27  threshold 27  PASS
+   zero-field rank 15 (2N+1 = 15), odd features 1.6e-15, noise cross block 4.2e-16
+
+N7 (1,3,5)   [echo-state distance at 300 steps 1.4e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.001038  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.0009228  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.01054  threshold 0.05  PASS
+   H4 total               cells   40  failing   0  worst 0.009202  threshold 0.03  PASS
+   P4 total               cells    6  failing   0  worst 0.001273  threshold 0.02  PASS
+   H1 d2                  cells   66  failing   0  worst 0.003075  threshold 0.02  PASS
+   H2 d2                  cells   66  failing   0  worst 0.003404  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.03886  threshold 0.1  PASS
+   H4 d2                  cells   40  failing   0  worst 0.01041  threshold 0.03  PASS
+   P4 d2                  cells    6  failing   0  worst 0.001206  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 6.275  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.002258  threshold 0.02  PASS
+   E1 rank(0)             cells    4  failing   0  worst 15  threshold 15  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 27  threshold 27  PASS
+   zero-field rank 15 (2N+1 = 15), odd features 2.3e-15, noise cross block 7.2e-16
+
+Trained readout (16000 training steps)
+   N5 (1,3) seed 0: informative cells 7/9, failing 0, worst deviation/tolerance 0.20, forbidden recoveries 0
+   N7 (1,3,5) seed 0: informative cells 7/9, failing 0, worst deviation/tolerance 0.51, forbidden recoveries 0
+
+Verdict per prediction (FAIL if any system fails)
+   H1 total     PASS
+   H2 total     PASS
+   H3 total     PASS
+   H4 total     PASS
+   P4 total     PASS
+   H1 d2        PASS
+   H2 d2        PASS
+   H3 d2        PASS
+   H4 d2        PASS
+   P4 d2        PASS
+   P3           PASS
+   E1 rank(0)   PASS
+   E1 rank(0.1) PASS
