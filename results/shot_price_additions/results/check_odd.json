@@ -1,0 +1,11 @@
+{
+ "states_vs_density_matrix": 5.7179180420777034e-15,
+ "odd_space_dimension": 480,
+ "F_metric_vs_direct_relative": 2.440714297335944e-12,
+ "duality": 2.886637265202966e-14,
+ "shot_variance_vs_eigenbasis": 3.7125857943465235e-13,
+ "sampled_variance_ratio": 0.9982334546670374,
+ "one_copy_capacity_over_F": 0.9999999999999992,
+ "product_features": 5.452305273934144e-13,
+ "product_noise": 3.6137759451548845e-13
+}
