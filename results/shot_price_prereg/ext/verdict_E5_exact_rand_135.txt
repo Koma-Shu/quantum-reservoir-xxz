@@ -1,0 +1,16 @@
+N7 (1,3,5) randxxz   [echo-state distance at 300 steps 1.4e-14: admitted]   exact side with 70 decimal digits against double precision
+ double
+   H1 total   cells   66  failing   0  worst 0.001461  threshold 0.01  PASS
+   H1 d2      cells   66  failing   0  worst 0.002424  threshold 0.02  PASS
+   H2 total   cells   66  failing   0  worst 0.00173  threshold 0.01  PASS
+   H2 d2      cells   66  failing   0  worst 0.002742  threshold 0.02  PASS
+   P3         cells    6  failing   0  worst 7.195  threshold 3.0  PASS
+   K8         cells   82  at or below -1e-09:   0  smallest U 7.8967e-05  PASS
+ decimal
+   H1 total   cells   66  failing   0  worst 0.001461  threshold 0.01  PASS
+   H1 d2      cells   66  failing   0  worst 0.002424  threshold 0.02  PASS
+   H2 total   cells   66  failing   0  worst 0.00173  threshold 0.01  PASS
+   H2 d2      cells   66  failing   0  worst 0.002742  threshold 0.02  PASS
+   P3         cells    6  failing   0  worst 7.195  threshold 3.0  PASS
+   K8         cells   82  at or below -1e-09:   0  smallest U 7.8967e-05  PASS
+ largest difference of the two evaluations (total): 3.50e-08 in g at lambda = 0.003, S = 1.111e+09

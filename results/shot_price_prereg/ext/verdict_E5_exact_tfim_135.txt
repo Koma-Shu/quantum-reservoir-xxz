@@ -1,0 +1,16 @@
+N7 (1,3,5) tfim   [echo-state distance at 300 steps 1.3e-14: admitted]   exact side with 70 decimal digits against double precision
+ double
+   H1 total   cells   66  failing   0  worst 0.0003075  threshold 0.01  PASS
+   H1 d2      cells   60  failing   0  worst 0.0002846  threshold 0.02, skipped 6  PASS
+   H2 total   cells   66  failing   0  worst 0.0003077  threshold 0.01  PASS
+   H2 d2      cells   66  failing   0  worst 0.0002852  threshold 0.02  PASS
+   P3         cells    6  failing   6  worst 1.572  threshold 3.0  FAIL
+   K8         cells   82  at or below -1e-09:   0  smallest U 9.3374e-07  PASS
+ decimal
+   H1 total   cells   66  failing   0  worst 0.0003075  threshold 0.01  PASS
+   H1 d2      cells   60  failing   0  worst 0.0002846  threshold 0.02, skipped 6  PASS
+   H2 total   cells   66  failing   0  worst 0.0003077  threshold 0.01  PASS
+   H2 d2      cells   66  failing   0  worst 0.0002852  threshold 0.02  PASS
+   P3         cells    6  failing   6  worst 1.572  threshold 3.0  FAIL
+   K8         cells   82  at or below -1e-09:   0  smallest U 9.3374e-07  PASS
+ largest difference of the two evaluations (total): 3.63e-09 in g at lambda = 0.003, S = 1.111e+09

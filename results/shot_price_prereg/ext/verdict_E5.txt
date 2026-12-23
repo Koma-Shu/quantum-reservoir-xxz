@@ -1,0 +1,137 @@
+
+N7 (0,2,4,6) randxxz   [echo-state distance at 300 steps 6.8e-15: admitted]
+   H1 total               cells   66  failing   0  worst 9.394e-05  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.0005398  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.005553  threshold 0.05  PASS
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   0  worst 0.001085  threshold 0.02  PASS
+   H1 d2                  cells   54  failing   0  worst 0.0002828  threshold 0.02, skipped 12  PASS
+   H2 d2                  cells   66  failing   0  worst 0.0004574  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.005101  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   0  worst 0.00117  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 124.9  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.005034  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   0  worst 15  threshold 15  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 27  threshold 27  PASS
+   zero-field rank 15 (2N+1 = 15), odd features 1.9e-15, noise cross block 8.0e-16
+
+N7 (0,2,4,6) tfim   [echo-state distance at 300 steps 1.5e-14: admitted]
+   H1 total               cells   66  failing   0  worst 9.779e-05  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 9.686e-05  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.00107  threshold 0.05  PASS
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   0  worst 0.0003716  threshold 0.02  PASS
+   H1 d2                  cells   60  failing   0  worst 0.000218  threshold 0.02, skipped 6  PASS
+   H2 d2                  cells   66  failing   0  worst 0.0002181  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.002327  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   0  worst 0.01705  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 7.782  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 7.908e-05  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   2  worst 4  threshold 15  FAIL
+   E1 rank(0.1)           cells    2  failing   2  worst 12  threshold 27  FAIL
+   zero-field rank 4 (2N+1 = 15), odd features 1.1e-15, noise cross block 6.1e-16
+
+N7 (1,3,5) randxxz   [echo-state distance at 300 steps 1.4e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.001461  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.00173  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.01931  threshold 0.05  PASS
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   0  worst 0.001365  threshold 0.02  PASS
+   H1 d2                  cells   66  failing   0  worst 0.002424  threshold 0.02  PASS
+   H2 d2                  cells   66  failing   0  worst 0.002742  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.03135  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   0  worst 0.0009586  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 7.195  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.002046  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   0  worst 15  threshold 15  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 27  threshold 27  PASS
+   zero-field rank 15 (2N+1 = 15), odd features 3.1e-15, noise cross block 9.7e-16
+
+N7 (1,3,5) tfim   [echo-state distance at 300 steps 1.3e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.0003075  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.0003077  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.00329  threshold 0.05  PASS
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   0  worst 0.000611  threshold 0.02  PASS
+   H1 d2                  cells   60  failing   0  worst 0.0002846  threshold 0.02, skipped 6  PASS
+   H2 d2                  cells   66  failing   0  worst 0.0002852  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.002955  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   0  worst 0.0009929  threshold 0.02  PASS
+   P3                     cells    6  failing   6  worst 1.572  threshold 3.0  FAIL
+   (P1 original, total)   cells   36  failing   0  worst 0.01749  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   2  worst 4  threshold 15  FAIL
+   E1 rank(0.1)           cells    2  failing   2  worst 6  threshold 27  FAIL
+   zero-field rank 4 (2N+1 = 15), odd features 1.7e-15, noise cross block 5.4e-16
+
+N8 (0,2,5,7) brickwork   [echo-state distance at 300 steps 1.2e-14: admitted]
+   H1 total               cells   61  failing  11  worst 0.9922  threshold 0.01, skipped 5  FAIL
+   H2 total               cells   66  failing  15  worst 7.819  threshold 0.01  FAIL
+   H3 total               cells   14  failing   1  worst 0.06987  threshold 0.05  FAIL
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   6  worst 79.94  threshold 0.02  FAIL
+   H1 d2                  cells    8  failing   0  worst 0.0001879  threshold 0.02, skipped 58  PASS
+   H2 d2                  cells   66  failing  16  worst 1.638  threshold 0.02  FAIL
+   H3 d2                  cells   14  failing   0  worst 0.02873  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   6  worst 176.8  threshold 0.02  FAIL
+   P3                     cells    6  failing   0  worst 376.5  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing  36  worst 98.71  threshold 0.02  FAIL
+   E1 rank(0)             cells    2  failing   0  worst 16  threshold 16  PASS
+   E1 rank(0.1)           cells    2  failing   2  worst 16  threshold 31  FAIL
+   zero-field rank 16 (2N+1 = 17), odd features 2.4e-15, noise cross block 6.9e-16
+
+N8 (1,3,4,6) brickwork   [echo-state distance at 300 steps 2.9e-14: admitted]
+   H1 total               cells   66  failing   0  worst 0.001  threshold 0.01  PASS
+   H2 total               cells   66  failing   0  worst 0.001037  threshold 0.01  PASS
+   H3 total               cells   14  failing   0  worst 0.009381  threshold 0.05  PASS
+   H4 total               cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 total               cells    6  failing   0  worst 0.002824  threshold 0.02  PASS
+   H1 d2                  cells   64  failing   0  worst 0.001192  threshold 0.02, skipped 2  PASS
+   H2 d2                  cells   66  failing   0  worst 0.001536  threshold 0.02  PASS
+   H3 d2                  cells   14  failing   0  worst 0.01725  threshold 0.1  PASS
+   H4 d2                  cells    0  failing   0  worst nan  threshold 0.03  n/a
+   P4 d2                  cells    6  failing   0  worst 0.002464  threshold 0.02  PASS
+   P3                     cells    6  failing   0  worst 8.854  threshold 3.0  PASS
+   (P1 original, total)   cells   36  failing   0  worst 0.00387  threshold 0.02  PASS
+   E1 rank(0)             cells    2  failing   0  worst 16  threshold 16  PASS
+   E1 rank(0.1)           cells    2  failing   0  worst 31  threshold 31  PASS
+   zero-field rank 16 (2N+1 = 17), odd features 2.4e-15, noise cross block 4.0e-16
+
+Trained readout (16000 training steps)
+   N7 (1,3,5) seed 1: informative cells 7/9, failing 0, worst deviation/tolerance 0.74, forbidden recoveries 0
+   N7 (1,3,5) seed 2: informative cells 7/9, failing 0, worst deviation/tolerance 0.76, forbidden recoveries 0
+
+Verdict per prediction (FAIL if any system fails)
+   H1 total     FAIL
+   H2 total     FAIL
+   H3 total     FAIL
+   H4 total     n/a
+   P4 total     FAIL
+   H1 d2        PASS
+   H2 d2        FAIL
+   H3 d2        PASS
+   H4 d2        n/a
+   P4 d2        FAIL
+   P3           FAIL
+   E1 rank(0)   FAIL
+   E1 rank(0.1) FAIL
+
+Registered rows of the generality systems (other rows above are descriptive)
+   N7 (0,2,4,6) randxxz: E1 rank(0) PASS, H1 total PASS, H1 d2 PASS, H2 total PASS, H2 d2 PASS, P3 PASS
+   N7 (0,2,4,6) tfim: E1 rank(0) FAIL, H1 total PASS, H1 d2 PASS, H2 total PASS, H2 d2 PASS, P3 PASS
+   N7 (1,3,5) randxxz: E1 rank(0) PASS, H1 total PASS, H1 d2 PASS, H2 total PASS, H2 d2 PASS, P3 PASS
+   N7 (1,3,5) tfim: E1 rank(0) FAIL, H1 total PASS, H1 d2 PASS, H2 total PASS, H2 d2 PASS, P3 FAIL
+   N8 (0,2,5,7) brickwork: E1 rank(0) PASS, H1 total FAIL, H1 d2 PASS, H2 total FAIL, H2 d2 FAIL, P3 PASS
+   N8 (1,3,4,6) brickwork: E1 rank(0) PASS, H1 total PASS, H1 d2 PASS, H2 total PASS, H2 d2 PASS, P3 PASS
+
+Code checks of the generality systems (opposite field, all seeds)
+   N7 (0,2,4,6) randxxz: K2 odd features 1.9e-15, noise cross block 8.0e-16; K4 even response rms 8.4e-14; K8 smallest U 6.125e-07, cells at or below -1e-09: 0 of 82
+   N7 (0,2,4,6) tfim: K2 odd features 1.1e-15, noise cross block 6.1e-16; K4 even response rms 9.2e-14; K8 smallest U 3.432e-06, cells at or below -1e-09: 0 of 82
+   N7 (1,3,5) randxxz: K2 odd features 3.1e-15, noise cross block 9.7e-16; K4 even response rms 8.9e-14; K8 smallest U 7.897e-05, cells at or below -1e-09: 0 of 82
+   N7 (1,3,5) tfim: K2 odd features 1.7e-15, noise cross block 5.4e-16; K4 even response rms 6.8e-14; K8 smallest U 9.337e-07, cells at or below -1e-09: 0 of 82
+   N8 (0,2,5,7) brickwork: K2 odd features 2.4e-15, noise cross block 6.9e-16; K4 even response rms 5.0e-14; K8 smallest U -7.513e-08, cells at or below -1e-09: 3 of 82
+   N8 (1,3,4,6) brickwork: K2 odd features 2.4e-15, noise cross block 4.0e-16; K4 even response rms 3.9e-14; K8 smallest U 5.548e-05, cells at or below -1e-09: 0 of 82

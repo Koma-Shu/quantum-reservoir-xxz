@@ -1,0 +1,16 @@
+N8 (0,2,5,7) brickwork   [echo-state distance at 300 steps 1.2e-14: admitted]   exact side with 70 decimal digits against double precision
+ double
+   H1 total   cells   61  failing  11  worst 0.9922  threshold 0.01, skipped 5  FAIL
+   H1 d2      cells    8  failing   0  worst 0.0001879  threshold 0.02, skipped 58  PASS
+   H2 total   cells   66  failing  15  worst 7.819  threshold 0.01  FAIL
+   H2 d2      cells   66  failing  16  worst 1.638  threshold 0.02  FAIL
+   P3         cells    6  failing   0  worst 376.5  threshold 3.0  PASS
+   K8         cells   82  at or below -1e-09:   3  smallest U -7.5127e-08  VIOLATED
+ decimal
+   H1 total   cells   60  failing   0  worst 0.0002966  threshold 0.01, skipped 6  PASS
+   H1 d2      cells    8  failing   0  worst 0.0001879  threshold 0.02, skipped 58  PASS
+   H2 total   cells   66  failing   2  worst 0.02449  threshold 0.01  FAIL
+   H2 d2      cells   66  failing   0  worst 0.0128  threshold 0.02  PASS
+   P3         cells    6  failing   0  worst 376.5  threshold 3.0  PASS
+   K8         cells   82  at or below -1e-09:   0  smallest U 1.7107e-11  PASS
+ largest difference of the two evaluations (total): 1.39e-07 in g at lambda = 0.003, S = 1.111e+09

@@ -1,0 +1,29 @@
+23:54:45
+sld_N9_1-3-5-7_s0_T1000_f0_opposite.json 195.2s
+sld_N9_0-2-4-6-8_s0_T1000_f0_opposite.json 143.9s
+esp_N7_1-3-5_s0_T4000_f0_randxxz_opposite.json 1.9s
+esp_N7_1-3-5_s0_T4000_f0_tfim_opposite.json 3.1s
+esp_N8_1-3-4-6_s0_T4000_f0_brickwork_opposite.json 3.5s
+esp_N7_0-2-4-6_s0_T4000_f0_randxxz_opposite.json 1.8s
+esp_N7_0-2-4-6_s0_T4000_f0_tfim_opposite.json 1.7s
+esp_N8_0-2-5-7_s0_T4000_f0_brickwork_opposite.json 3.1s
+== 00:00:35
+tfim variant: tfim
+grid_N7_1-3-5_s0_T4000_f0_randxxz_opposite.json 24.4s
+grid_N7_1-3-5_s0_T4000_f0_tfim_opposite.json 28.6s
+grid_N8_1-3-4-6_s0_T4000_f0_brickwork_opposite.json 43.6s
+grid_N7_1-3-5_s1_T4000_f0_randxxz_opposite.json 27.0s
+grid_N7_1-3-5_s1_T4000_f0_tfim_opposite.json 28.0s
+grid_N7_0-2-4-6_s0_T4000_f0_randxxz_opposite.json 16.5s
+grid_N7_0-2-4-6_s0_T4000_f0_tfim_opposite.json 16.6s
+grid_N8_1-3-4-6_s1_T4000_f0_brickwork_opposite.json 35.1s
+grid_N7_0-2-4-6_s1_T4000_f0_randxxz_opposite.json 16.9s
+grid_N7_0-2-4-6_s1_T4000_f0_tfim_opposite.json 15.6s
+grid_N8_0-2-5-7_s0_T4000_f0_brickwork_opposite.json 33.2s
+grid_N8_0-2-5-7_s1_T4000_f0_brickwork_opposite.json 33.4s
+== 00:03:02
+u1_N7_1-3-5_s0_T4000_f0_enc-z_transverse.json 95.4s
+== 00:05:18
+== 00:05:54
+== 00:06:39
+ALL DONE
