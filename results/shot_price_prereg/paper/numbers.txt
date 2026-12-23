@@ -1,0 +1,451 @@
+
+## Admission (echo-state distance after 300 steps, largest of lambda = 0 and 0.3); main/esp_*, ext/esp_*
+N11_0-1-2-8-9-10: 4.9e-05 NOT ADMITTED
+N11_0-2-4-6-8-10: 1.8e-14 admitted
+N11_1-3-5-7-9: 4.3e-14 admitted
+N9_0-1-7-8: 5.4e-05 NOT ADMITTED
+N9_0-2-4-6-8: 2.5e-14 admitted
+N9_1-3-5-7: 2.7e-14 admitted
+N7_0-2-4-6 randxxz: 6.8e-15 admitted
+N7_0-2-4-6 tfim: 1.5e-14 admitted
+N7_1-3-5 randxxz: 1.4e-14 admitted
+N7_1-3-5 tfim: 1.3e-14 admitted
+N8_0-2-5-7 brickwork: 1.2e-14 admitted
+N8_1-3-4-6 brickwork: 2.9e-14 admitted
+
+## Registered verdicts, main study; main/verdict.json
+A9 E1 rank(0): cells 6 failing 0 worst 19 threshold 19
+A9 E1 rank(0.1): cells 3 failing 0 worst 35 threshold 35
+A9 H1 total: cells 99 failing 0 worst 0.001132 threshold 0.01
+A9 H1 d2: cells 99 failing 0 worst 0.002957 threshold 0.02
+A9 H2 total: cells 99 failing 0 worst 0.001142 threshold 0.01
+A9 H2 d2: cells 99 failing 0 worst 0.003582 threshold 0.02
+A9 H3 total: cells 21 failing 0 worst 0.01302 threshold 0.05
+A9 H3 d2: cells 21 failing 0 worst 0.04082 threshold 0.1
+A9 H4 total: cells 60 failing 0 worst 0.009346 threshold 0.03
+A9 H4 d2: cells 60 failing 0 worst 0.008841 threshold 0.03
+A9 P3: cells 9 failing 0 worst 6.779 threshold 3.0
+A9 P4 total: cells 9 failing 0 worst 0.002235 threshold 0.02
+A9 P4 d2: cells 9 failing 0 worst 0.001017 threshold 0.02
+A9 (P1 original, total): cells 54 failing 0 worst 0.003769 threshold 0.02
+B9 E1 rank(0): cells 6 failing 0 worst 19 threshold 19
+B9 E1 rank(0.1): cells 3 failing 0 worst 35 threshold 35
+B9 H1 total: cells 99 failing 0 worst 0.0002225 threshold 0.01
+B9 H1 d2: cells 81 failing 0 worst 0.000409 threshold 0.02 skipped 18
+B9 H2 total: cells 99 failing 0 worst 0.001084 threshold 0.01
+B9 H2 d2: cells 99 failing 0 worst 0.0009867 threshold 0.02
+B9 H3 total: cells 21 failing 0 worst 0.007187 threshold 0.05
+B9 H3 d2: cells 21 failing 0 worst 0.01092 threshold 0.1
+B9 H4 total: cells 60 failing 0 worst 0.0015 threshold 0.03
+B9 H4 d2: cells 60 failing 0 worst 0.001139 threshold 0.03
+B9 P3: cells 9 failing 0 worst 151.9 threshold 3.0
+B9 P4 total: cells 9 failing 0 worst 0.00154 threshold 0.02
+B9 P4 d2: cells 9 failing 0 worst 0.003942 threshold 0.02
+B9 (P1 original, total): cells 54 failing 3 worst 0.1455 threshold 0.02
+C9 E1 rank(0): cells 6 failing 0 worst 19 threshold 19
+C9 E1 rank(0.1): cells 3 failing 0 worst 35 threshold 35
+C9 H1 total: cells 99 failing 0 worst 8.109e-05 threshold 0.01
+C9 H1 d2: cells 75 failing 0 worst 2.721e-05 threshold 0.02 skipped 24
+C9 H2 total: cells 99 failing 0 worst 0.0005189 threshold 0.01
+C9 H2 d2: cells 99 failing 0 worst 0.0006523 threshold 0.02
+C9 H3 total: cells 21 failing 0 worst 0.005511 threshold 0.05
+C9 H3 d2: cells 21 failing 0 worst 0.007071 threshold 0.1
+C9 H4 total: cells 60 failing 0 worst 5.419e-05 threshold 0.03
+C9 H4 d2: cells 60 failing 0 worst 8.615e-05 threshold 0.03
+C9 P3: cells 9 failing 0 worst 128.9 threshold 3.0
+C9 P4 total: cells 9 failing 0 worst 0.008147 threshold 0.02
+C9 P4 d2: cells 9 failing 0 worst 0.003688 threshold 0.02
+C9 (P1 original, total): cells 54 failing 0 worst 0.01958 threshold 0.02
+A11 E1 rank(0): cells 6 failing 0 worst 23 threshold 23
+A11 E1 rank(0.1): cells 3 failing 0 worst 43 threshold 43
+A11 H1 total: cells 99 failing 0 worst 0.00111 threshold 0.01
+A11 H1 d2: cells 99 failing 0 worst 0.002891 threshold 0.02
+A11 H2 total: cells 99 failing 0 worst 0.001107 threshold 0.01
+A11 H2 d2: cells 99 failing 0 worst 0.003561 threshold 0.02
+A11 H3 total: cells 21 failing 0 worst 0.01264 threshold 0.05
+A11 H3 d2: cells 21 failing 0 worst 0.04059 threshold 0.1
+A11 H4 total: cells 60 failing 0 worst 0.008586 threshold 0.03
+A11 H4 d2: cells 60 failing 0 worst 0.01047 threshold 0.03
+A11 P3: cells 9 failing 0 worst 6.9 threshold 3.0
+A11 P4 total: cells 9 failing 0 worst 0.001736 threshold 0.02
+A11 P4 d2: cells 9 failing 0 worst 0.003576 threshold 0.02
+A11 (P1 original, total): cells 54 failing 0 worst 0.005318 threshold 0.02
+B11 E1 rank(0): cells 6 failing 0 worst 23 threshold 23
+B11 E1 rank(0.1): cells 3 failing 0 worst 43 threshold 43
+B11 H1 total: cells 99 failing 0 worst 0.0002361 threshold 0.01
+B11 H1 d2: cells 81 failing 0 worst 0.0004488 threshold 0.02 skipped 18
+B11 H2 total: cells 99 failing 0 worst 0.0007475 threshold 0.01
+B11 H2 d2: cells 99 failing 0 worst 0.001326 threshold 0.02
+B11 H3 total: cells 21 failing 0 worst 0.005944 threshold 0.05
+B11 H3 d2: cells 21 failing 0 worst 0.01464 threshold 0.1
+B11 H4 total: cells 60 failing 0 worst 0.001415 threshold 0.03
+B11 H4 d2: cells 60 failing 0 worst 0.001117 threshold 0.03
+B11 P3: cells 9 failing 0 worst 153.9 threshold 3.0
+B11 P4 total: cells 9 failing 0 worst 0.002683 threshold 0.02
+B11 P4 d2: cells 9 failing 3 worst 0.04281 threshold 0.02
+B11 (P1 original, total): cells 54 failing 12 worst 0.2079 threshold 0.02
+C11 E1 rank(0): cells 4 failing 0 worst 23 threshold 23
+C11 E1 rank(0.1): cells 2 failing 0 worst 43 threshold 43
+C11 H1 total: cells 66 failing 0 worst 0.0001128 threshold 0.01
+C11 H1 d2: cells 20 failing 0 worst 3.949e-05 threshold 0.02 skipped 46
+C11 H2 total: cells 66 failing 0 worst 0.002057 threshold 0.01
+C11 H2 d2: cells 66 failing 0 worst 0.0003856 threshold 0.02
+C11 H3 total: cells 14 failing 0 worst 0.02247 threshold 0.05
+C11 H3 d2: cells 14 failing 0 worst 0.004269 threshold 0.1
+C11 H4 total: cells 40 failing 0 worst 0.003476 threshold 0.03
+C11 H4 d2: cells 40 failing 0 worst 0.002652 threshold 0.03
+C11 P3: cells 6 failing 0 worst 616.6 threshold 3.0
+C11 P4 total: cells 6 failing 5 worst 0.7512 threshold 0.02
+C11 P4 d2: cells 6 failing 4 worst 0.6915 threshold 0.02
+C11 (P1 original, total): cells 36 failing 8 worst 6.757 threshold 0.02
+study E1 rank(0): PASS, worst over admitted systems 23, smallest 19, cells 24
+study E1 rank(0.1): PASS, worst over admitted systems 43, smallest 35, cells 12
+study H1 total: PASS, worst over admitted systems 0.001132, smallest 0.0002225, cells 396
+study H1 d2: PASS, worst over admitted systems 0.002957, smallest 0.000409, cells 360
+study H2 total: PASS, worst over admitted systems 0.001142, smallest 0.0007475, cells 396
+study H2 d2: PASS, worst over admitted systems 0.003582, smallest 0.0009867, cells 396
+study H3 total: PASS, worst over admitted systems 0.01302, smallest 0.005944, cells 84
+study H3 d2: PASS, worst over admitted systems 0.04082, smallest 0.01092, cells 84
+study H4 total: PASS, worst over admitted systems 0.009346, smallest 0.001415, cells 240
+study H4 d2: PASS, worst over admitted systems 0.01047, smallest 0.001117, cells 240
+study P3: PASS, worst over admitted systems 153.9, smallest 6.779, cells 36
+study P4 total: PASS, worst over admitted systems 0.002683, smallest 0.00154, cells 36
+study P4 d2: FAIL, worst over admitted systems 0.04281, smallest 0.001017, cells 36
+E4 N9 (1,3,5,7) seed 0: {'informative': 7, 'fail': 0, 'worst_over_tolerance': 0.5024314761258383, 'forbidden_recovery': 0, 'cells': 9}
+E4 N9 (1,3,5,7) seed 1: {'informative': 7, 'fail': 0, 'worst_over_tolerance': 0.6623043581555877, 'forbidden_recovery': 0, 'cells': 9}
+E4 N7 (1,3,5) seed 1: {'informative': 7, 'fail': 0, 'worst_over_tolerance': 0.7446016541973854, 'forbidden_recovery': 0, 'cells': 9}
+E4 N7 (1,3,5) seed 2: {'informative': 7, 'fail': 0, 'worst_over_tolerance': 0.7586131204474064, 'forbidden_recovery': 0, 'cells': 9}
+code checks A9: K2 odd features 1.4e-14, noise cross block 1.9e-15; K3 rank [19]; K4 even response rms, opposite fields 4.1e-13
+code checks B9: K2 odd features 9.9e-15, noise cross block 2.3e-15; K3 rank [19]; K4 even response rms, opposite fields 2.0e-13
+code checks A11: K2 odd features 1.8e-14, noise cross block 2.1e-15; K3 rank [23]; K4 even response rms, opposite fields 1.7e-13
+code checks B11: K2 odd features 1.5e-14, noise cross block 2.7e-15; K3 rank [23]; K4 even response rms, opposite fields 1.8e-13
+code checks C9: K2 odd features 1.3e-14, noise cross block 2.1e-15; K3 rank [19]; K4 even response rms, opposite fields 3.5e-13
+code checks C11: K2 odd features 1.2e-14, noise cross block 1.9e-15; K3 rank [23]; K4 even response rms, opposite fields 1.9e-13
+
+## Per-cell quantities of the main study; derived/cells_main.json (from the cached features, as in score.py)
+A9 raw-variance law over U at x = 1 (P3 cells): 6.78 to 7.56, 9 cells
+A9 same for degree 2 (descriptive): 1.15 to 1.41, 9 cells
+A9 cells with negative total gain among the H2 cells: 0 of 99
+A9 cells with negative degree-2 gain among the H2 cells: 0 of 99
+A9 K8 smallest total U over all cells: 7.44e-05
+A9 P1 failing cells (seed, lambda, S): []
+A9 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.20%', (0, 1000.0): '0.08%', (0, 10000.0): '0.03%', (1, 100.0): '0.20%', (1, 1000.0): '0.08%', (1, 10000.0): '0.03%', (2, 100.0): '0.22%', (2, 1000.0): '0.08%', (2, 10000.0): '0.04%'}
+A9 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.04%', (0, 1000.0): '0.08%', (0, 10000.0): '0.07%', (1, 100.0): '0.00%', (1, 1000.0): '0.09%', (1, 10000.0): '0.07%', (2, 100.0): '0.03%', (2, 1000.0): '0.10%', (2, 10000.0): '0.08%'}
+B9 raw-variance law over U at x = 1 (P3 cells): 152 to 204, 9 cells
+B9 same for degree 2 (descriptive): 2.54 to 4.37, 9 cells
+B9 cells with negative total gain among the H2 cells: 24 of 99
+B9 cells with negative degree-2 gain among the H2 cells: 12 of 99
+B9 K8 smallest total U over all cells: 5.59e-07
+B9 P1 failing cells (seed, lambda, S): [(0, 0.03, 11111.1, '14.6%'), (2, 0.03, 11111.1, '13.9%'), (1, 0.03, 11111.1, '13.4%')]
+B9 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.13%', (0, 1000.0): '0.00%', (0, 10000.0): '0.01%', (1, 100.0): '0.15%', (1, 1000.0): '0.00%', (1, 10000.0): '0.01%', (2, 100.0): '0.05%', (2, 1000.0): '0.00%', (2, 10000.0): '0.01%'}
+B9 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.24%', (0, 1000.0): '0.09%', (0, 10000.0): '0.01%', (1, 100.0): '0.39%', (1, 1000.0): '0.10%', (1, 10000.0): '0.01%', (2, 100.0): '0.31%', (2, 1000.0): '0.09%', (2, 10000.0): '0.01%'}
+C9 raw-variance law over U at x = 1 (P3 cells): 129 to 286, 9 cells
+C9 cells with negative total gain among the H2 cells: 12 of 99
+C9 cells with negative degree-2 gain among the H2 cells: 12 of 99
+C9 K8 smallest total U over all cells: 3.01e-07
+C9 P1 failing cells (seed, lambda, S): []
+C9 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.81%', (0, 1000.0): '0.01%', (0, 10000.0): '0.00%', (1, 100.0): '0.81%', (1, 1000.0): '0.01%', (1, 10000.0): '0.00%', (2, 100.0): '0.81%', (2, 1000.0): '0.01%', (2, 10000.0): '0.00%'}
+C9 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.30%', (0, 1000.0): '0.03%', (0, 10000.0): '0.00%', (1, 100.0): '0.37%', (1, 1000.0): '0.04%', (1, 10000.0): '0.00%', (2, 100.0): '0.29%', (2, 1000.0): '0.03%', (2, 10000.0): '0.00%'}
+A11 raw-variance law over U at x = 1 (P3 cells): 6.9 to 7.78, 9 cells
+A11 same for degree 2 (descriptive): 1.16 to 1.43, 9 cells
+A11 cells with negative total gain among the H2 cells: 0 of 99
+A11 cells with negative degree-2 gain among the H2 cells: 0 of 99
+A11 K8 smallest total U over all cells: 7.43e-05
+A11 P1 failing cells (seed, lambda, S): []
+A11 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.17%', (0, 1000.0): '0.12%', (0, 10000.0): '0.05%', (1, 100.0): '0.16%', (1, 1000.0): '0.14%', (1, 10000.0): '0.05%', (2, 100.0): '0.17%', (2, 1000.0): '0.15%', (2, 10000.0): '0.06%'}
+A11 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.36%', (0, 1000.0): '0.04%', (0, 10000.0): '0.07%', (1, 100.0): '0.21%', (1, 1000.0): '0.06%', (1, 10000.0): '0.08%', (2, 100.0): '0.31%', (2, 1000.0): '0.06%', (2, 10000.0): '0.08%'}
+B11 raw-variance law over U at x = 1 (P3 cells): 154 to 217, 9 cells
+B11 same for degree 2 (descriptive): 2.56 to 4.61, 9 cells
+B11 cells with negative total gain among the H2 cells: 24 of 99
+B11 cells with negative degree-2 gain among the H2 cells: 12 of 99
+B11 K8 smallest total U over all cells: 5.55e-07
+B11 P1 failing cells (seed, lambda, S): [(0, 0.03, 11111.1, '20.8%'), (2, 0.03, 11111.1, '20.3%'), (1, 0.03, 11111.1, '20.0%'), (0, 0.03, 100000.0, '2.3%'), (0, 0.01, 100000.0, '2.3%'), (1, 0.03, 100000.0, '2.3%'), (1, 0.01, 100000.0, '2.3%'), (2, 0.03, 100000.0, '2.3%'), (2, 0.01, 100000.0, '2.3%'), (0, 0.03, 111111.0, '2.1%'), (1, 0.03, 111111.0, '2.0%'), (2, 0.03, 111111.0, '2.0%')]
+B11 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '0.22%', (0, 1000.0): '0.01%', (0, 10000.0): '0.02%', (1, 100.0): '0.27%', (1, 1000.0): '0.02%', (1, 10000.0): '0.02%', (2, 100.0): '0.20%', (2, 1000.0): '0.01%', (2, 10000.0): '0.02%'}
+B11 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '3.74%', (0, 1000.0): '0.89%', (0, 10000.0): '0.10%', (1, 100.0): '4.28%', (1, 1000.0): '1.07%', (1, 10000.0): '0.12%', (2, 100.0): '3.71%', (2, 1000.0): '0.91%', (2, 10000.0): '0.10%'}
+C11 raw-variance law over U at x = 1 (P3 cells): 617 to 1.07e+04, 6 cells
+C11 cells with negative total gain among the H2 cells: 0 of 66
+C11 cells with negative degree-2 gain among the H2 cells: 26 of 66
+C11 K8 smallest total U over all cells: 3.01e-07
+C11 P1 failing cells (seed, lambda, S): [(0, 0.03, 11111.1, '675.7%'), (1, 0.03, 11111.1, '464.4%'), (0, 0.03, 100000.0, '48.2%'), (0, 0.01, 100000.0, '48.2%'), (1, 0.03, 100000.0, '47.3%'), (1, 0.01, 100000.0, '47.3%'), (0, 0.03, 111111.0, '43.2%'), (1, 0.03, 111111.0, '42.5%')]
+C11 P4 total: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '74.00%', (0, 1000.0): '64.84%', (0, 10000.0): '2.14%', (1, 100.0): '75.12%', (1, 1000.0): '60.59%', (1, 10000.0): '1.94%'}
+C11 P4 d2: |g(0.01)-g(0.03)|/|g(0.01)| by (seed, x): {(0, 100.0): '69.15%', (0, 1000.0): '8.17%', (0, 10000.0): '0.44%', (1, 100.0): '41.94%', (1, 1000.0): '6.28%', (1, 10000.0): '0.26%'}
+largest S lambda^4 among the H1 cells: 81
+largest and smallest x among the H1 cells: 9e+04, 0.0009
+B9 seed 0, first-order formula against the gain at S = 1e+04, lambda = 0.003, 0.01, 0.03: ['16.56%', '16.56%', '16.57%']
+B9 seed 0, first-order formula against the gain at S = 1e+05, lambda = 0.003, 0.01, 0.03: ['1.20%', '1.20%', '1.20%']
+B9 seed 0, first-order formula against the gain at S = 1e+06, lambda = 0.003, 0.01, 0.03: ['0.04%', '0.04%', '0.05%']
+B11 seed 0, first-order formula against the gain at S = 1e+04, lambda = 0.003, 0.01, 0.03: ['23.23%', '23.23%', '23.24%']
+B11 seed 0, first-order formula against the gain at S = 1e+05, lambda = 0.003, 0.01, 0.03: ['2.31%', '2.31%', '2.32%']
+B11 seed 0, first-order formula against the gain at S = 1e+06, lambda = 0.003, 0.01, 0.03: ['0.09%', '0.09%', '0.09%']
+A9 seed 0, first-order formula against the gain at S = 1e+04, lambda = 0.003, 0.01, 0.03: ['0.31%', '0.32%', '0.40%']
+A9 seed 0, first-order formula against the gain at S = 1e+05, lambda = 0.003, 0.01, 0.03: ['0.00%', '0.01%', '0.07%']
+A9 seed 0, first-order formula against the gain at S = 1e+06, lambda = 0.003, 0.01, 0.03: ['0.00%', '0.00%', '0.06%']
+A11 seed 0, first-order formula against the gain at S = 1e+04, lambda = 0.003, 0.01, 0.03: ['0.44%', '0.45%', '0.55%']
+A11 seed 0, first-order formula against the gain at S = 1e+05, lambda = 0.003, 0.01, 0.03: ['0.02%', '0.03%', '0.11%']
+A11 seed 0, first-order formula against the gain at S = 1e+06, lambda = 0.003, 0.01, 0.03: ['0.00%', '0.01%', '0.06%']
+B9 seed 0, lambda = 0.03: (S, gain, U): [(100.0, '-0.000122', '5.62e-05'), (1000.0, '-5.87e-05', '0.000219'), (10000.0, '0.00148', '0.00172'), (100000.0, '0.016', '0.0162')]
+B11 seed 0, lambda = 0.03: (S, gain, U): [(100.0, '-0.000135', '5.58e-05'), (1000.0, '-7.34e-05', '0.000217'), (10000.0, '0.00136', '0.00167'), (100000.0, '0.0148', '0.0152')]
+
+## Spectra and shot prices per layout; derived/cells_main.json and cells_e5.json (mean over input sequences)
+A9 (1,3,5,7): sigma_max 0.0235, a_max 0.369, a_max/sigma_max 15.7, price at lambda 0.01: 4.25e+05 (raw variance 2.71e+04), at 0.03: 4.72e+04; directions below 1e6 shots at 0.03: [6, 6, 6]; seed spread of sigma_max 1.02; e_min 0.00019; sigma_max without noise cross block 0.0235
+B9 (0,2,4,6,8): sigma_max 3.87e-05, a_max 0.024, a_max/sigma_max 620, price at lambda 0.01: 2.59e+08 (raw variance 4.17e+05), at 0.03: 2.87e+07; directions below 1e6 shots at 0.03: [0, 0, 0]; seed spread of sigma_max 1.1; e_min 4.2e-06; sigma_max without noise cross block 3.87e-05
+C9 (0,1,7,8): sigma_max 2.34e-05, a_max 0.0121, a_max/sigma_max 519, price at lambda 0.01: 4.27e+08 (raw variance 8.24e+05), at 0.03: 4.75e+07; directions below 1e6 shots at 0.03: [0, 0, 0]; seed spread of sigma_max 1.04; e_min 3.7e-05; sigma_max without noise cross block 2.34e-05
+A11 (1,3,5,7,9): sigma_max 0.0221, a_max 0.369, a_max/sigma_max 16.7, price at lambda 0.01: 4.52e+05 (raw variance 2.71e+04), at 0.03: 5.02e+04; directions below 1e6 shots at 0.03: [6, 6, 6]; seed spread of sigma_max 1.02; e_min 8.4e-06; sigma_max without noise cross block 0.0221
+B11 (0,2,4,6,8,10): sigma_max 3.8e-05, a_max 0.024, a_max/sigma_max 632, price at lambda 0.01: 2.63e+08 (raw variance 4.17e+05), at 0.03: 2.93e+07; directions below 1e6 shots at 0.03: [0, 0, 0]; seed spread of sigma_max 1.08; e_min 3.3e-06; sigma_max without noise cross block 3.8e-05
+C11 (0,1,2,8,9,10): sigma_max 2.73e-07, a_max 0.0137, a_max/sigma_max 5.01e+04, price at lambda 0.01: 3.66e+10 (raw variance 7.31e+05), at 0.03: 4.07e+09; directions below 1e6 shots at 0.03: [0, 0]; seed spread of sigma_max 1.1; e_min 8.8e-07; sigma_max without noise cross block 2.73e-07
+TFIM-i (1,3,5): sigma_max 0.000403, a_max 0.000957, a_max/sigma_max 2.38, price at lambda 0.01: 2.48e+07 (raw variance 1.04e+07), at 0.03: 2.76e+06; directions below 1e6 shots at 0.03: [0, 0]; seed spread of sigma_max 1.03; e_min -9.8e-20; sigma_max without noise cross block 0.000403
+TFIM-e (0,2,4,6): sigma_max 0.000674, a_max 0.0124, a_max/sigma_max 18.4, price at lambda 0.01: 1.48e+07 (raw variance 8.07e+05), at 0.03: 1.65e+06; directions below 1e6 shots at 0.03: [0, 0]; seed spread of sigma_max 1.03; e_min -1.3e-19; sigma_max without noise cross block 0.000674
+RAND-i (1,3,5): sigma_max 0.0241, a_max 0.499, a_max/sigma_max 20.7, price at lambda 0.01: 4.15e+05 (raw variance 2e+04), at 0.03: 4.61e+04; directions below 1e6 shots at 0.03: [8, 8]; seed spread of sigma_max 1.11; e_min 0.00042; sigma_max without noise cross block 0.0241
+RAND-e (0,2,4,6): sigma_max 6.68e-05, a_max 0.028, a_max/sigma_max 420, price at lambda 0.01: 1.5e+08 (raw variance 3.57e+05), at 0.03: 1.66e+07; directions below 1e6 shots at 0.03: [0, 0]; seed spread of sigma_max 1.04; e_min 7.8e-05; sigma_max without noise cross block 6.68e-05
+CIRC-i (1,3,4,6): sigma_max 0.018, a_max 0.191, a_max/sigma_max 10.6, price at lambda 0.01: 5.57e+05 (raw variance 5.23e+04), at 0.03: 6.18e+04; directions below 1e6 shots at 0.03: [5, 5]; seed spread of sigma_max 1.05; e_min 0.00012; sigma_max without noise cross block 0.018
+CIRC-e (0,2,5,7): sigma_max 3.28e-09, a_max 0.0253, a_max/sigma_max 7.73e+06, price at lambda 0.01: 3.05e+12 (raw variance 3.95e+05), at 0.03: 3.39e+11; directions below 1e6 shots at 0.03: [0, 0]; seed spread of sigma_max 1; e_min 4.2e-05; sigma_max without noise cross block 3.28e-09
+
+## Trained readout (E4), 16000 training steps, 5 shot draws; main/trained_*.json
+N7 seed 1: informative cells 7 of 9; trained minus population gain from -0.0333 to -0.0073; largest deviation over tolerance 0.74; trained below population in 7 of 7; E4b trained gain at lambda 0.01, S <= 1e4: +0.0033 to +0.0123; zero-field deficit of the trained degree-2 capacity 1.0% to 2.7%
+N7 seed 2: informative cells 7 of 9; trained minus population gain from -0.0450 to -0.0177; largest deviation over tolerance 0.76; trained below population in 7 of 7; E4b trained gain at lambda 0.01, S <= 1e4: -0.0049 to +0.0115; zero-field deficit of the trained degree-2 capacity 2.3% to 3.6%
+N9 seed 0: informative cells 7 of 9; trained minus population gain from -0.0151 to +0.0218; largest deviation over tolerance 0.50; trained below population in 2 of 7; E4b trained gain at lambda 0.01, S <= 1e4: -0.0019 to +0.0165; zero-field deficit of the trained degree-2 capacity 2.3% to 4.4%
+N9 seed 1: informative cells 7 of 9; trained minus population gain from -0.0380 to -0.0023; largest deviation over tolerance 0.66; trained below population in 7 of 7; E4b trained gain at lambda 0.01, S <= 1e4: -0.0027 to +0.0135; zero-field deficit of the trained degree-2 capacity 0.6% to 3.2%
+
+## Bound stage, N = 9, seed 0, T = 1000 (code check K6 and descriptive ratios); ext/sld_*.json
+A9 K6 violations: {'total': 0, 'total_zero': 0, 'odd_block': 0, 'unlock_shared': 0, 'targets': 0}
+A9 rank of the mean state, smallest eigenvalue on its support: 160, 6.4e-09
+A9 finite-lambda chi_o^2 over its first-order value at lambda = 0.01, 0.03, 0.1: ['0.998', '0.991', '0.938']
+A9 varsigma (largest) and T2 at lambda = 0.01, 0.03, 0.1: [('0.00686', '2.3e-05'), ('0.0206', '0.00021'), ('0.0677', '0.0023')]
+A9 lambda 0.01 S 1e+02: U 0.000806, gain 0.000456, odd block alone 0.00557; n chi_o^2 0.204 (over U: 253; over odd block: 36.6); sector bound with p_o terms 0.155 (over odd block: 27.8); shared-shot bound (d) 0.208 (U over it: 0.0039); total 8.96, total bound truncated at p 30.89; largest C_y/h_n(F_y): degree 1 0.76, degree 2 0.14
+A9 lambda 0.01 S 1e+04: U 0.0606, gain 0.0604, odd block alone 0.449; n chi_o^2 20.4 (over U: 336; over odd block: 45.4); sector bound with p_o terms 6.68 (over odd block: 14.9); shared-shot bound (d) 20.4 (U over it: 0.003); total 17.42, total bound truncated at p 34.95; largest C_y/h_n(F_y): degree 1 0.86, degree 2 0.23
+A9 lambda 0.01 S 1e+06: U 2.68, gain 2.68, odd block alone 4.6; n chi_o^2 2.04e+03 (over U: 761; over odd block: 443); sector bound with p_o terms 15.7 (over odd block: 3.42); shared-shot bound (d) 2.04e+03 (U over it: 0.0013); total 21.66, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.89, degree 2 0.33
+A9 lambda 0.03 S 1e+02: U 0.00723, gain 0.00409, odd block alone 0.049; n chi_o^2 1.82 (over U: 253; over odd block: 37.3); sector bound with p_o terms 1.22 (over odd block: 24.8); shared-shot bound (d) 1.86 (U over it: 0.0039); total 8.96, total bound truncated at p 30.89; largest C_y/h_n(F_y): degree 1 0.76, degree 2 0.14
+A9 lambda 0.03 S 1e+04: U 0.485, gain 0.483, odd block alone 1.83; n chi_o^2 182 (over U: 376; over odd block: 99.6); sector bound with p_o terms 13.4 (over odd block: 7.33); shared-shot bound (d) 183 (U over it: 0.0027); total 17.85, total bound truncated at p 34.95; largest C_y/h_n(F_y): degree 1 0.87, degree 2 0.25
+A9 lambda 0.03 S 1e+06: U 6.46, gain 6.46, odd block alone 8.21; n chi_o^2 1.82e+04 (over U: 2.83e+03; over odd block: 2.22e+03); sector bound with p_o terms 16 (over odd block: 1.94); shared-shot bound (d) 1.83e+04 (U over it: 0.00035); total 25.43, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.90, degree 2 0.42
+A9 lambda 0.1 S 1e+02: U 0.0773, gain 0.043, odd block alone 0.436; n chi_o^2 19.5 (over U: 252; over odd block: 44.8); sector bound with p_o terms 6.5 (over odd block: 14.9); shared-shot bound (d) 19.9 (U over it: 0.0039); total 9.00, total bound truncated at p 30.86; largest C_y/h_n(F_y): degree 1 0.76, degree 2 0.14
+A9 lambda 0.1 S 1e+04: U 2.64, gain 2.61, odd block alone 4.55; n chi_o^2 1.95e+03 (over U: 739; over odd block: 428); sector bound with p_o terms 15.7 (over odd block: 3.45); shared-shot bound (d) 1.96e+03 (U over it: 0.0013); total 19.98, total bound truncated at p 34.95; largest C_y/h_n(F_y): degree 1 0.88, degree 2 0.32
+A9 lambda 0.1 S 1e+06: U 11.1, gain 11.1, odd block alone 12.2; n chi_o^2 1.95e+05 (over U: 1.76e+04; over odd block: 1.6e+04); sector bound with p_o terms 16 (over odd block: 1.31); shared-shot bound (d) 1.95e+05 (U over it: 5.7e-05); total 30.07, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.91, degree 2 0.52
+A9 n chi_o^2 over U, lambda <= 0.03: 253 to 2.83e+03
+A9 n chi_o^2 over odd-block capacity, all rows: 36.6 to 1.6e+04
+A9 largest U over bound (d), all rows: 0.0039
+A9 largest C_y/h_n(F_y) over rows: degree 1 0.91, degree 2 0.52
+B9 K6 violations: {'total': 0, 'total_zero': 0, 'odd_block': 0, 'unlock_shared': 0, 'targets': 0}
+B9 rank of the mean state, smallest eigenvalue on its support: 96, 2.8e-09
+B9 finite-lambda chi_o^2 over its first-order value at lambda = 0.01, 0.03, 0.1: ['0.836', '0.744', '0.619']
+B9 varsigma (largest) and T2 at lambda = 0.01, 0.03, 0.1: [('0.000537', '2.1e-07'), ('0.00161', '1.9e-06'), ('0.00536', '2.1e-05')]
+B9 lambda 0.01 S 1e+02: U 6.17e-06, gain -1.35e-05, odd block alone 0.00037; n chi_o^2 0.1 (over U: 1.62e+04; over odd block: 271); sector bound with p_o terms 0.0739 (over odd block: 200); shared-shot bound (d) 0.1 (U over it: 6.1e-05); total 6.65, total bound truncated at p 29.52; largest C_y/h_n(F_y): degree 1 0.70, degree 2 0.18
+B9 lambda 0.01 S 1e+04: U 0.000179, gain 0.00015, odd block alone 0.0364; n chi_o^2 10 (over U: 5.59e+04; over odd block: 275); sector bound with p_o terms 4.71 (over odd block: 130); shared-shot bound (d) 10 (U over it: 1.8e-05); total 13.89, total bound truncated at p 34.92; largest C_y/h_n(F_y): degree 1 0.84, degree 2 0.40
+B9 lambda 0.01 S 1e+06: U 0.0165, gain 0.0165, odd block alone 1.51; n chi_o^2 1e+03 (over U: 6.06e+04; over odd block: 664); sector bound with p_o terms 15.5 (over odd block: 10.3); shared-shot bound (d) 1e+03 (U over it: 1.6e-05); total 18.55, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.85, degree 2 0.43
+B9 lambda 0.03 S 1e+02: U 5.56e-05, gain -0.000122, odd block alone 0.00333; n chi_o^2 0.803 (over U: 1.44e+04; over odd block: 241); sector bound with p_o terms 0.586 (over odd block: 176); shared-shot bound (d) 0.805 (U over it: 6.9e-05); total 6.64, total bound truncated at p 29.52; largest C_y/h_n(F_y): degree 1 0.70, degree 2 0.18
+B9 lambda 0.03 S 1e+04: U 0.00161, gain 0.00135, odd block alone 0.288; n chi_o^2 80.3 (over U: 4.97e+04; over odd block: 279); sector bound with p_o terms 11.9 (over odd block: 41.4); shared-shot bound (d) 80.3 (U over it: 2e-05); total 13.89, total bound truncated at p 34.92; largest C_y/h_n(F_y): degree 1 0.84, degree 2 0.40
+B9 lambda 0.03 S 1e+06: U 0.146, gain 0.146, odd block alone 3.23; n chi_o^2 8.03e+03 (over U: 5.49e+04; over odd block: 2.48e+03); sector bound with p_o terms 15.9 (over odd block: 4.93); shared-shot bound (d) 8.03e+03 (U over it: 1.8e-05); total 18.68, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.85, degree 2 0.44
+B9 lambda 0.1 S 1e+02: U 0.000619, gain -0.00135, odd block alone 0.0363; n chi_o^2 7.44 (over U: 1.2e+04; over odd block: 205); sector bound with p_o terms 3.98 (over odd block: 110); shared-shot bound (d) 7.46 (U over it: 8.3e-05); total 6.64, total bound truncated at p 29.52; largest C_y/h_n(F_y): degree 1 0.70, degree 2 0.18
+B9 lambda 0.1 S 1e+04: U 0.0179, gain 0.0149, odd block alone 1.51; n chi_o^2 744 (over U: 4.16e+04; over odd block: 494); sector bound with p_o terms 15.4 (over odd block: 10.2); shared-shot bound (d) 744 (U over it: 2.4e-05); total 13.90, total bound truncated at p 34.92; largest C_y/h_n(F_y): degree 1 0.84, degree 2 0.40
+B9 lambda 0.1 S 1e+06: U 1.37, gain 1.37, odd block alone 5.92; n chi_o^2 7.44e+04 (over U: 5.42e+04; over odd block: 1.26e+04); sector bound with p_o terms 16 (over odd block: 2.7); shared-shot bound (d) 7.44e+04 (U over it: 1.8e-05); total 19.90, total bound truncated at p 35.00; largest C_y/h_n(F_y): degree 1 0.86, degree 2 0.47
+B9 n chi_o^2 over U, lambda <= 0.03: 1.44e+04 to 6.06e+04
+B9 n chi_o^2 over odd-block capacity, all rows: 205 to 1.26e+04
+B9 largest U over bound (d), all rows: 8.3e-05
+B9 largest C_y/h_n(F_y) over rows: degree 1 0.86, degree 2 0.47
+
+## Generality systems; ext/verdict_E5.json (ranks), ext/exact_*.json (double precision and 70 digits)
+TFIM-i E1a zero-field rank: 4 (predicted 15), failing 2 of 2
+TFIM-i rank at lambda 0.1 (descriptive): 6 (4N-1 = 27)
+TFIM-i H1 total: double: cells 66 failing 0 worst 0.0003075 | 70 digits: cells 66 failing 0 worst 0.0003075
+TFIM-i H1 d2: double: cells 60 failing 0 worst 0.0002846 skipped 6 | 70 digits: cells 60 failing 0 worst 0.0002846 skipped 6
+TFIM-i H2 total: double: cells 66 failing 0 worst 0.0003077 | 70 digits: cells 66 failing 0 worst 0.0003077
+TFIM-i H2 d2: double: cells 66 failing 0 worst 0.0002852 | 70 digits: cells 66 failing 0 worst 0.0002852
+TFIM-i P3: double: cells 6 failing 6 worst 1.572 | 70 digits: cells 6 failing 6 worst 1.572
+TFIM-i K8: double: cells 82 failing 0 smallest U 9.34e-07 | 70 digits: cells 82 failing 0 smallest U 9.34e-07
+TFIM-i H3 total (descriptive, double precision): cells 14 failing 0 worst 0.00329
+TFIM-i H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.002955
+TFIM-i P4 total (descriptive, double precision): cells 6 failing 0 worst 0.000611
+TFIM-i P4 d2 (descriptive, double precision): cells 6 failing 0 worst 0.0009929
+TFIM-i (P1 original, total) (descriptive, double precision): cells 36 failing 0 worst 0.01749
+TFIM-i code checks: K2 odd features 1.7e-15, noise cross 5.4e-16, K4 6.8e-14
+TFIM-e E1a zero-field rank: 4 (predicted 15), failing 2 of 2
+TFIM-e rank at lambda 0.1 (descriptive): 12 (4N-1 = 27)
+TFIM-e H1 total: double: cells 66 failing 0 worst 9.779e-05 | 70 digits: cells 66 failing 0 worst 9.779e-05
+TFIM-e H1 d2: double: cells 60 failing 0 worst 0.000218 skipped 6 | 70 digits: cells 60 failing 0 worst 0.000218 skipped 6
+TFIM-e H2 total: double: cells 66 failing 0 worst 9.686e-05 | 70 digits: cells 66 failing 0 worst 9.686e-05
+TFIM-e H2 d2: double: cells 66 failing 0 worst 0.0002181 | 70 digits: cells 66 failing 0 worst 0.0002181
+TFIM-e P3: double: cells 6 failing 0 worst 7.782 | 70 digits: cells 6 failing 0 worst 7.782
+TFIM-e K8: double: cells 82 failing 0 smallest U 3.43e-06 | 70 digits: cells 82 failing 0 smallest U 3.43e-06
+TFIM-e H3 total (descriptive, double precision): cells 14 failing 0 worst 0.00107
+TFIM-e H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.002327
+TFIM-e P4 total (descriptive, double precision): cells 6 failing 0 worst 0.0003716
+TFIM-e P4 d2 (descriptive, double precision): cells 6 failing 0 worst 0.01705
+TFIM-e (P1 original, total) (descriptive, double precision): cells 36 failing 0 worst 7.908e-05
+TFIM-e code checks: K2 odd features 1.1e-15, noise cross 6.1e-16, K4 9.2e-14
+RAND-i E1a zero-field rank: 15 (predicted 15), failing 0 of 2
+RAND-i rank at lambda 0.1 (descriptive): 27 (4N-1 = 27)
+RAND-i H1 total: double: cells 66 failing 0 worst 0.001461 | 70 digits: cells 66 failing 0 worst 0.001461
+RAND-i H1 d2: double: cells 66 failing 0 worst 0.002424 | 70 digits: cells 66 failing 0 worst 0.002424
+RAND-i H2 total: double: cells 66 failing 0 worst 0.00173 | 70 digits: cells 66 failing 0 worst 0.00173
+RAND-i H2 d2: double: cells 66 failing 0 worst 0.002742 | 70 digits: cells 66 failing 0 worst 0.002742
+RAND-i P3: double: cells 6 failing 0 worst 7.195 | 70 digits: cells 6 failing 0 worst 7.195
+RAND-i K8: double: cells 82 failing 0 smallest U 7.9e-05 | 70 digits: cells 82 failing 0 smallest U 7.9e-05
+RAND-i H3 total (descriptive, double precision): cells 14 failing 0 worst 0.01931
+RAND-i H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.03135
+RAND-i P4 total (descriptive, double precision): cells 6 failing 0 worst 0.001365
+RAND-i P4 d2 (descriptive, double precision): cells 6 failing 0 worst 0.0009586
+RAND-i (P1 original, total) (descriptive, double precision): cells 36 failing 0 worst 0.002046
+RAND-i code checks: K2 odd features 3.1e-15, noise cross 9.7e-16, K4 8.9e-14
+RAND-e E1a zero-field rank: 15 (predicted 15), failing 0 of 2
+RAND-e rank at lambda 0.1 (descriptive): 27 (4N-1 = 27)
+RAND-e H1 total: double: cells 66 failing 0 worst 9.394e-05 | 70 digits: cells 66 failing 0 worst 9.394e-05
+RAND-e H1 d2: double: cells 54 failing 0 worst 0.0002828 skipped 12 | 70 digits: cells 54 failing 0 worst 0.0002828 skipped 12
+RAND-e H2 total: double: cells 66 failing 0 worst 0.0005398 | 70 digits: cells 66 failing 0 worst 0.0005398
+RAND-e H2 d2: double: cells 66 failing 0 worst 0.0004574 | 70 digits: cells 66 failing 0 worst 0.0004574
+RAND-e P3: double: cells 6 failing 0 worst 124.9 | 70 digits: cells 6 failing 0 worst 124.9
+RAND-e K8: double: cells 82 failing 0 smallest U 6.13e-07 | 70 digits: cells 82 failing 0 smallest U 6.13e-07
+RAND-e H3 total (descriptive, double precision): cells 14 failing 0 worst 0.005553
+RAND-e H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.005101
+RAND-e P4 total (descriptive, double precision): cells 6 failing 0 worst 0.001085
+RAND-e P4 d2 (descriptive, double precision): cells 6 failing 0 worst 0.00117
+RAND-e (P1 original, total) (descriptive, double precision): cells 36 failing 0 worst 0.005034
+RAND-e code checks: K2 odd features 1.9e-15, noise cross 8.0e-16, K4 8.4e-14
+CIRC-i E1a zero-field rank: 16 (predicted 16), failing 0 of 2
+CIRC-i rank at lambda 0.1 (descriptive): 31 (4N-1 = 31)
+CIRC-i H1 total: double: cells 66 failing 0 worst 0.001 | 70 digits: cells 66 failing 0 worst 0.001
+CIRC-i H1 d2: double: cells 64 failing 0 worst 0.001192 skipped 2 | 70 digits: cells 64 failing 0 worst 0.001192 skipped 2
+CIRC-i H2 total: double: cells 66 failing 0 worst 0.001037 | 70 digits: cells 66 failing 0 worst 0.001037
+CIRC-i H2 d2: double: cells 66 failing 0 worst 0.001536 | 70 digits: cells 66 failing 0 worst 0.001536
+CIRC-i P3: double: cells 6 failing 0 worst 8.854 | 70 digits: cells 6 failing 0 worst 8.854
+CIRC-i K8: double: cells 82 failing 0 smallest U 5.55e-05 | 70 digits: cells 82 failing 0 smallest U 5.55e-05
+CIRC-i H3 total (descriptive, double precision): cells 14 failing 0 worst 0.009381
+CIRC-i H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.01725
+CIRC-i P4 total (descriptive, double precision): cells 6 failing 0 worst 0.002824
+CIRC-i P4 d2 (descriptive, double precision): cells 6 failing 0 worst 0.002464
+CIRC-i (P1 original, total) (descriptive, double precision): cells 36 failing 0 worst 0.00387
+CIRC-i code checks: K2 odd features 2.4e-15, noise cross 4.0e-16, K4 3.9e-14
+CIRC-e E1a zero-field rank: 16 (predicted 16), failing 0 of 2
+CIRC-e rank at lambda 0.1 (descriptive): 16 (4N-1 = 31)
+CIRC-e H1 total: double: cells 61 failing 11 worst 0.9922 skipped 5 | 70 digits: cells 60 failing 0 worst 0.0002966 skipped 6  [rounding-limited in double precision]
+CIRC-e H1 d2: double: cells 8 failing 0 worst 0.0001879 skipped 58 | 70 digits: cells 8 failing 0 worst 0.0001879 skipped 58
+CIRC-e H2 total: double: cells 66 failing 15 worst 7.819 | 70 digits: cells 66 failing 2 worst 0.02449  [rounding-limited in double precision]
+CIRC-e H2 d2: double: cells 66 failing 16 worst 1.638 | 70 digits: cells 66 failing 0 worst 0.0128  [rounding-limited in double precision]
+CIRC-e P3: double: cells 6 failing 0 worst 376.5 | 70 digits: cells 6 failing 0 worst 376.5
+CIRC-e K8: double: cells 82 failing 3 smallest U -7.51e-08 | 70 digits: cells 82 failing 0 smallest U 1.71e-11  [rounding-limited in double precision]
+CIRC-e H3 total (descriptive, double precision): cells 14 failing 1 worst 0.06987
+CIRC-e H3 d2 (descriptive, double precision): cells 14 failing 0 worst 0.02873
+CIRC-e P4 total (descriptive, double precision): cells 6 failing 6 worst 79.94
+CIRC-e P4 d2 (descriptive, double precision): cells 6 failing 6 worst 176.8
+CIRC-e (P1 original, total) (descriptive, double precision): cells 36 failing 36 worst 98.71
+CIRC-e code checks: K2 odd features 2.4e-15, noise cross 6.9e-16, K4 5.0e-14
+CIRC-e worst H2 total cells at 70 digits (error, seed, lambda, S, g, U): [('2.45%', 1, 0.003, 1111110000.0, '6.87e-12', '1.76e-11'), ('1.97%', 0, 0.003, 1111110000.0, '6.53e-12', '1.71e-11'), ('0.12%', 1, 0.03, 1000.0, '4.54e-06', '6.82e-05')]
+CIRC-e largest total U at 70 digits over all cells: 0.000757
+U(1) code check: largest change of zero-field Z, ZZ features under a shift; largest charge-1 residual of the response: 1.5e-14; 5.1e-07
+
+## Pilot (N = 5, 7); final/pilot_score.txt
+pilot H1 total: cells 264, failing 0, worst 0.001198 in N5 (1,3)
+pilot H2 total: cells 264, failing 0, worst 0.001177 in N5 (1,3)
+pilot H3 total: cells 56, failing 0, worst 0.01331 in N5 (1,3)
+pilot H4 total: cells 160, failing 0, worst 0.01116 in N5 (1,3)
+pilot P4 total: cells 24, failing 0, worst 0.002493 in N5 (0,2,4)
+pilot H1 d2: cells 240, failing 0, worst 0.003369 in N5 (1,3)
+pilot H2 d2: cells 264, failing 0, worst 0.00347 in N5 (1,3)
+pilot H3 d2: cells 56, failing 0, worst 0.03942 in N5 (1,3)
+pilot H4 d2: cells 160, failing 0, worst 0.01154 in N5 (1,3)
+pilot P4 d2: cells 24, failing 0, worst 0.002766 in N7 (0,2,4,6)
+pilot P3: cells 24, failing 0, worst 6.013 in N5 (1,3)
+pilot (P1 original, total): cells 144, failing 2, worst 0.07331 in N7 (0,2,4,6)
+pilot E1 rank(0): cells 16, failing 0, worst 15 in N7 (0,2,4,6)
+pilot E1 rank(0.1): cells 8, failing 0, worst 27 in N7 (0,2,4,6)
+carried over from the pilot report and the earlier checks, not recomputed here (raw files: pilot/, bound-stage fields: rerun of the current script):
+      gain negative in 66 pilot cells; error of the first-order formula at S = 1e4 for N = 7 (0,2,4,6): 8.79%, 8.79%, 8.80% at lambda 0.003, 0.01, 0.03, and 0.12% at S = 1e5;
+      first-order formula against U: 0.9% without and 0.12% with the noise cross block; Psi at lambda = 0.3: worst 12%;
+      n lambda^2 E||rho_o-dot||^2 over the gain at lambda = 0.01, S = 1e4: 137 and 216 (inner inputs, N = 5, 7), 2.5e4 to 5.4e4 (edge inputs), at least 62 in every cell with positive gain;
+      against the odd block alone: 18 to 325; C_y/h_n(F_y): 0.74 (degree-1 delay targets), 0.97 (current input) at S = 1e2, N = 5;
+      T2 for N = 5 (1,3), lambda = 0.03: 2.0e-4 with the constant 1/4 of the theorem (8e-4 with the older constant 1);
+      rank condition check and t_min = 1.2e-5, 1.0e-6; chi_o^2 below first order by 0.5%, 6.8% (lambda 0.03) and 5%, 22% (0.1) for the N = 5 layouts;
+      memoryless one-input map: rank 4, Schur eigenvalues below 5e-6, gain 1.3e-6 against 0.085 from the raw-variance law;
+      trained readout deficit 3 to 4.5% at zero field; degree-2 bias of about 1% at T = 4000 against T = 64000.
+
+## Exploratory addition 2: feature map; additions/results/fmap_verdict_tau3.json, fmap_verdict_tau1.json, posthoc_combination.json, check_*.json
+seeds, tau = 3 and tau = 1: 5, 3
+L: largest test R^2 of the X Z readout at lambda = 0: 8.6e-06 (single fit), 3.9e-04 (largest |mean| over S)
+regression full lambda 0.03: predicted S* none (anywhere: 5.31e+05), trained S* none CI ['none', 'none'], ratio none, raw-variance S* 7.07e+03, max |trained - predicted| for S >= 1e3: 0.0024, criterion True
+regression full lambda 0.1: predicted S* 4.78e+04 (anywhere: 4.78e+04), trained S* 3.62e+04 CI ['3.07e+04', '4.3e+04'], ratio 0.759, raw-variance S* 636, max |trained - predicted| for S >= 1e3: 0.0039, criterion True
+regression full lambda 0.3 (not scored): predicted S* 4.87e+03 (anywhere: 4.87e+03), trained S* 3.23e+03 CI ['2.69e+03', '4.44e+03'], ratio 0.662, raw-variance S* 70.7, max |trained - predicted| for S >= 1e3: 0.0054, criterion True
+regression full lambda 1.0 (not scored): predicted S* 0 (anywhere: 57.5), trained S* 0 CI ['0', '108'], ratio none, raw-variance S* 0, max |trained - predicted| for S >= 1e3: 0.0185, criterion None
+regression xz lambda 0.03: predicted S* 7.07e+03 (anywhere: 7.07e+03), trained S* 6.25e+03 CI ['5.98e+03', '6.42e+03'], ratio 0.884, raw-variance S* 7.07e+03, max |trained - predicted| for S >= 1e3: 0.0028, criterion True
+regression xz lambda 0.1: predicted S* 636 (anywhere: 636), trained S* 573 CI ['551', '597'], ratio 0.9, raw-variance S* 636, max |trained - predicted| for S >= 1e3: 0.0038, criterion True
+regression xz lambda 0.3 (not scored): predicted S* 0 (anywhere: 70.7), trained S* 0 CI ['0', '0'], ratio none, raw-variance S* 70.7, max |trained - predicted| for S >= 1e3: 0.0081, criterion None
+regression xz lambda 1.0 (not scored): predicted S* 0 (anywhere: 0), trained S* 0 CI ['0', '0'], ratio none, raw-variance S* 0, max |trained - predicted| for S >= 1e3: 0.0589, criterion None
+classification full lambda 0.03: predicted S* none (anywhere: none), trained S* none CI ['none', 'none'], ratio none, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0005, criterion None
+classification full lambda 0.1: predicted S* none (anywhere: none), trained S* none CI ['none', 'none'], ratio none, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0008, criterion None
+classification full lambda 0.3 (not scored): predicted S* none (anywhere: none), trained S* none CI ['none', 'none'], ratio none, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0011, criterion None
+classification full lambda 1.0 (not scored): predicted S* 2.53e+04 (anywhere: none), trained S* 2.86e+03 CI ['1.89e+03', '1.93e+04'], ratio 0.113, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0051, criterion False
+classification xz lambda 0.03: predicted S* 1.98e+04 (anywhere: none), trained S* 1.88e+04 CI ['1.58e+04', '2.33e+04'], ratio 0.949, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0010, criterion True
+classification xz lambda 0.1: predicted S* 1.74e+03 (anywhere: none), trained S* 1.71e+03 CI ['1.41e+03', '2e+03'], ratio 0.984, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0016, criterion True
+classification xz lambda 0.3 (not scored): predicted S* 191 (anywhere: none), trained S* 170 CI ['156', '183'], ratio 0.89, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0044, criterion None
+classification xz lambda 1.0 (not scored): predicted S* 0 (anywhere: none), trained S* 0 CI ['0', '0'], ratio none, raw-variance S* none, max |trained - predicted| for S >= 1e3: 0.0435, criterion None
+H2 worst |trained gain - Phi|, S >= 1e3, scored cells: 0.0039
+H3 raw-variance threshold too early by: ['75.1 (lambda 0.03)', '75.1 (lambda 0.1)', '69.0 (lambda 0.3)']
+H4 worst accuracy error: 0.0015
+criteria tau = 3: L, H1, H2, H4: [True, True, True, True]
+criteria tau = 1: L, H1, H2, H4: [True, True, True, True]
+tau = 1: largest trained regression gain, readout full, any lambda and S: 0.0026
+W: comparisons, met: 28, 0
+W r2 full: best field minus best alternative, by copies: [('3e+02', '-0.0536', 'ext', 1.0), ('9e+02', '-0.0590', 'ext', 1.0), ('3e+03', '-0.0509', 'ext', 1.0), ('9e+03', '-0.0393', 'ext', 1.0), ('3e+04', '-0.0242', 'ext', 1.0), ('9e+04', '-0.0076', 'ext', 1.0), ('3e+05', '+0.0064', 'ext', 1.0)]
+W r2 full: best field minus same readout without field: +0.053 to +0.121
+W r2 xz: best field minus best alternative, by copies: [('2e+02', '-0.1592', 'full_at_xz_copies', 1.0), ('6e+02', '-0.1637', 'full_at_xz_copies', 1.0), ('2e+03', '-0.1638', 'full_at_xz_copies', 1.0), ('6e+03', '-0.1407', 'full_at_xz_copies', 1.0), ('2e+04', '-0.1064', 'full_at_xz_copies', 1.0), ('6e+04', '-0.0889', 'full_at_xz_copies', 1.0), ('2e+05', '-0.0818', 'full_at_xz_copies', 1.0)]
+W r2 xz: best field minus same readout without field: +0.250 to +0.593
+W acc full: best field minus best alternative, by copies: [('3e+02', '-0.0063', 'ext', 1.0), ('9e+02', '-0.0069', 'ext', 1.0), ('3e+03', '-0.0020', 'ext', 1.0), ('9e+03', '+0.0027', 'ext', 1.0), ('3e+04', '+0.0042', 'ext', 1.0), ('9e+04', '+0.0054', 'ext', 1.0), ('3e+05', '+0.0047', 'asym', 1.0)]
+W acc full: best field minus same readout without field: +0.010 to +0.022
+W acc xz: best field minus best alternative, by copies: [('2e+02', '-0.1067', 'full_at_xz_copies', 1.0), ('6e+02', '-0.1115', 'full_at_xz_copies', 1.0), ('2e+03', '-0.1036', 'full_at_xz_copies', 1.0), ('6e+03', '-0.0865', 'full_at_xz_copies', 1.0), ('2e+04', '-0.0667', 'full_at_xz_copies', 1.0), ('6e+04', '-0.0558', 'full_at_xz_copies', 1.0), ('2e+05', '-0.0520', 'full_at_xz_copies', 1.0)]
+W acc xz: best field minus same readout without field: +0.063 to +0.180
+W largest advantage of symmetry breaking: R^2 +0.0064, accuracy +0.0054
+worth table: best lambda in every column: [1.0]
+worth table No field: ['0.443', '0.610', '0.668', '0.675']
+worth table Best field ($\lambda=1$): ['0.496', '0.686', '0.757', '0.796']
+worth table No field, asymmetric encoding: ['0.403', '0.630', '0.742', '0.764']
+worth table No field, $XX$, $YY$ added: ['0.550', '0.737', '0.782', '0.790']
+classical ridge on polynomials of the data: R^2, accuracy: {'degree1': (-0.0, 0.702), 'degree2': (0.746, 0.964), 'degree3': (0.746, 0.946), 'degree5': (0.994, 0.972)}
+post hoc, population: field lambda = 0.03 added on top of the XX, YY readout, S = 1e2 .. 1e6: ['-0.000', '-0.000', '+0.000', '+0.000', '+0.005']
+post hoc, population: field lambda = 0.1 added on top of the XX, YY readout, S = 1e2 .. 1e6: ['-0.000', '-0.000', '+0.000', '+0.005', '+0.037']
+post hoc, population: field lambda = 0.3 added on top of the XX, YY readout, S = 1e2 .. 1e6: ['-0.003', '-0.000', '+0.003', '+0.032', '+0.089']
+post hoc, population: field lambda = 1.0 added on top of the XX, YY readout, S = 1e2 .. 1e6: ['-0.016', '-0.008', '+0.005', '+0.037', '+0.053']
+code checks of the feature map: {'features_vs_density_matrix': '1.6e-15', 'features_vs_reservoir_code': '5.0e-15', 'noise_vs_reservoir_code': '1.1e-15', 'sampled_covariance_max_abs_error': '6.6e-03', 'readout_variance': '0.0e+00', 'trivial_action_mirror_defect': '4.9e-17', 'RP_covariance_defect_at_lam': '7.1e-17', 'reversal_action_covariance_defect': '8.3e-17', 'odd_feature_rms_lam0_orbit': '1.2e-16', 'even_feature_std_lam0_orbit': '3.4e-01', 'odd_feature_rms_lam0_one_feature_per_site': '2.2e-01', 'even_feature_std_lam0_one_feature_per_site': '2.7e-01'}
+first-order predictor against directly evaluated U, lambda <= 0.03 (largest absolute difference): 4.3e-05
+exact capacity on the inputs of each seed against the trained gain (largest absolute difference): 0.0011
+largest eigenvalue of Sigma, readout full, tau = 1 and tau = 3: ['0.0002', '0.01']
+
+## Exploratory additions 1 and 3: layouts and optimal odd observables; additions/results/summary_layouts_odd.json, check_odd.json
+Spearman correlation of a_max and sigma_max over admitted layouts: {'N5_sigma_max': (0.54, 6), 'N5_sigma_max_S1e4': (0.54, 6), 'N7_sigma_max': (0.79, 10), 'N7_sigma_max_S1e4': (0.67, 10)}
+layouts not admitted: [(5, [2], '1.2e+00'), (7, [3], '1.0e+00'), (7, [0, 6], '5.2e-05'), (7, [1, 5], '2.4e-08'), (7, [2, 4], '3.4e-08'), (7, [2, 3, 4], '1.3e-07')]
+field sites not driven: layouts, price of the cheapest direction at lambda = 0.01: 5, 2.45e+05 to 3.42e+05
+field sites driven (without the two extreme kinds): layouts, price: 7, 3.54e+07 to 2.96e+08
+extreme layouts (all sites, or all but the centre): price: [(5, [0, 1, 3, 4], '1.25e+08'), (5, [0, 1, 2, 3, 4], '3.26e+11'), (7, [0, 1, 2, 4, 5, 6], '2.08e+10'), (7, [0, 1, 2, 3, 4, 5, 6], '3.4e+11')]
+a_max / sigma_max, first group: 11 to 15.3
+a_max / sigma_max, second group: 45.8 to 642
+a_max / sigma_max, extreme layouts: ['154', '5.34e+05', '2.88e+04', '5.24e+05']
+price ratio between the groups (sigma): 103 to 1.21e+03
+price ratio between the groups (raw variance): 14.7 to 37
+directions below 1e6 shots at lambda = 0.03: first group, second group and extreme: [[6], [0]]
+seed ratio of sigma_max, admitted layouts (largest): 1.1
+formula against directly computed U at lambda = 0.01, admitted layouts without full driving (largest relative error): 8.7e-05; full driving: 0.081
+criterion of addition 3: {'passed': False, 'cells': 14, 'targets_below_half': 13, 'targets': 453, 'smallest': 0.3554236360438447}
+inputs [1, 3]: median capacity over bound for n s_1 <= 1, optimal odd observable: 0.81 to 0.85
+inputs [1, 3]: same, X Y Z ZZ readout: 0.0305 to 0.0335
+inputs [1, 3], n = 3e3, lambda = 0.01 (two folds): U of one residual odd observable with n/2 copies over U of the Pauli readout: ['2.12', '2.19']
+inputs [1, 3]: n chi_o^2 over U of the Pauli readout; factor from overlap; factor from one observable; remainder: [('126', '3.61', '8.05', '4.33'), ('134', '3.72', '8.04', '4.48')]
+inputs [1, 3]: median U of 200 random product bases over U of the Pauli bases: ['1.21', '1.22']
+inputs [1, 3], lambda = 0.01: total capacity, Pauli readout and with one residual odd observable on half of the copies, by n: [('3e+02', '7.84', '6.66'), ('3e+03', '10.17', '9.71'), ('3e+04', '10.96', '10.92'), ('3e+05', '11.66', '11.61'), ('3e+06', '13.95', '11.94')]
+inputs [1, 3], lambda = 0.03: total capacity, Pauli readout and with one residual odd observable on half of the copies, by n: [('3e+02', '7.85', '6.67'), ('3e+03', '10.24', '9.83'), ('3e+04', '11.49', '11.38'), ('3e+05', '13.79', '11.91'), ('3e+06', '16.87', '11.99')]
+inputs [0, 2, 4]: median capacity over bound for n s_1 <= 1, optimal odd observable: 0.68 to 0.95
+inputs [0, 2, 4]: same, X Y Z ZZ readout: 0.0013 to 0.0032
+inputs [0, 2, 4], n = 3e3, lambda = 0.01 (two folds): U of one residual odd observable with n/2 copies over U of the Pauli readout: ['1.46e+03', '1.48e+03']
+inputs [0, 2, 4]: n chi_o^2 over U of the Pauli readout; factor from overlap; factor from one observable; remainder: [('1.95e+04', '2.44', '2.67', '2.99e+03'), ('2.02e+04', '2.44', '2.72', '3.04e+03')]
+inputs [0, 2, 4]: median U of 200 random product bases over U of the Pauli bases: ['3.05', '3.17']
+inputs [0, 2, 4], lambda = 0.01: total capacity, Pauli readout and with one residual odd observable on half of the copies, by n: [('3e+02', '5.83', '5.11'), ('3e+03', '8.11', '7.47'), ('3e+04', '9.76', '9.65'), ('3e+05', '10.64', '11.21'), ('3e+06', '10.97', '11.88')]
+inputs [0, 2, 4], lambda = 0.03: total capacity, Pauli readout and with one residual odd observable on half of the copies, by n: [('3e+02', '5.83', '5.14'), ('3e+03', '8.11', '7.66'), ('3e+04', '9.76', '10.12'), ('3e+05', '10.65', '11.38'), ('3e+06', '11.13', '11.90')]
+largest optimal-observable capacity over the bound evaluated on the same data: 0.994
+code checks of addition 3: {'states_vs_density_matrix': '5.72e-15', 'odd_space_dimension': '480', 'F_metric_vs_direct_relative': '2.44e-12', 'duality': '2.89e-14', 'shot_variance_vs_eigenbasis': '3.71e-13', 'sampled_variance_ratio': '0.998', 'one_copy_capacity_over_F': '1', 'product_features': '5.45e-13', 'product_noise': '3.61e-13'}
+
+== audit findings quoted in the paper (carried over from the audit report, not recomputed) ==
+  CIRC (0,2,5,7) H2 total: 256-bit predictor error in the two failing cells 5.3e-6, 5.1e-6; no failing cell in 66
+  CIRC (0,2,5,7) H1 total: 60 of 66 cells scored (skip U <= 1e-9 in score.py); by the registration text 1 more cell fails, 1.10 %
+  cells with lambda = 0.003 = difference step: 39 of 99 per system, 26 of 66 in generality systems; effective 60 and 40
+  worst H1/H2 error at lambda = 0.003: 3e-7 to 7e-5; at lambda = 0.03: 2e-4 to 3.6e-3
+  E4a replication (N = 7, sequence 1, other shot draws): 0.89 of tolerance at lambda = 0.01, S = 1e5
+  E4b population gains 0.0016 to 0.017
+  C11 not admitted: P4 total 5 of 6 worst 75 %, degree 2 4 of 6 worst 69 %; C9 passes every row
+  additions: trained thresholds early by 10 to 24 % in scored cells; bootstrap resamples 5 seeds
+  registration/run margins 44 s and 3 s (local clock)
+  TFIM zero-field rank 4

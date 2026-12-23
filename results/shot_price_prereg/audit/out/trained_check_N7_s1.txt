@@ -1,0 +1,14 @@
+done 0.0
+done 0.01
+done 0.1
+done 0.3
+lam 0.01  S 1000    pop gain stored 0.001678 mine 0.001678 | trained gain stored 0.0033 mine 0.0078 +- 0.0176 | dev/tol stored 0.05 mine 0.21 
+lam 0.01  S 10000   pop gain stored 0.016845 mine 0.016845 | trained gain stored 0.0123 mine 0.0102 +- 0.0033 | dev/tol stored 0.15 mine 0.22 
+lam 0.01  S 100000  pop gain stored 0.147004 mine 0.147004 | trained gain stored 0.1247 mine 0.1202 +- 0.0041 | dev/tol stored 0.74 mine 0.89 informative
+lam 0.1   S 1000    pop gain stored 0.139838 mine 0.139838 | trained gain stored 0.1325 mine 0.1318 +- 0.0093 | dev/tol stored 0.24 mine 0.27 informative
+lam 0.1   S 10000   pop gain stored 0.669410 mine 0.669410 | trained gain stored 0.6367 mine 0.6336 +- 0.0106 | dev/tol stored 0.33 mine 0.36 informative
+lam 0.1   S 100000  pop gain stored 1.326627 mine 1.326627 | trained gain stored 1.2934 mine 1.3012 +- 0.0081 | dev/tol stored 0.17 mine 0.13 informative
+lam 0.3   S 1000    pop gain stored 0.527441 mine 0.527441 | trained gain stored 0.5058 mine 0.5167 +- 0.0076 | dev/tol stored 0.27 mine 0.14 informative
+lam 0.3   S 10000   pop gain stored 1.181118 mine 1.181118 | trained gain stored 1.1618 mine 1.1614 +- 0.0105 | dev/tol stored 0.11 mine 0.11 informative
+lam 0.3   S 100000  pop gain stored 1.648605 mine 1.648605 | trained gain stored 1.6248 mine 1.6239 +- 0.0052 | dev/tol stored 0.10 mine 0.10 informative
+{'seed': 1, 'informative': 7, 'failing': np.int64(0), 'worst': np.float64(0.8939062346749067), 'forbidden': 0, 'max_pop_difference': 7.556177905598815e-13}

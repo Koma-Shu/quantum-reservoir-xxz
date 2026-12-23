@@ -1,0 +1,54 @@
+A. N = 8, inputs (0,2,5,7): registered step h = 0.003, cells with S >= 100, lambda <= 0.03
+  exact 256 bit, predictor = stored double values of the study
+     H1 total, all cells: {"n": 66, "fail": 1, "worst": 0.01099653920307414}
+     H1 total, cells with U > 1e-9 only: {"n": 60, "fail": 0, "worst": 0.0002965714483846346}
+     H2 total: {"n": 66, "fail": 2, "worst": 0.024494480762738143}
+  exact 256 bit, predictor = independent double implementation (Schur complement, unwhitened)
+     H1 total, all cells: {"n": 66, "fail": 2.0, "worst": 0.027418446873246866}
+     H1 total, cells with U > 1e-9 only: {"n": 60, "fail": 0.0, "worst": 0.0009580467559011354}
+     H2 total: {"n": 66, "fail": 2.0, "worst": 0.07018684285983565}
+  exact 256 bit, predictor 256 bit
+     H1 total, all cells: {"n": 66, "fail": 0, "worst": 0.00021723291149352815}
+     H1 total, cells with U > 1e-9 only: {"n": 60, "fail": 0, "worst": 0.00021723291149352815}
+     H2 total: {"n": 66, "fail": 0, "worst": 0.0011545957020128944}
+
+  cells with H1 or H2 error above 0.5% for the stored double predictor:
+   seed lam    S          U          | stored double: H1 err, H2 err | 2nd double impl.: H1, H2 | 256 bit: H1, H2
+   0    0.003  1.111e+09  1.7107e-11 | 6.319e-03 1.967e-02 | 1.047e-02 2.743e-02 | 2.998e-06 5.286e-06
+   1    0.003  1.111e+09  1.7578e-11 | 1.100e-02 2.449e-02 | 2.742e-02 7.019e-02 | 2.970e-06 5.134e-06
+
+  growth of the double-precision error with S at lambda = 0.003, seed 1 (H2 error; stored double | 256 bit):
+   S 100        1.617e-05 | 1.617e-05
+   S 1000       2.128e-05 | 2.128e-05
+   S 1e+04      6.862e-06 | 6.862e-06
+   S 1e+05      5.212e-06 | 5.213e-06
+   S 1e+06      5.112e-06 | 5.139e-06
+   S 1e+07      4.964e-06 | 5.135e-06
+   S 1e+08      1.170e-04 | 5.134e-06
+   S 1.111e+04  6.666e-06 | 6.666e-06
+   S 1.111e+05  5.202e-06 | 5.202e-06
+   S 1.111e+06  5.147e-06 | 5.138e-06
+   S 1.111e+07  4.282e-06 | 5.135e-06
+   S 1.111e+08  3.558e-05 | 5.134e-06
+   S 1.111e+09  2.449e-02 | 5.134e-06
+
+B. Dependence on the derivative step h (256-bit predictor and exact side)
+  N = 8, seed 1, -h taken as the mirror image of +h (check at h = 0.003: identical to the cached -h run to the digits shown)
+   h 0.003  lambda 0.003  worst H1 2.970e-06  worst H2 2.128e-05   at largest S = 1.111e+09: H1 2.970e-06 H2 5.134e-06
+   h 0.01   lambda 0.003  worst H1 1.142e-05  worst H2 1.365e-04   at largest S = 1.111e+09: H1 1.142e-05 H2 2.547e-05
+   h 0.01   lambda 0.01   worst H1 3.300e-05  worst H2 2.365e-04   at largest S = 1e+08: H1 3.300e-05 H2 5.705e-05
+   h 0.01   lambda 0.03   worst H1 2.227e-04  worst H2 1.254e-03   at largest S = 1e+08: H1 2.227e-04 H2 3.347e-04
+   h 0.03   lambda 0.003  worst H1 8.730e-05  worst H2 1.195e-03   at largest S = 1.111e+09: H1 8.572e-05 H2 2.042e-04
+   h 0.03   lambda 0.01   worst H1 1.073e-04  worst H2 1.238e-03   at largest S = 1e+08: H1 1.073e-04 H2 2.358e-04
+   h 0.03   lambda 0.03   worst H1 2.969e-04  worst H2 2.130e-03   at largest S = 1e+08: H1 2.969e-04 H2 5.135e-04
+   mirror check, largest relative difference of Psi: 1.5106085423136957e-08
+  N = 6 debug size, inputs (0,2,3,5), seed 0, independent simulation, three steps
+   h 0.001  lambda 0.003  256 bit: worst H1 2.674e-06 worst H2 2.192e-05 | double predictor against 256-bit exact: worst H1 3.479e-03 worst H2 7.126e-03   smallest U 8.29e-11
+   h 0.001  lambda 0.01   256 bit: worst H1 2.885e-05 worst H2 2.337e-04 | double predictor against 256-bit exact: worst H1 2.885e-05 worst H2 2.337e-04   smallest U 1.02e-08
+   h 0.001  lambda 0.03   256 bit: worst H1 2.590e-04 worst H2 2.095e-03 | double predictor against 256-bit exact: worst H1 2.590e-04 worst H2 2.095e-03   smallest U 9.19e-08
+   h 0.003  lambda 0.003  256 bit: worst H1 3.356e-06 worst H2 2.911e-05 | double predictor against 256-bit exact: worst H1 9.063e-03 worst H2 1.882e-02   smallest U 8.29e-11
+   h 0.003  lambda 0.01   256 bit: worst H1 2.953e-05 worst H2 2.409e-04 | double predictor against 256-bit exact: worst H1 2.183e-04 worst H2 4.779e-04   smallest U 1.02e-08
+   h 0.003  lambda 0.03   256 bit: worst H1 2.596e-04 worst H2 2.103e-03 | double predictor against 256-bit exact: worst H1 2.596e-04 worst H2 2.103e-03   smallest U 9.19e-08
+   h 0.01   lambda 0.003  256 bit: worst H1 1.112e-05 worst H2 1.117e-04 | double predictor against 256-bit exact: worst H1 9.695e-03 worst H2 2.015e-02   smallest U 8.29e-11
+   h 0.01   lambda 0.01   256 bit: worst H1 3.729e-05 worst H2 3.235e-04 | double predictor against 256-bit exact: worst H1 8.333e-05 worst H2 3.235e-04   smallest U 1.02e-08
+   h 0.01   lambda 0.03   256 bit: worst H1 2.674e-04 worst H2 2.185e-03 | double predictor against 256-bit exact: worst H1 2.967e-04 worst H2 2.185e-03   smallest U 9.19e-08

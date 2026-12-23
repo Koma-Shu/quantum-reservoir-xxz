@@ -1,0 +1,35 @@
+{
+ "system": "brickwork N=8 inputs 0-2-5-7 seed 0 lambda 0.003",
+ "steps": 4000,
+ "seconds": 55.5,
+ "max_abs_feature_difference": 7.244205235679146e-15,
+ "feature_rms": 0.2550868894431302,
+ "max_abs_covariance_difference": 3.219646771412954e-15,
+ "covariance_scale": 0.9962084868452352,
+ "sampling": {
+  "shots_per_setting_per_history": 400,
+  "histories": 4000,
+  "entries": 353,
+  "max_abs_difference": 0.0019195243576185794,
+  "rms_z": 0.8653875612861442,
+  "max_abs_z": 2.333810106737244,
+  "cached_cross_setting_block_max": 0.0,
+  "z_block_diag_ratio_estimator_variance_over_V": [
+   0.999,
+   1.04,
+   1.007,
+   0.991,
+   1.017,
+   1.012,
+   1.0,
+   0.99,
+   0.999,
+   0.993,
+   1.032,
+   1.02,
+   0.985,
+   0.994,
+   0.972
+  ]
+ }
+}

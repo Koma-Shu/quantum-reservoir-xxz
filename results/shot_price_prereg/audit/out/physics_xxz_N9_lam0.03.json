@@ -1,0 +1,37 @@
+{
+ "system": "xxz N=9 inputs 1-3-5-7 seed 0 lambda 0.03",
+ "steps": 4000,
+ "seconds": 333.2,
+ "max_abs_feature_difference": 8.076872504148014e-15,
+ "feature_rms": 0.4137890163261632,
+ "max_abs_covariance_difference": 1.5543122344752192e-15,
+ "covariance_scale": 0.9874716976256313,
+ "sampling": {
+  "shots_per_setting_per_history": 400,
+  "histories": 4000,
+  "entries": 451,
+  "max_abs_difference": 0.0023230966123009983,
+  "rms_z": 0.8584372113079868,
+  "max_abs_z": 3.0204833742303943,
+  "cached_cross_setting_block_max": 0.0,
+  "z_block_diag_ratio_estimator_variance_over_V": [
+   1.006,
+   0.992,
+   0.978,
+   1.027,
+   0.983,
+   1.015,
+   1.025,
+   1.041,
+   1.025,
+   1.014,
+   1.006,
+   1.024,
+   1.014,
+   0.975,
+   0.978,
+   0.992,
+   0.97
+  ]
+ }
+}

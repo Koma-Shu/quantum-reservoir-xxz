@@ -1,0 +1,28 @@
+N9 (1, 3, 5, 7) max |F(h) - F0 - h F1 - h^2 F2/2| = 5.6e-17
+   lambda 0.003  d2    cells  39  worst H1 2.05e-05  worst H2 2.06e-05
+   lambda 0.003  total cells  39  worst H1 3.72e-05  worst H2 7.16e-05
+   lambda 0.01   d2    cells  21  worst H1 2.91e-04  worst H2 3.49e-04
+   lambda 0.01   total cells  21  worst H1 8.93e-05  worst H2 6.32e-05
+   lambda 0.03   d2    cells  39  worst H1 2.96e-03  worst H2 3.58e-03
+   lambda 0.03   total cells  39  worst H1 1.13e-03  worst H2 1.14e-03
+N9 (0, 2, 4, 6, 8) max |F(h) - F0 - h F1 - h^2 F2/2| = 5.6e-17
+   lambda 0.003  d2    cells  39  worst H1 4.18e-07  worst H2 9.23e-06
+   lambda 0.003  total cells  39  worst H1 2.98e-06  worst H2 1.25e-05
+   lambda 0.01   d2    cells  21  worst H1 4.61e-06  worst H2 1.09e-04
+   lambda 0.01   total cells  21  worst H1 2.54e-05  worst H2 7.74e-05
+   lambda 0.03   d2    cells  39  worst H1 4.09e-04  worst H2 9.87e-04
+   lambda 0.03   total cells  39  worst H1 2.23e-04  worst H2 1.08e-03
+N11 (1, 3, 5, 7, 9) max |F(h) - F0 - h F1 - h^2 F2/2| = 5.6e-17
+   lambda 0.003  d2    cells  39  worst H1 2.07e-05  worst H2 2.09e-05
+   lambda 0.003  total cells  39  worst H1 3.74e-05  worst H2 7.33e-05
+   lambda 0.01   d2    cells  21  worst H1 2.84e-04  worst H2 3.47e-04
+   lambda 0.01   total cells  21  worst H1 8.70e-05  worst H2 6.09e-05
+   lambda 0.03   d2    cells  39  worst H1 2.89e-03  worst H2 3.56e-03
+   lambda 0.03   total cells  39  worst H1 1.11e-03  worst H2 1.11e-03
+N11 (0, 2, 4, 6, 8, 10) max |F(h) - F0 - h F1 - h^2 F2/2| = 5.6e-17
+   lambda 0.003  d2    cells  39  worst H1 3.36e-07  worst H2 1.23e-05
+   lambda 0.003  total cells  39  worst H1 3.13e-06  worst H2 9.59e-06
+   lambda 0.01   d2    cells  21  worst H1 4.72e-06  worst H2 1.47e-04
+   lambda 0.01   total cells  21  worst H1 2.69e-05  worst H2 6.37e-05
+   lambda 0.03   d2    cells  39  worst H1 4.49e-04  worst H2 1.33e-03
+   lambda 0.03   total cells  39  worst H1 2.36e-04  worst H2 7.48e-04

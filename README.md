@@ -31,6 +31,16 @@ Heisenberg XXZ スピン鎖の中央 1 サイトに磁場欠陥 λ を加える�
 
 上: 入力サイト 0, 2, …, 10 (欠陥の両隣が入力) での記憶容量と次数 2 の IPC。下: 鏡映対称でない 2 つの入力配置で欠陥を中央と端に置いた対照実験 (可積分点からの差、`results/stage_a/asym_*`)。
 
+## 対称性の破れと測定回数 (2026 年 12 月)
+
+対称性を弱く (強さ λ) 破った効果が、1 設定あたり何回の測定 S で見え始めるかを、ゼロ磁場のデータと 1 次の応答だけから予測する研究です。
+
+- 事前登録した N = 9、11 の XXZ 鎖で、新しく使えるようになる特徴量の寄与を最大誤差 0.30% で予測できました (λ ≤ 0.03、S ≥ 100)。
+- 不合格の項目もあります。Sλ² が等しければ増分も等しいという予測 (N = 11、2 次、4.3%)、イジング鎖での階数など。
+- 探索的な学習課題では、対称性を破ることは追加の測定回数に見合いませんでした。
+
+結果と判定: [results/shot_price_prereg](results/shot_price_prereg/README.md)、学習課題: [results/shot_price_additions](results/shot_price_additions/RESULTS.md)、再現手順: [REPRODUCE.md](results/shot_price_prereg/REPRODUCE.md)
+
 ## 構成
 
 ```

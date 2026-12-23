@@ -1,0 +1,7 @@
+{
+ "system": "xxz N=9 inputs 0-1-7-8 seed 0 lambda 0.0",
+ "steps": 600,
+ "seconds": 59.3,
+ "max_abs_feature_difference": 9.575673587391975e-15,
+ "feature_rms": 0.36002765047831686
+}

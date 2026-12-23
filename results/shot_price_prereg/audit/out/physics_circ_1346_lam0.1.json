@@ -1,0 +1,9 @@
+{
+ "system": "brickwork N=8 inputs 1-3-4-6 seed 1 lambda 0.1",
+ "steps": 4000,
+ "seconds": 49.5,
+ "max_abs_feature_difference": 4.496403249731884e-15,
+ "feature_rms": 0.25899174177173806,
+ "max_abs_covariance_difference": 1.887379141862766e-15,
+ "covariance_scale": 0.9903547910432353
+}

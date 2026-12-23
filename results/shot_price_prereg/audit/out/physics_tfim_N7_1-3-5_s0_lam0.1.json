@@ -1,0 +1,33 @@
+{
+ "system": "tfim N=7 inputs 1-3-5 seed 0 lambda 0.1",
+ "steps": 4000,
+ "seconds": 7.8,
+ "max_abs_feature_difference": 2.968111867396317e-15,
+ "feature_rms": 0.15961209224027584,
+ "max_abs_covariance_difference": 1.384309333829492e-15,
+ "covariance_scale": 1.0,
+ "sampling": {
+  "shots_per_setting_per_history": 400,
+  "histories": 4000,
+  "entries": 267,
+  "max_abs_difference": 0.0016579197994985501,
+  "rms_z": 0.8533203655681144,
+  "max_abs_z": 2.9744661565932957,
+  "cached_cross_setting_block_max": 0.0,
+  "z_block_diag_ratio_estimator_variance_over_V": [
+   1.024,
+   0.986,
+   1.033,
+   0.957,
+   1.012,
+   1.026,
+   0.994,
+   1.024,
+   1.006,
+   0.983,
+   0.993,
+   1.018,
+   0.99
+  ]
+ }
+}

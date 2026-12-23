@@ -19,6 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 plot = ["matplotlib>=3.7", "pandas>=2.0"]
 dev = ["pytest>=7", "matplotlib>=3.7", "pandas>=2.0"]
+audit = ["gmpy2>=2.1"]  # results/shot_price_prereg/audit/circuit_mp.py
 
 [tool.setuptools.packages.find]
 where = ["src"]

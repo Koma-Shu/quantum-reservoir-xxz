@@ -1,0 +1,105 @@
+## 9:1-3-5-7:0,1,2: rows(stored, unique): {'0opposite': (65, 54), '0single': (130, 108), '1opposite': (65, 54), '1single': (130, 108), '2opposite': (65, 54), '2single': (130, 108)}
+  max |mine-stored| (abs, rel): {'total.g': ('8.3e-08', '7.2e-09'), 'total.U': ('5.9e-08', '5.1e-09'), 'total.Phi': ('8.3e-12', '8.0e-13'), 'total.Psi': ('9.8e-12', '8.7e-13'), 'total.Phi0': ('1.5e-13', '2.1e-14'), 'total.naive': ('5.3e-13', '3.5e-14'), 'total.C0': ('4.8e-08', '2.5e-09'), 'd2.g': ('4.4e-10', '7.0e-10'), 'd2.Psi': ('6.8e-14', '4.8e-14'), 'd2.Phi0': ('6.9e-15', '3.5e-15'), 'd2.C0': ('3.9e-10', '1.7e-10')}
+  H1 total     recomputed: n  99 fail  0 worst 0.001132   | stored values: n  99 fail  0 worst 0.001132
+  H2 total     recomputed: n  99 fail  0 worst 0.001142   | stored values: n  99 fail  0 worst 0.001142
+  H3 total     recomputed: n  21 fail  0 worst 0.01302   | stored values: n  21 fail  0 worst 0.01302
+  H4 total     recomputed: n  60 fail  0 worst 0.009346   | stored values: n  60 fail  0 worst 0.009346
+  P4 total     recomputed: n   9 fail  0 worst 0.002235   | stored values: n   9 fail  0 worst 0.002235
+  H1 d2        recomputed: n  99 fail  0 worst 0.002957   | stored values: n  99 fail  0 worst 0.002957
+  H2 d2        recomputed: n  99 fail  0 worst 0.003582   | stored values: n  99 fail  0 worst 0.003582
+  H3 d2        recomputed: n  21 fail  0 worst 0.04082   | stored values: n  21 fail  0 worst 0.04082
+  H4 d2        recomputed: n  60 fail  0 worst 0.008841   | stored values: n  60 fail  0 worst 0.008841
+  P4 d2        recomputed: n   9 fail  0 worst 0.001017   | stored values: n   9 fail  0 worst 0.001017
+  P3           recomputed: n   9 fail  0 worst 6.779   | stored values: n   9 fail  0 worst 6.779
+  P1 original  recomputed: n  54 fail  0 worst 0.003769   | stored values: n  54 fail  0 worst 0.003769
+   {'seed': 0, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.33e-14', 'cross0': '1.87e-15', 'gap_lam': '0.000265', 'f1_even_rms': '3.93e-13', 'stored_f1_even_rms': '3.93e-13', 'minU': '7.44e-05'} gap0 [0.013728425336466815, 2.7751078259455597e-15]
+   {'seed': 1, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.44e-14', 'cross0': '1.72e-15', 'gap_lam': '0.000271', 'f1_even_rms': '3.91e-13', 'stored_f1_even_rms': '3.91e-13', 'minU': '7.9e-05'} gap0 [0.01342627368874598, 2.6494283969486758e-15]
+   {'seed': 2, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.28e-14', 'cross0': '1.68e-15', 'gap_lam': '0.000264', 'f1_even_rms': '4.13e-13', 'stored_f1_even_rms': '4.13e-13', 'minU': '7.51e-05'} gap0 [0.013631464250198752, 2.5014421934415215e-15]
+## 9:0-2-4-6-8:0,1,2: rows(stored, unique): {'0opposite': (65, 54), '0single': (130, 108), '1opposite': (65, 54), '1single': (130, 108), '2opposite': (65, 54), '2single': (130, 108)}
+  max |mine-stored| (abs, rel): {'total.g': ('1.7e-07', '2.0e-07'), 'total.U': ('1.6e-07', '1.7e-07'), 'total.Phi': ('1.6e-08', '1.0e-09'), 'total.Psi': ('1.6e-08', '1.0e-09'), 'total.Phi0': ('2.9e-12', '4.4e-13'), 'total.naive': ('1.8e-13', '1.7e-14'), 'total.C0': ('2.3e-08', '1.2e-09'), 'd2.g': ('7.7e-10', '1.5e-08'), 'd2.Psi': ('1.1e-10', '3.2e-11'), 'd2.Phi0': ('1.9e-12', '5.4e-13'), 'd2.C0': ('2.6e-10', '9.6e-11')}
+  H1 total     recomputed: n  99 fail  0 worst 0.0002225   | stored values: n  99 fail  0 worst 0.0002225
+  H2 total     recomputed: n  99 fail  0 worst 0.001084   | stored values: n  99 fail  0 worst 0.001084
+  H3 total     recomputed: n  21 fail  0 worst 0.007187   | stored values: n  21 fail  0 worst 0.007187
+  H4 total     recomputed: n  60 fail  0 worst 0.0015   | stored values: n  60 fail  0 worst 0.0015
+  P4 total     recomputed: n   9 fail  0 worst 0.00154   | stored values: n   9 fail  0 worst 0.00154
+  H1 d2        recomputed: n  81 fail  0 worst 0.000409 skipped 18   | stored values: n  81 fail  0 worst 0.000409
+  H2 d2        recomputed: n  99 fail  0 worst 0.0009867   | stored values: n  99 fail  0 worst 0.0009867
+  H3 d2        recomputed: n  21 fail  0 worst 0.01092   | stored values: n  21 fail  0 worst 0.01092
+  H4 d2        recomputed: n  60 fail  0 worst 0.001139   | stored values: n  60 fail  0 worst 0.001139
+  P4 d2        recomputed: n   9 fail  0 worst 0.003942   | stored values: n   9 fail  0 worst 0.003942
+  P3           recomputed: n   9 fail  0 worst 151.9   | stored values: n   9 fail  0 worst 151.9
+  P1 original  recomputed: n  54 fail  3 worst 0.1455   | stored values: n  54 fail  3 worst 0.1455
+   {'seed': 0, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '8.6e-15', 'cross0': '2.32e-15', 'gap_lam': '5.34e-05', 'f1_even_rms': '1.94e-13', 'stored_f1_even_rms': '1.94e-13', 'minU': '5.62e-07'} gap0 [0.0017809471661395463, 9.482093084629822e-16]
+   {'seed': 1, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '8.67e-15', 'cross0': '2.21e-15', 'gap_lam': '5.46e-05', 'f1_even_rms': '1.91e-13', 'stored_f1_even_rms': '1.91e-13', 'minU': '5.59e-07'} gap0 [0.0018077093517177357, 9.367003084537618e-16]
+   {'seed': 2, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '9.86e-15', 'cross0': '2.16e-15', 'gap_lam': '5.45e-05', 'f1_even_rms': '1.95e-13', 'stored_f1_even_rms': '1.95e-13', 'minU': '5.68e-07'} gap0 [0.0017909050669123272, 9.315948439863326e-16]
+## 9:0-1-7-8:0,1,2: rows(stored, unique): {'0opposite': (65, 54), '0single': (130, 108), '1opposite': (65, 54), '1single': (130, 108), '2opposite': (65, 54), '2single': (130, 108)}
+  max |mine-stored| (abs, rel): {'total.g': ('2.5e-07', '1.4e-06'), 'total.U': ('2.7e-07', '6.5e-07'), 'total.Phi': ('6.6e-09', '4.9e-10'), 'total.Psi': ('6.6e-09', '4.9e-10'), 'total.Phi0': ('4.3e-11', '3.2e-12'), 'total.naive': ('2.9e-13', '2.3e-14'), 'total.C0': ('8.5e-08', '4.5e-09'), 'd2.g': ('4.6e-10', '3.9e-08'), 'd2.Psi': ('2.4e-11', '1.3e-11'), 'd2.Phi0': ('6.5e-13', '3.5e-13'), 'd2.C0': ('1.0e-10', '4.3e-11')}
+  H1 total     recomputed: n  99 fail  0 worst 8.109e-05   | stored values: n  99 fail  0 worst 8.109e-05
+  H2 total     recomputed: n  99 fail  0 worst 0.0005189   | stored values: n  99 fail  0 worst 0.0005189
+  H3 total     recomputed: n  21 fail  0 worst 0.005511   | stored values: n  21 fail  0 worst 0.005511
+  H4 total     recomputed: n  60 fail  0 worst 5.419e-05   | stored values: n  60 fail  0 worst 5.419e-05
+  P4 total     recomputed: n   9 fail  0 worst 0.008147   | stored values: n   9 fail  0 worst 0.008147
+  H1 d2        recomputed: n  75 fail  0 worst 2.721e-05 skipped 24   | stored values: n  75 fail  0 worst 2.721e-05
+  H2 d2        recomputed: n  99 fail  0 worst 0.0006523   | stored values: n  99 fail  0 worst 0.0006523
+  H3 d2        recomputed: n  21 fail  0 worst 0.007071   | stored values: n  21 fail  0 worst 0.007071
+  H4 d2        recomputed: n  60 fail  0 worst 8.615e-05   | stored values: n  60 fail  0 worst 8.615e-05
+  P4 d2        recomputed: n   9 fail  0 worst 0.003688   | stored values: n   9 fail  0 worst 0.003688
+  P3           recomputed: n   9 fail  0 worst 128.9   | stored values: n   9 fail  0 worst 128.9
+  P1 original  recomputed: n  54 fail  0 worst 0.01958   | stored values: n  54 fail  0 worst 0.01958
+   {'seed': 0, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.28e-14', 'cross0': '2.04e-15', 'gap_lam': '1.73e-05', 'f1_even_rms': '3.46e-13', 'stored_f1_even_rms': '3.46e-13', 'minU': '3.01e-07'} gap0 [0.00562635761867198, 2.689163712345621e-15]
+   {'seed': 1, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.33e-14', 'cross0': '2.11e-15', 'gap_lam': '1.8e-05', 'f1_even_rms': '3.3e-13', 'stored_f1_even_rms': '3.3e-13', 'minU': '3.05e-07'} gap0 [0.005570493448398412, 2.7463145441806e-15]
+   {'seed': 2, 'rank0': 19, 'rank0_sv12': 19, 'rank0_sv10': 19, 'rank_lam': 35, 'stored_rank0': 19, 'odd0': '1.3e-14', 'cross0': '2.14e-15', 'gap_lam': '1.75e-05', 'f1_even_rms': '3.4e-13', 'stored_f1_even_rms': '3.4e-13', 'minU': '3.07e-07'} gap0 [0.005553912797735371, 2.7555211681480623e-15]
+## 11:1-3-5-7-9:0,1,2: rows(stored, unique): {'0opposite': (52, 41), '0single': (104, 82), '1opposite': (52, 41), '1single': (104, 82), '2opposite': (52, 41), '2single': (104, 82)}
+  max |mine-stored| (abs, rel): {'total.g': ('4.2e-08', '3.6e-09'), 'total.U': ('4.2e-08', '3.6e-09'), 'total.Phi': ('3.1e-10', '2.7e-11'), 'total.Psi': ('3.1e-10', '2.7e-11'), 'total.Phi0': ('1.8e-12', '1.4e-13'), 'total.naive': ('5.1e-13', '3.0e-14'), 'total.C0': ('3.8e-08', '1.6e-09'), 'd2.g': ('6.2e-10', '3.6e-10'), 'd2.Psi': ('8.9e-13', '5.3e-13'), 'd2.Phi0': ('4.8e-14', '3.3e-14'), 'd2.C0': ('5.6e-10', '2.1e-10')}
+  H1 total     recomputed: n  99 fail  0 worst 0.00111   | stored values: n  99 fail  0 worst 0.00111
+  H2 total     recomputed: n  99 fail  0 worst 0.001107   | stored values: n  99 fail  0 worst 0.001107
+  H3 total     recomputed: n  21 fail  0 worst 0.01264   | stored values: n  21 fail  0 worst 0.01264
+  H4 total     recomputed: n  60 fail  0 worst 0.008586   | stored values: n  60 fail  0 worst 0.008586
+  P4 total     recomputed: n   9 fail  0 worst 0.001736   | stored values: n   9 fail  0 worst 0.001736
+  H1 d2        recomputed: n  99 fail  0 worst 0.002891   | stored values: n  99 fail  0 worst 0.002891
+  H2 d2        recomputed: n  99 fail  0 worst 0.003561   | stored values: n  99 fail  0 worst 0.003561
+  H3 d2        recomputed: n  21 fail  0 worst 0.04059   | stored values: n  21 fail  0 worst 0.04059
+  H4 d2        recomputed: n  60 fail  0 worst 0.01047   | stored values: n  60 fail  0 worst 0.01047
+  P4 d2        recomputed: n   9 fail  0 worst 0.003576   | stored values: n   9 fail  0 worst 0.003576
+  P3           recomputed: n   9 fail  0 worst 6.9   | stored values: n   9 fail  0 worst 6.9
+  P1 original  recomputed: n  54 fail  0 worst 0.005318   | stored values: n  54 fail  0 worst 0.005318
+   {'seed': 0, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.59e-14', 'cross0': '1.53e-15', 'gap_lam': '0.000139', 'f1_even_rms': '1.7e-13', 'stored_f1_even_rms': '1.7e-13', 'minU': '7.43e-05'} gap0 [0.0025444609409693633, 2.7578851129031427e-15]
+   {'seed': 1, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.48e-14', 'cross0': '2.08e-15', 'gap_lam': '0.000138', 'f1_even_rms': '1.69e-13', 'stored_f1_even_rms': '1.69e-13', 'minU': '7.88e-05'} gap0 [0.0026997873010215123, 2.788849226348138e-15]
+   {'seed': 2, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.82e-14', 'cross0': '1.88e-15', 'gap_lam': '0.000145', 'f1_even_rms': '1.7e-13', 'stored_f1_even_rms': '1.7e-13', 'minU': '7.49e-05'} gap0 [0.002657143708729489, 2.762088014410214e-15]
+## 11:0-2-4-6-8-10:0,1,2: rows(stored, unique): {'0opposite': (52, 41), '0single': (104, 82), '1opposite': (52, 41), '1single': (104, 82), '2opposite': (52, 41), '2single': (104, 82)}
+  max |mine-stored| (abs, rel): {'total.g': ('2.6e-07', '2.6e-07'), 'total.U': ('2.4e-07', '2.0e-07'), 'total.Phi': ('1.3e-08', '1.0e-09'), 'total.Psi': ('1.4e-08', '1.0e-09'), 'total.Phi0': ('4.8e-12', '4.0e-13'), 'total.naive': ('2.0e-12', '1.3e-13'), 'total.C0': ('1.0e-07', '4.6e-09'), 'd2.g': ('4.0e-10', '2.2e-08'), 'd2.Psi': ('9.2e-11', '3.1e-11'), 'd2.Phi0': ('8.3e-13', '2.8e-13'), 'd2.C0': ('3.3e-10', '9.9e-11')}
+  H1 total     recomputed: n  99 fail  0 worst 0.0002361   | stored values: n  99 fail  0 worst 0.0002361
+  H2 total     recomputed: n  99 fail  0 worst 0.0007475   | stored values: n  99 fail  0 worst 0.0007475
+  H3 total     recomputed: n  21 fail  0 worst 0.005944   | stored values: n  21 fail  0 worst 0.005944
+  H4 total     recomputed: n  60 fail  0 worst 0.001415   | stored values: n  60 fail  0 worst 0.001415
+  P4 total     recomputed: n   9 fail  0 worst 0.002683   | stored values: n   9 fail  0 worst 0.002683
+  H1 d2        recomputed: n  81 fail  0 worst 0.0004488 skipped 18   | stored values: n  81 fail  0 worst 0.0004488
+  H2 d2        recomputed: n  99 fail  0 worst 0.001326   | stored values: n  99 fail  0 worst 0.001326
+  H3 d2        recomputed: n  21 fail  0 worst 0.01464   | stored values: n  21 fail  0 worst 0.01464
+  H4 d2        recomputed: n  60 fail  0 worst 0.001117   | stored values: n  60 fail  0 worst 0.001117
+  P4 d2        recomputed: n   9 fail  3 worst 0.04281   | stored values: n   9 fail  3 worst 0.04281
+  P3           recomputed: n   9 fail  0 worst 153.9   | stored values: n   9 fail  0 worst 153.9
+  P1 original  recomputed: n  54 fail 12 worst 0.2079   | stored values: n  54 fail 12 worst 0.2079
+   {'seed': 0, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.53e-14', 'cross0': '2.05e-15', 'gap_lam': '2.13e-05', 'f1_even_rms': '1.8e-13', 'stored_f1_even_rms': '1.8e-13', 'minU': '5.58e-07'} gap0 [0.0014365270640713153, 1.8784341328219322e-15]
+   {'seed': 1, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.09e-14', 'cross0': '2.14e-15', 'gap_lam': '2.13e-05', 'f1_even_rms': '1.79e-13', 'stored_f1_even_rms': '1.79e-13', 'minU': '5.55e-07'} gap0 [0.0014276884025838442, 1.787485853987762e-15]
+   {'seed': 2, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.08e-14', 'cross0': '2.69e-15', 'gap_lam': '2.11e-05', 'f1_even_rms': '1.79e-13', 'stored_f1_even_rms': '1.79e-13', 'minU': '5.63e-07'} gap0 [0.0013837861251810302, 1.788436751217796e-15]
+## 11:0-1-2-8-9-10:0,1: rows(stored, unique): {'0opposite': (52, 41), '0single': (104, 82), '1opposite': (52, 41), '1single': (104, 82)}
+  max |mine-stored| (abs, rel): {'total.g': ('2.0e-07', '9.9e-04'), 'total.U': ('3.6e-07', '1.4e-04'), 'total.Phi': ('2.1e-08', '4.3e-08'), 'total.Psi': ('2.0e-08', '2.2e-07'), 'total.Phi0': ('1.9e-10', '7.0e-10'), 'total.naive': ('3.1e-12', '5.9e-13'), 'total.C0': ('1.7e-07', '7.3e-09'), 'd2.g': ('4.9e-10', '1.1e-05'), 'd2.Psi': ('2.2e-10', '4.1e-07'), 'd2.Phi0': ('2.9e-13', '1.3e-11'), 'd2.C0': ('1.8e-10', '7.5e-11')}
+  H1 total     recomputed: n  66 fail  0 worst 0.0001098   | stored values: n  66 fail  0 worst 0.0001128
+  H2 total     recomputed: n  66 fail  0 worst 0.002058   | stored values: n  66 fail  0 worst 0.002057
+  H3 total     recomputed: n  14 fail  0 worst 0.02247   | stored values: n  14 fail  0 worst 0.02247
+  H4 total     recomputed: n  40 fail  0 worst 0.003476   | stored values: n  40 fail  0 worst 0.003476
+  P4 total     recomputed: n   6 fail  5 worst 0.7512   | stored values: n   6 fail  5 worst 0.7512
+  H1 d2        recomputed: n  20 fail  0 worst 4.04e-05 skipped 46   | stored values: n  20 fail  0 worst 4.04e-05
+  H2 d2        recomputed: n  66 fail  0 worst 0.0003856   | stored values: n  66 fail  0 worst 0.0003856
+  H3 d2        recomputed: n  14 fail  0 worst 0.004269   | stored values: n  14 fail  0 worst 0.004269
+  H4 d2        recomputed: n  40 fail  0 worst 0.002652   | stored values: n  40 fail  0 worst 0.002652
+  P4 d2        recomputed: n   6 fail  4 worst 0.6915   | stored values: n   6 fail  4 worst 0.6915
+  P3           recomputed: n   6 fail  0 worst 616.6   | stored values: n   6 fail  0 worst 616.6
+  P1 original  recomputed: n  36 fail  8 worst 6.757   | stored values: n  36 fail  8 worst 6.757
+   {'seed': 0, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.09e-14', 'cross0': '1.89e-15', 'gap_lam': '1.84e-07', 'f1_even_rms': '1.86e-13', 'stored_f1_even_rms': '1.86e-13', 'minU': '3.01e-07'} gap0 [0.0007197283783423994, 2.080575729055118e-15]
+   {'seed': 1, 'rank0': 23, 'rank0_sv12': 23, 'rank0_sv10': 23, 'rank_lam': 43, 'stored_rank0': 23, 'odd0': '1.24e-14', 'cross0': '1.93e-15', 'gap_lam': '1.9e-07', 'f1_even_rms': '1.89e-13', 'stored_f1_even_rms': '1.89e-13', 'minU': '3.07e-07'} gap0 [0.0007306290051899414, 2.1005463974256093e-15]
+
+real	0m53.327s
+user	0m52.705s
+sys	0m0.507s
