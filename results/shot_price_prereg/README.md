@@ -30,8 +30,17 @@ Files in `ext/`. The amendment (Section 14 of the registration) was committed be
 | Random-bond XXZ (1,3,5) | PASS | PASS / PASS | PASS / PASS | PASS |
 | Random-bond XXZ (0,2,4,6) | PASS | PASS / PASS | PASS / PASS | PASS |
 | Circuit (1,3,4,6) | PASS | PASS / PASS | PASS / PASS | PASS |
-| Circuit (0,2,5,7), no noiseless unlocking | PASS | PASS / PASS | **FAIL** (2 of 66 cells, 2.4%) / PASS | PASS (by construction) |
+| Circuit (0,2,5,7), no noiseless unlocking | PASS | PASS* / PASS* | **FAIL** (2 of 66 cells, 2.4%) / PASS | PASS (by construction) |
 
 - In double precision the circuit with inputs (0,2,5,7) fails H1 total, H2 total and H2 degree 2 (rounding-limited), and K8 is recorded as rounding.
-- The two failing H2 cells of that layout remain at 70 digits for U and g. The predictor itself was not recomputed, so its own rounding is not excluded; the verdict stays FAIL.
+- The two failing H2 cells of that layout remain at 70 digits for U and g. The cause is rounding of the double-precision predictor: in 256-bit arithmetic the error in these two cells is 5e-6 and no cell fails (`audit/`, made after the scoring). The verdict stays FAIL.
 - The two TFIM failures were expected from the N = 5 debug runs (A4) and are scored as registered.
+- *H1 of that layout is scored on 60 of 66 cells (total) and 8 of 66 (degree 2). The skip of total cells with U <= 1e-9 is in the hashed `score.py` but not in the text of Section 5. By the text alone one more cell (1.10% against 1%) would fail, for the same rounding reason.
+
+## Notes from the independent audit (`audit/AUDIT.md`)
+
+- A scorer written from the registration text reproduces every verdict row; an independent density-matrix simulation agrees with the features to 1e-14.
+- 39 of the 99 H1/H2 cells per system (26 of 66 for the generality systems) have lambda = 0.003, which equals the difference step. They test only the truncation of the capacity functional. The effective count is 60 (40). All worst values come from lambda = 0.03.
+- The non-admitted layout (0,1,2,8,9,10) at N = 11 also misses P4 (total: 5 of 6 cells, up to 75%; degree 2: 4 of 6, up to 69%).
+- E4a passes with little room at lambda = 0.01, S = 1e5: the trained gain is systematically below the population gain (up to 0.76 of the tolerance; 0.89 in a replication with other shots). E4b is a weak test.
+- The second stage started at 23:54:45 on 2026-12-22, three seconds after its commit.

@@ -124,3 +124,9 @@ Set `OMP_NUM_THREADS=1` and put this directory and the `src` directory of the re
 `feasibility_spectrum.py`, `check_fmap.py`, `feature_map_study.py predict [tau]`, `feature_map_study.py train SEED [tau]`, `analyse_feature_map.py [tau]`,
 `check_seed_spread.py`, `posthoc_combination.py`; `layout_map.py N SEED`; `check_odd.py`, `optimal_odd.py LAYOUT LAM`;
 `analyse_layouts_and_odd.py`; `make_figures.py`.
+
+## Notes added after an independent audit
+
+- Protocol, code and results were committed together, so the claim that the criteria were fixed first rests on the time stamp in `results/protocol_sha256.txt`, not on the repository history.
+- The bootstrap intervals resample only five data seeds and are rough. The predicted threshold lies outside the interval in the regression cells; the trained thresholds are 10 to 24% early in the scored cells, inside the declared factor of 2.
+- The largest advantage of a field over the alternatives is 0.0064 in R^2 and 0.0054 in accuracy.
