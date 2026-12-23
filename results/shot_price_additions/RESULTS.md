@@ -130,3 +130,8 @@ Set `OMP_NUM_THREADS=1` and put this directory and the `src` directory of the re
 - Protocol, code and results were committed together, so the claim that the criteria were fixed first rests on the time stamp in `results/protocol_sha256.txt`, not on the repository history.
 - The bootstrap intervals resample only five data seeds and are rough. The predicted threshold lies outside the interval in the regression cells; the trained thresholds are 10 to 24% early in the scored cells, inside the declared factor of 2.
 - The largest advantage of a field over the alternatives is 0.0064 in R^2 and 0.0054 in accuracy.
+
+## Later small checks (exploratory, after the audit)
+
+- **Difference step** (`step_size/`, N = 9, inputs (1,3,5,7), sequence 0, lambda = 0.01 and 0.03, S >= 100): the worst relative error of the first-order predictor of U is 9.5e-4, 9.3e-4, 9.1e-4 and 8.0e-4 for h = 0.001, 0.002, 0.003 (registered) and 0.006. The predictor changes by at most 1.6e-4.
+- **Rank condition at N = 7** (`rank_condition/`): the criterion fixed first (sorted new eigenvalues proportional to lambda^2 within 5%) is met for inputs (1,3,5) and missed for (0,2,4,6), where new and old eigenvalues cross. A follow-up with the Schur complement on the zero-field kernel shows the lambda^2 law in both layouts.
