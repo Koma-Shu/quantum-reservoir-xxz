@@ -1,6 +1,6 @@
 # Registered runs: results
 
-Scoring of `PREREGISTRATION.md` (committed 2026-12-23 17:17 UTC, commit e44cbe7). Status: 24 December 2026. One run (R3, g = 2, L = 512) was still going when this file was written; it cannot change a verdict, because every row that uses it also needs a run that was stopped.
+Scoring of `PREREGISTRATION.md` (committed 2026-12-23 17:17 UTC, commit e44cbe7). Status: 24 December 2026. All runs have ended. The last one (R3, g = 2, L = 512) was stopped at its time limit at 15:55 UTC without output, after the scoring; no verdict depends on it alone, and none changed.
 
 **7 of 12 predictions passed. P3, P4, P5 and P7 are not scored. P6 is formally not scored, its value lies outside the interval, and it is treated as a failure.** Two of the four primary predictions passed (P1, P8), P4 is not scored, P6 failed.
 
@@ -36,7 +36,7 @@ Anchors: S1 at L = 1024, MC(10⁴) = 11.294 (registered 11.294 ± 0.001); chain 
 | R3 g = 0.2 | 4000 | 3600 | stopped |
 | R3 g = 0.5 | 12258 | 12240 | stopped |
 | R3 g = 1 | 21624 | 21600 | stopped |
-| R3 g = 2 | – | 36000 | still going |
+| R3 g = 2 | 36017 | 36000 | stopped |
 | R4 | 2749 | 3000 | finished |
 | R5 | 3941 | 2400 | finished over the limit |
 | R6 seeds 2, 3 | 412, 1061 | 1200 | finished |
