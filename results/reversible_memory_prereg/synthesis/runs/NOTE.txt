@@ -1,0 +1,1 @@
+Both queues were stopped about one minute after the first start and started again with identical arguments, to detach them from a two-hour time limit. Only the N = 6 anchor had been printed.
